@@ -12,8 +12,11 @@ h2. Testing a Property Graph Model Implementation
 
 To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object (see "JavaDoc in source":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/SuiteConfiguration.java) is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
 
-bc. public class TinkerGraphTest extends TestCase {
+```java
+public class TinkerGraphTest extends TestCase {
+
     private static final SuiteConfiguration config = new SuiteConfiguration();
+
     static {
         config.allowsDuplicateEdges = true;
         config.allowsSelfLoops = true;
@@ -22,25 +25,39 @@ bc. public class TinkerGraphTest extends TestCase {
         config.supportsVertexIteration = true;
         config.supportsEdgeIteration = true;
         config.supportsVertexIndex = true;
-        config.supportsEdgeIndex = false;
+        config.supportsEdgeIndex = true;
         config.ignoresSuppliedIds = false;
     }
+
     public void testVertexSuite() throws Exception {
         doSuiteTest(new VertexTestSuite(config));
     }
+
     public void testEdgeSuite() throws Exception {
         doSuiteTest(new EdgeTestSuite(config));
     }
+
     public void testGraphSuite() throws Exception {
         doSuiteTest(new GraphTestSuite(config));
     }
-    public void testIndexSuite() throws Exception {
+
+    public void testAutomaticIndexTestSuite() throws Exception {
+        doSuiteTest(new AutomaticIndexTestSuite(config));
+    }
+
+    public void testIndexTestSuite() throws Exception {
         doSuiteTest(new IndexTestSuite(config));
-    } 
-   public void testGraphMLReaderSuite() throws Exception {
+    }
+
+    public void testIndexableGraphSuite() throws Exception {
+        doSuiteTest(new IndexableGraphTestSuite(config));
+    }
+
+    public void testGraphMLReaderSuite() throws Exception {
         doSuiteTest(new GraphMLReaderTestSuite(config));
     }
-   private static void doSuiteTest(ModelTestSuite suite) throws Exception {
+
+    private void doSuiteTest(final ModelTestSuite suite) throws Exception {
         String doTest = System.getProperty("testTinkerGraph");
         if (doTest == null || doTest.equals("true")) {
             for (Method method : suite.getClass().getDeclaredMethods()) {
@@ -52,10 +69,12 @@ bc. public class TinkerGraphTest extends TestCase {
         }
     }
 }
+```
 
 In the @pom.xml@ of Blueprints, you will notice a collection of defined system properties. Use these to ensure that the test cases run properly on your particular system when running @mvn install@.
 
-bc. <plugin>
+```xml
+<plugin>
     <groupId>org.apache.maven.plugins</groupId>
     <artifactId>maven-surefire-plugin</artifactId>
     <version>2.4.2</version>
@@ -83,3 +102,4 @@ bc. <plugin>
         </systemProperties>
     </configuration>
 </plugin>
+```
