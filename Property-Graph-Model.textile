@@ -29,14 +29,14 @@ public void shutdown();
 
 h3. TransactionalGraph (extends Graph)
 
-public void startTransaction();
+bc. public void startTransaction();
 public void stopTransaction(Conclusion conclusion);
 public void setTransactionMode(Mode mode);
 public Mode getTransactionMode();
 
 h3. IndexableGraph (extends Graph)
 
-public <T extends Element> Index<T> createIndex(String indexName, Class<T> indexClass, Index.Type type);
+bc. public <T extends Element> Index<T> createIndex(String indexName, Class<T> indexClass, Index.Type type);
 public <T extends Element> Index<T> getIndex(String indexName, Class<T> indexClass);
 public Iterable<Index> getIndices();
 public void dropIndex(String indexName);
@@ -69,6 +69,6 @@ public void remove(String key, Object value, T element);
 
 h3. AutomaticIndex (extends Index)
 
-public void addAutoIndexKey(String key);
+bc. public void addAutoIndexKey(String key);
 public void removeAutoIndexKey(String key);
 public Set<String> getAutoIndexKeys();
