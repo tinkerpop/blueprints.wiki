@@ -14,7 +14,7 @@ p. Many triple and quad-store developers have implemented the SAIL interface. Kn
 # "Open Virtuoso":http://docs.openlinksw.com/virtuoso/
 # "Neo4j":http://neo4j.org
 
-Any of these stores can be manipulated with Gremlin through their SAIL interfaces. Here is a list of aspects of RDF that should be understood when dealing with Gremlin over an RDF store.
+Any of these stores can be manipulated with Blueprints through their SAIL interfaces. Here is a list of aspects of RDF that should be understood when dealing with Blueprints over an RDF store.
 
 # *No duplicate edges*: RDF considers two edges the same if they share the same subject, predicate, object, and graph. Thus, edges with these in common are, in fact, the same edge.
 # *No indices*: There are no indices as no elements have properties that can not be accessed simply by using @g:id(graph?, object)@.
@@ -24,7 +24,7 @@ Any of these stores can be manipulated with Gremlin through their SAIL interface
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/rdf-logo.gif!:http://www.w3.org/RDF/
 
-The "Resource Description Framework":http://www.w3.org/RDF/ can be modeled as a property graph. Moreover, it is possible to model "RDF quads":http://www.w3.org/2004/03/trix/ (triples within a named graph) as a property graph. This page articulates the mapping between RDF quads and the property graph model used by Gremlin (see [[Defining a Property Graph]]). This section also demonstrates how to work with named graph RDF in Gremlin.
+The "Resource Description Framework":http://www.w3.org/RDF/ can be modeled as a property graph. Moreover, it is possible to model "RDF quads":http://www.w3.org/2004/03/trix/ (triples within a named graph) as a property graph. This page articulates the mapping between RDF quads and the property graph model.
 
 # "Mapping RDF to a Property Graph":#mapping_rdf
 # "Working with Named Graph RDF":#working_rdf
