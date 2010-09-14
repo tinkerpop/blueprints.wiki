@@ -10,7 +10,7 @@ There are only four interfaces which are itemized below and in the following sub
 
 In order to aid in the understanding of the various methods defined below, the following diagram identifies the names of the different components of a graph.
 
-!http://github.com/tinkerpop/gremlin/raw/master/doc/images/graph-model.jpg!
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
 
 h2. Graph
 
