@@ -1,4 +1,4 @@
-Gremlin comes with a suite of test cases to ensure that any implementation of the [[property graph model]] interfaces behaves as required in order to work seamlessly within Gremlin. This section will discuss the test suites and how to build a simple JUnit test class to validate an implementation of this model.
+Blueprints comes with a suite of test cases to ensure that any implementation of the [[property graph model]] interfaces behaves as required in order to work seamlessly within applications that depend on Blueprints. This section will discuss the test suites and how to build a simple JUnit test class to validate an implementation of this model.
 
 There currently exists the following test suites:
 
@@ -10,7 +10,7 @@ There currently exists the following test suites:
 
 h2. Testing a Property Graph Model Implementation
 
-To ensure that an implementation of the [[property graph model]] is implemented correctly and will work as expected in Gremlin, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
+To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
 
 bc. public class TinkerGraphTest extends TestCase {
     private static final SuiteConfiguration config = new SuiteConfiguration();
