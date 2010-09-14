@@ -8,12 +8,14 @@ Blueprints is a collection of abstract data models, their implementations, and t
 
 # [[Property Graph Model]]
 ** [[Property Graph Model Test Suite]]
-** [[GraphML Reader and Writer Library]]
 ** Implementations
   **** [[TinkerGraph]]
   **** [[Neo4j Graph Database]]
   **** [[Sesame SAIL Quad Store]]
   **** FileSystem Graph
+** Extensions
+  **** [[GraphML Reader and Writer Library]]
+  **** [[Pipes Traversal Framework]]
 # Object Document Model
 ** Object Document Model Test Suite
 ** JSON Reader and Writer Library
