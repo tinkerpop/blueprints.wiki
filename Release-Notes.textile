@@ -2,7 +2,7 @@
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
 
-bc.<dependency>
+bc. <dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
   <version>0.1</version>
