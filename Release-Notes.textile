@@ -18,6 +18,13 @@ bc. <dependency>
   <version>0.2-SNAPSHOT</version>
 </dependency>
 
+* Added performance timing printouts to model test cases
+* Neo4j depedency was changed for 1.0-rc to 1.0
+* Renamed tg package to tinkergraph package
+* Added object document interfaces
+* Added TinkerDoc implementation of the object document interfaces
+* Added MongoDB implementation of the object document interfaces
+* Added CouchDB implementation of the object document interfaces
 
 ==<hr/>==
 
