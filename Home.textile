@@ -2,6 +2,8 @@
 
 Blueprints is a collection of abstract data models, their implementations, and their test suites. The documentation herein will provide all the information necessary to understand how to use and implement these models.
 
+* Blueprints 0.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.1/api/
+
 ==<hr/>==
 
 # [[Property Graph Model]]
