@@ -73,7 +73,7 @@ bc. <plugin>
             </property>
             <property>
                 <name>neo4jDirectory</name>
-                <value>/tmp/gremlin_test</value>
+                <value>/tmp/blueprints_test</value>
             </property>
             <!-- SAIL TEST PROPERTIES -->
             <property>
