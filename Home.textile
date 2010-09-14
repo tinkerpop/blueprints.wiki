@@ -1,1 +1,5 @@
-Welcome to the blueprint wiki!
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-logo.png!
+
+Blueprints is a collection of abstract data models, their implementations, and their test suites. The documentation herein will provide all the information necessary to understand how to use Gremlin for graph query, analysis, and manipulation.
+
+==<hr/>==
