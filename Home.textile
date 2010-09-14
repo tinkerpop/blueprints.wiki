@@ -13,4 +13,4 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** [[Sesame SAIL Quad Store]]
   **** FileSystem Graph
 # Object Document Model
-# Release Notes
+# [[Release Notes]]
