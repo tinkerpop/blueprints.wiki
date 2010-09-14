@@ -1,6 +1,6 @@
-The [[property graph model]] is a convenient graph data model. From a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one "graph type":http://en.wikipedia.org/wiki/Graph_%28mathematics%29 to another. The itemization below the diagram briefly describes each graph type.
+In the world of graphs, there are numerous "graph types":http://en.wikipedia.org/wiki/Graph_%28mathematics%29. The diagram below describes the different graph types. The itemization below the diagram briefly describes each graph type.
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types.jpg!
 
 * *half-edge graph*: a unary edge graph where an edge connects only one vertex.
 * *multi-graph*: when edges are labeled, the various ways in which vertices are related can be denoted.
@@ -16,3 +16,7 @@ The [[property graph model]] is a convenient graph data model. From a property g
 * *resource description framework graph*: a graph standard developed by the the World Wide Web consortium that denotes vertices and edges by Uniform Resource Identifiers (see [[Sesame SAIL Quad Store]])
 * *edge-attributed graph*: used in applications where  its desirable to append non-relational metadata to an edge.
 * *pseudo graph*: generally allowed in most disciplines to denote a reflexive relationship.
+
+The [[property graph model]] is a convenient graph data model. From a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one graph type to another.
+
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
