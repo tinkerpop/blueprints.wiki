@@ -5,7 +5,11 @@ Besides being able to query and manipulate the underlying data management system
 
 h2(#reading). Reading GraphML
 
-Below is a GraphML representation of the toy graph diagrammed in [[Property Graph Model]]. Here are some of the important XML elements to recognize.
+Below is a representation of the toy graph. 
+
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
+
+Below is the GraphML representation of the diagrammed graph. Here are some of the important XML elements to recognize.
 
 * *graphml*: the root element of the GraphML document
   ** *key*: a type description for graph element properties
