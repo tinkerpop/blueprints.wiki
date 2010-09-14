@@ -1,4 +1,6 @@
-Gremlin makes use of a property graph data model. The property graph model is a package (deployed with Gremlin) that is made up of a collection of Java interfaces. In order to connect Gremlin to a graph framework, all that is required is that these interfaces be implemented. Moreover, it is possible to access all of the implemented connectors through the property graph model in Java and as such, use this model separate from Gremlin. This can be useful for building other packages that require a graph representation of these underlying data management systems. This section will describe the interfaces of the property graph model.
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
+
+Blueprints provides a property graph data model. The property graph model is made up of a collection of Java interfaces. In order to connect an application to a graph framework, all that is required is that these interfaces be implemented. This section will describe the interfaces of the property graph model.
 
 There are only four interfaces which are itemized below and in the following sub-sections, their method signatures presented.
 
