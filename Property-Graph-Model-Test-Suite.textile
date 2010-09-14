@@ -10,7 +10,7 @@ There currently exists the following test suites:
 
 h2. Testing a Property Graph Model Implementation
 
-To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
+To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object (see "JavaDoc in source":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/SuiteConfiguration.java) is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
 
 bc. public class TinkerGraphTest extends TestCase {
     private static final SuiteConfiguration config = new SuiteConfiguration();
