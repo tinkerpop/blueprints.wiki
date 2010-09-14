@@ -3,10 +3,10 @@ Blueprints provides a property graph data model. The property graph model is mad
 There are only four interfaces which are itemized below and in the following sub-sections, their method signatures presented.
 
 # *graph*: an object that contains vertices and edges.
-# *element*: an object that maintains a property, key/value pair map.
+# *element*: an object that maintains properties (i.e. key/value pair map).
   ** *vertex*: an object that is connected to other objects by edges.
   ** *edge*: an object that connects two vertices.
-# *index*: an object that maintains a index of vertices and edges by their key/value maps.
+# *index*: an object that maintains a index of vertices and edges by their properties.
 
 In order to aid in the understanding of the various methods defined below, the following diagram identifies the names of the different components of a graph.
 
