@@ -10,7 +10,7 @@ bc. <repository>
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
 
-h3. Version 0.1 (Bob the Builder -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.1 (Bob the Builder -- February 9, 2010)
 
 bc. <dependency>
   <groupId>com.tinkerpop</groupId>
