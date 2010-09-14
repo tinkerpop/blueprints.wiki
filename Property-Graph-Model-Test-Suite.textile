@@ -53,7 +53,7 @@ bc. public class TinkerGraphTest extends TestCase {
     }
 }
 
-In the @pom.xml@ for Gremlin, you will notice a collection of defined system properties. Use these to ensure that the test cases run properly on your particular system when running @mvn install@.
+In the @pom.xml@ of Blueprints, you will notice a collection of defined system properties. Use these to ensure that the test cases run properly on your particular system when running @mvn install@.
 
 bc. <plugin>
     <groupId>org.apache.maven.plugins</groupId>
