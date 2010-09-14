@@ -1,4 +1,4 @@
-A property graph is a general graph data structure. From a property graph its easy to model other graph types including. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one graph type to another. The itemization below the image briefly describes each graph type.
+The [[property graph model]] is a convenient graph data model. From a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one "graph type":http://en.wikipedia.org/wiki/Graph_%28mathematics%29 to another. The itemization below the diagram briefly describes each graph type.
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
 
