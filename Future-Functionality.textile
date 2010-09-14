@@ -13,3 +13,5 @@ h3. Create TinkerDoc and have it implement the Object Document Model
 h3. Create an Object Document Model Test Suite
 
 h3. Create a caching layer to speed up processing for applications using Blueprints
+
+h3. Provide a stable release of Blueprints Pipes with documentation
