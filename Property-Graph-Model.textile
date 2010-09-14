@@ -1,0 +1,53 @@
+Gremlin makes use of a property graph data model. The property graph model is a package (deployed with Gremlin) that is made up of a collection of Java interfaces. In order to connect Gremlin to a graph framework, all that is required is that these interfaces be implemented. Moreover, it is possible to access all of the implemented connectors through the property graph model in Java and as such, use this model separate from Gremlin. This can be useful for building other packages that require a graph representation of these underlying data management systems. This section will describe the interfaces of the property graph model.
+
+There are only four interfaces which are itemized below and in the following sub-sections, their method signatures presented.
+
+# *graph*: an object that contains vertices and edges.
+# *element*: an object that maintains a property, key/value pair map.
+  ** *vertex*: an object that is connected to other objects by edges.
+  ** *edge*: an object that connects two vertices.
+# *index*: an object that maintains a index of vertices and edges by their key/value maps.
+
+In order to aid in the understanding of the various methods defined below, the following diagram identifies the names of the different components of a graph.
+
+!http://github.com/tinkerpop/gremlin/raw/master/doc/images/graph-model.jpg!
+
+h2. Graph
+
+bc. public Vertex addVertex(Object id);
+public Vertex getVertex(Object id);
+public Iterable<Vertex> getVertices();
+public void removeVertex(Vertex vertex);
+public Edge addEdge(Object id, Vertex outVertex, Vertex inVertex, String label);
+public Iterable<Edge> getEdges();
+public void removeEdge(Edge edge);
+public Index getIndex();
+public void clear();
+public void shutdown();
+
+h2. Element
+
+bc. public Object getProperty(String key);
+public Set<String> getPropertyKeys();
+public void setProperty(String key, Object value);
+public Object getId();
+
+h3. Vertex (extends Element)
+
+bc. public Iterable<Edge> getOutEdges();
+public Iterable<Edge> getInEdges();
+
+h3. Edge (extends Element)
+
+bc. public Vertex getOutVertex();
+public Vertex getInVertex();
+public String getLabel();
+
+h2. Index
+
+bc. public void put(String key, Object value, Element element);
+public Iterable<Element> get(String key, Object value);
+public void remove(String key, Object value, Element element);
+public void indexAll(boolean indexAll);
+public void addIndexKey(String key);
+public void removeIndexKey(String key);
