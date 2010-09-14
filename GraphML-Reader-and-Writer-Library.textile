@@ -1,15 +1,8 @@
 Besides being able to query and manipulate the underlying data management system with Gremlin, a "GraphML":http://graphml.graphdrawing.org reader and writer package is provided with Gremlin for streaming XML graph representations into and out of the underlying graph framework. The GraphML package uses "StAX":http://stax.codehaus.org to process a GraphML graph. This section discusses the use of the GraphML library for reading and writing XML-encoded graphs.
 
-# "Reading GraphML":#reading
-# "Writing GraphML":#writing
-
-h2(#reading). Reading GraphML
-
-Below is a representation of the toy graph. 
-
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
 
-Below is the GraphML representation of the diagrammed graph. Here are some of the important XML elements to recognize.
+Below is the GraphML representation of the graph diagrammed above. Here are some of the important XML elements to recognize.
 
 * *graphml*: the root element of the GraphML document
   ** *key*: a type description for graph element properties
