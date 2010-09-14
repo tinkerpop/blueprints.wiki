@@ -7,4 +7,3 @@
 There is no impedance mismatch between Blueprints and OrientDB. However, there are a few peculiarities in OrientDB that make it not completely faithful to the [[property graph model]]. These are itemized below.
 
 # *No user defined element identifiers*: OrientDB is the gatekeeper and creator of vertex and edge identifiers. Thus, when creating a new vertex or edge, the provided object identifier is ignored.
-# *No indices for either vertices or edges*: OrientDB does not have the notion of indices of vertex and edge properties.
