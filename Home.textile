@@ -15,6 +15,7 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** FileSystem Graph
 ** Extensions
   **** [[GraphML Reader and Writer Library]]
+  **** JUNG Graph Implementation
   **** [[Pipes Traversal Framework]]
 # Object Document Model
 ** Object Document Model Test Suite
