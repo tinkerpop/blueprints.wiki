@@ -57,4 +57,8 @@ Finally, an edge in the [[property graph model]] represents an RDF statement. Th
   ** @(http://tinkerpop.com#marko, http://someontology.com#age, "30"^^<http://www.w3.org/2001/XMLSchema#int>)@
   ** @(http://tinkerpop.com#marko, http://www.w3.org/2002/07/owl#sameAs, http://markorodrigue.com#marko) [http://tinkerpop.com#graph]@
 
-Statements can only have a single property. Namely, the named graph property (@ng@).
+Statements can only have a single property. Namely, the named graph property (@ng@). 
+
+The graph diagrammed in [[GraphML Reader and Writer Library]] would be represented in an RDF property graph as the following.
+
+!http://github.com/tinkerpop/gremlin/raw/master/doc/images/graph-example-1-rdf.jpg!
