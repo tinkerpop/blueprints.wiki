@@ -1,3 +1,9 @@
+bc. <repository>
+  <id>tinkerpop-repository</id>
+  <name>TinkerPop Maven2 Repository</name>
+  <url>http://tinkerpop.com/maven2</url>
+</repository>
+
 ==<hr/>==
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
