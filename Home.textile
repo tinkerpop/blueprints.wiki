@@ -19,4 +19,6 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** TinkerDoc
   **** MongoDB
   **** CouchDB
-# [[Release Notes]]
+# Conclusion
+** [[Release Notes]]
+** [[Future Functionality]]
