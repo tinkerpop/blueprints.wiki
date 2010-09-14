@@ -1,0 +1,21 @@
+!http://github.com/tinkerpop/gremlin/raw/master/doc/images/openrdf-logo.png!:http://www.openrdf.org
+
+"OpenRDF":http://www.openrdf.org is the creator of the "SAIL":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html interface (Storage and Inference Layer). Any triple or quad-store developer can implement the SAIL interfaces in order to allow third-party developer to work with different stores without having to change their code. This is very handy as different RDF-store implementations are optimized for different types of use cases. In analogy, SAIL is like the "JDBC":http://java.sun.com/javase/technologies/database/ of the relational database world. 
+
+bq.. The Storage And Inference Layer (Sail) API is a low level System API (SPI) for RDF stores and inferencers. Its purpose is to abstract from the storage and inference details, allowing various types of storage and inference to be used. The Sail API is mainly of interest for those who are developing Sail implementations, for all others it suffices to know how to create and configure one. There are several implementations of the Sail API, for example the MemoryStore which stores RDF data in main memory, and the NativeStore which uses dedicated on-disk data structures for storage. (source "OpenRDF Sesame Users Guide":http://www.openrdf.org/doc/sesame2/2.3.0/users/index.html)
+
+p. Many triple and quad-store developers have implemented the SAIL interface. Known implementations are itemized below.
+
+# "OpenRDF":http://www.openrdf.org
+  ** "MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705
+  ** "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746
+# "AllegroGraph":http://www.franz.com/agraph/allegrograph/
+# "OWLim":http://www.ontotext.com/owlim/
+# "Open Virtuoso":http://docs.openlinksw.com/virtuoso/
+# "Neo4j":http://neo4j.org
+
+Any of these stores can be manipulated with Gremlin through their SAIL interfaces. Here is a list of aspects of RDF that should be understood when dealing with Gremlin over an RDF store.
+
+# *No duplicate edges*: RDF considers two edges the same if they share the same subject, predicate, object, and graph. Thus, edges with these in common are, in fact, the same edge.
+# *No indices*: There are no indices as no elements have properties that can not be accessed simply by using @g:id(graph?, object)@.
+# *Infinite vertices*: RDF is edge based and as such, every possible vertex exists. It is only when finding outgoing or incoming edges to some vertex do you recognize it within a larger graph structure. For this reason, you can not iterate over all vertices in the graph.
