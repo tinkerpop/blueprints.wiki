@@ -17,6 +17,6 @@ In the world of graphs, there are numerous "graph types":http://en.wikipedia.org
 * *edge-attributed graph*: used in applications where  its desirable to append non-relational metadata to an edge.
 * *pseudo graph*: generally allowed in most disciplines to denote a reflexive relationship.
 
-The [[property graph model]] is a convenient graph data model. From a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one graph type to another. Note that a hyper-graph is can be modeled using a property graph, though its not as straightforward as modeling other graph types (see "Modeling HyperGraphs":http://wiki.github.com/tinkerpop/gremlin/modeling-hypergraphs).
+The [[property graph model]] is a convenient graph data model. From a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one graph type to another. Note that a hyper-graph can be modeled using a property graph, though its not as straightforward as modeling other graph types (see "modeling hyper-graphs":http://wiki.github.com/tinkerpop/gremlin/modeling-hypergraphs in the "Gremlin":http://gremlin.tinkerpop.com documentation).
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
