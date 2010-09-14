@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/orientdb-logo.png!
 
 "Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientechnologies.com/orient-db.htm. OrientDB is pure to the property graph model.
 
