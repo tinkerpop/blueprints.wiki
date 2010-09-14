@@ -17,6 +17,7 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** [[GraphML Reader and Writer Library]]
   **** JUNG Graph Implementation
   **** [[Pipes Traversal Framework]]
+    ****** [[Pipes API]]
 # Object Document Model
 ** Object Document Model Test Suite
 ** JSON Reader and Writer Library
