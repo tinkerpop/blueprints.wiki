@@ -1,3 +1,9 @@
+h3. Support "InfoGrid":http://infogrid.org through Property Graph Model
+
+h3. Support "Filament":http://filament.sourceforge.net through Property Graph Model
+
+h3. Support "JUNG":http://jung.sourceforge.net Graph through Property Graph Model
+
 h3. Support MongoDB through the Object Document Model
 
 h3. Support CouchDB through the Object Document Model
