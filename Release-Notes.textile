@@ -18,6 +18,8 @@ bc. <dependency>
   <version>0.2-SNAPSHOT</version>
 </dependency>
 
+Blueprints 0.2 JavaDocs
+
 * Added performance timing printouts to model test cases
 * Neo4j depedency was changed for 1.0-rc to 1.0
 * Renamed tg package to tinkergraph package
@@ -35,6 +37,8 @@ bc. <dependency>
   <artifactId>blueprints</artifactId>
   <version>0.1</version>
 </dependency>
+
+Blueprints 0.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.1/api/
 
 * Initial release providing the property graph model
 * Code originally packaged with "Gremlin":http://gremlin.tinkerpop.com
