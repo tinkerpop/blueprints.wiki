@@ -12,11 +12,5 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** [[Neo4j Graph Database]]
   **** [[Sesame SAIL Quad Store]]
     ****** [[Modeling RDF as a Property Graph]]
-    ****** Specific SAIL Connectors
-      ******** MemoryStore and NativeStore SAIL
-      ******** LinkedData SAIL
-      ******** HyperGraph SAIL
-      ******** AllegroGraph SAIL
-      ******** Neo4j SAIL
   **** FileSystem Graph
 # Object Document Model
