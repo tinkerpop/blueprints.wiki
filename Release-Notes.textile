@@ -1,3 +1,5 @@
+All releases can be accessed through the TinkerPop Maven2 repository identified below.
+
 bc. <repository>
   <id>tinkerpop-repository</id>
   <name>TinkerPop Maven2 Repository</name>
