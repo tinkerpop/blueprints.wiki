@@ -19,4 +19,4 @@ bc. <dependency>
 </dependency>
 
 * Initial release providing the property graph model
-* Code initially packaged with "Gremlin":http://gremlin.tinkerpop.com
+* Code originally packaged with "Gremlin":http://gremlin.tinkerpop.com
