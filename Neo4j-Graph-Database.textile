@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/gremlin/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
 
 "Neo Technology":http://neotechnology.com are the developers of the "Neo4j graph database":http://neo4j.org. Neo4j makes use of the property graph data model in its purest form. For a great summary of the Neo4j graph database, please review the following presentation before proceeding with how Gremlin connects to Neo4j.
 
