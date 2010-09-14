@@ -24,9 +24,9 @@ Blueprints 0.2 JavaDocs
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
 
-h3. Version 0.1.5 (Bob the Builder -- March 7, 2010)
+h3. Version 0.1.1 (Bob the Builder -- March 7, 2010)
 
-<dependency>
+bc. <dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
   <version>0.1.1</version>
