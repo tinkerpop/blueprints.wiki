@@ -1,0 +1,141 @@
+Besides being able to query and manipulate the underlying data management system with Gremlin, a "GraphML":http://graphml.graphdrawing.org reader and writer package is provided with Gremlin for streaming XML graph representations into and out of the underlying graph framework. The GraphML package uses "StAX":http://stax.codehaus.org to process a GraphML graph. This section discusses the use of the GraphML library for reading and writing XML-encoded graphs.
+
+# "Reading GraphML":#reading
+# "Writing GraphML":#writing
+
+h2(#reading). Reading GraphML
+
+Below is a GraphML representation of the toy graph diagrammed in [[Defining a Property Graph]]. Here are some of the important XML elements to recognize.
+
+* *graphml*: the root element of the GraphML document
+  ** *key*: a type description for graph element properties
+  ** *graph*: the beginning of the graph representation
+    **** *node*: the beginning of a vertex representation
+    **** *edge*: the beginning of an edge representation
+      ****** *data*: the key/value data associated with a graph element
+
+bc. <?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+    <key id="name" for="node" attr.name="name" attr.type="string"/>
+    <key id="age" for="node" attr.name="age" attr.type="int"/>
+    <key id="lang" for="node" attr.name="lang" attr.type="string"/>
+    <graph id="G" edgedefault="directed">
+        <node id="1">
+            <data key="name">marko</data>
+            <data key="age">29</data>
+        </node>
+        <node id="2">
+            <data key="name">vadas</data>
+            <data key="age">27</data>
+        </node>
+        <node id="3">
+            <data key="name">lop</data>
+            <data key="lang">java</data>
+        </node>
+        <node id="4">
+            <data key="name">josh</data>
+            <data key="age">32</data>
+        </node>
+        <node id="5">
+            <data key="name">ripple</data>
+            <data key="lang">java</data>
+        </node>
+        <node id="6">
+            <data key="name">peter</data>
+            <data key="age">35</data>
+        </node>
+        <edge id="7" source="1" target="2" label="knows">
+            <data key="weight">0.5</data>
+        </edge>
+        <edge id="8" source="1" target="4" label="knows" >
+            <data key="weight">1.0</data>
+        </edge>
+        <edge id="9" source="1" target="3" label="created">
+            <data key="weight">0.4</data>
+        </edge>
+        <edge id="10" source="4" target="5" label="created">
+            <data key="weight">1.0</data>
+        </edge>
+        <edge id="11" source="4" target="3" label="created">
+            <data key="weight">0.4</data>
+        </edge>
+        <edge id="12" source="6" target="3" label="created">
+            <data key="weight">0.2</data>
+        </edge>
+    </graph>
+</graphml>
+
+To load a GraphML file into a graph in Gremlin, use the @g:load(graph, string)@ function.
+
+bc. gremlin> $g := tg:open()
+==>tinkergraph[vertices:0]
+gremlin> g:load($g, 'src/test/resources/com/tinkerpop/gremlin/model/parser/graph-example-1.xml')
+==>true
+gremlin> $g
+==>tinkergraph[vertices:6]
+
+h2(#writing). Writing GraphML
+
+Given a graph, its possible to write the entire graph to its GraphML representation. This is done using the @g:save(graph,string)@ function.
+
+bc. gremlin> $g := tg:open()
+==>tinkergraph[vertices:0]
+gremlin> g:load($g, 'src/test/resources/com/tinkerpop/gremlin/model/parser/graph-example-1.xml')
+==>true
+gremlin> g:save($g, 'graph-example-1.xml')
+==>true
+
+Below is the saved file. Note that XML formatting has been added as the GraphML writer does not provided styling.
+
+bc. <?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <key id="age" for="node" attr.name="age" attr.type="int"/>
+    <key id="name" for="node" attr.name="name" attr.type="string"/>
+    <key id="lang" for="node" attr.name="lang" attr.type="string"/>
+    <key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+    <graph id="G" edgedefault="directed">
+        <node id="3">
+            <data key="name">lop</data>
+            <data key="lang">java</data>
+        </node>
+        <node id="2">
+            <data key="age">27</data>
+            <data key="name">vadas</data>
+        </node>
+        <node id="1">
+            <data key="age">29</data>
+            <data key="name">marko</data>
+        </node>
+        <edge id="7" source="1" target="2" label="knows">
+            <data key="weight">0.5</data>
+        </edge>
+        <edge id="9" source="1" target="3" label="created">
+            <data key="weight">0.4</data>
+        </edge>
+        <edge id="8" source="1" target="4" label="knows">
+            <data key="weight">1.0</data>
+        </edge>
+        <node id="6">
+            <data key="age">35</data>
+            <data key="name">peter</data>
+        </node>
+        <edge id="12" source="6" target="3" label="created">
+            <data key="weight">0.2</data>
+        </edge>
+        <node id="5">
+            <data key="name">ripple</data>
+            <data key="lang">java</data>
+        </node>
+        <node id="4">
+            <data key="age">32</data>
+            <data key="name">josh</data>
+        </node>
+        <edge id="10" source="4" target="5" label="created">
+            <data key="weight">1.0</data>
+        </edge>
+        <edge id="11" source="4" target="3" label="created">
+            <data key="weight">0.4</data>
+        </edge>
+    </graph>
+</graphml>
