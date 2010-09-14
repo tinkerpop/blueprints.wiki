@@ -1,0 +1,9 @@
+h3. Support MongoDB through the Object Document Model
+
+h3. Support CouchDB through the Object Document Model
+
+h3. Create TinkerDoc and have it implement the Object Document Model
+
+h3. Create an Object Document Model Test Suite
+
+h3. Create a caching layer to speed up processing for applications using Blueprints
