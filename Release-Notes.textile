@@ -10,7 +10,7 @@ bc. <repository>
 
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-kermi.png!
 
-h3. Version 0.2 (Kermi -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.2 (Kermit -- NOT OFFICIALLY RELEASED YET)
 
 bc. <dependency>
   <groupId>com.tinkerpop</groupId>
