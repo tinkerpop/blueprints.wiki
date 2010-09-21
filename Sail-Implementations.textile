@@ -1,0 +1,9 @@
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/openrdf-logo.png!
+
+Blueprints currently provides property graph implementations for the following Sail implementations.
+
+* "LinkedData Sail":http://code.google.com/p/ripple/wiki/LinkedDataSail
+* "MemoryStore Sail":http://www.openrdf.org/doc/sesame2/users/ch08.html#d0e705
+* "NativeStore Sail":http://www.openrdf.org/doc/sesame2/users/ch08.html#d0e746
+* "Neo4j Sail":http://components.neo4j.org/neo4j-rdf-sail/
+
