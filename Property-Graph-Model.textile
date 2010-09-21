@@ -22,12 +22,13 @@ public Edge addEdge(Object id, Vertex outVertex, Vertex inVertex, String label);
 public Iterable<Edge> getEdges();
 public void removeEdge(Edge edge);
 public Index getIndex();
-public void startTransaction();
-public void stopTransaction(boolean success);
-public void autoTransactions(boolean auto);
-public boolean isAutoTransactions();
 public void clear();
 public void shutdown();
+// below are for TransactionalGraph implementations
+public void startTransaction();
+public void stopTransaction(Conclusion conclusion);
+public void setTransactionMode(Mode mode);
+public Mode getTransactionMode();
 
 h2. Element
 
