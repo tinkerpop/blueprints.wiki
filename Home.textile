@@ -28,7 +28,6 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** CouchDB
 # Conclusion
 ** [[Release Notes]]
-** [[Future Functionality]]
 
 ==<hr/>==
 
