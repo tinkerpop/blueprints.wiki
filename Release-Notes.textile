@@ -18,7 +18,7 @@ bc. <dependency>
   <version>0.2</version>
 </dependency>
 
-Blueprints 0.2 JavaDocs
+Blueprints 0.2 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.2/api/
 
 * Removed Blueprints Pipes BETA and put it into a separate project
 * @Neo4jGraph@ constructor can be passed in a Neo4j properties map
