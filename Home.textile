@@ -13,7 +13,6 @@ Blueprints is a collection of abstract data models, their implementations, and t
   **** [[TinkerGraph]]
   **** [[Neo4j Graph Database]]
   **** [[Sesame Sail Quad Store]]
-    ****** [[Sail Implementations]]
   **** [[OrientDB Graph Database]]
   **** FileSystem Graph
 ** Extensions
