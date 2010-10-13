@@ -6,13 +6,36 @@ bq.. The Storage And Inference Layer (Sail) API is a low level System API (SPI) 
 
 p. Many triple and quad-store developers have implemented the Sail interface. Known implementations are itemized below.
 
-# "OpenRDF":http://www.openrdf.org
-  ** "MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705
-  ** "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746
-# "AllegroGraph":http://www.franz.com/agraph/allegrograph/
-# "OWLim":http://www.ontotext.com/owlim/
-# "Open Virtuoso":http://docs.openlinksw.com/virtuoso/
-# "Neo4j":http://neo4j.org
+* "OpenRDF":http://www.openrdf.org ("MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705, "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746)
+
+bc. <depedency>
+   <groupId>com.tinkerpop</groupId>
+   <artifactId>graphdb-deps-sail</artifactId>
+   <version>0.1-SNAPSHOT</version>
+   <packaging>pom</packaging>
+</depedency>
+
+* "Neo4j":http://neo4j.org
+
+bc. <depedency>
+   <groupId>com.tinkerpop</groupId>
+   <artifactId>graphdb-deps-neo4jsail</artifactId>
+   <version>0.1-SNAPSHOT</version>
+   <packaging>pom</packaging>
+</depedency>
+
+* "Linked Data Sail":http://code.google.com/p/ripple/wiki/LinkedDataSail
+
+bc. <depedency>
+   <groupId>com.tinkerpop</groupId>
+   <artifactId>graphdb-deps-lds</artifactId>
+   <version>0.1-SNAPSHOT</version>
+   <packaging>pom</packaging>
+</depedency>
+
+* "AllegroGraph":http://www.franz.com/agraph/allegrograph (*NEED IMPLEMENTATION*)
+* "OWLim":http://www.ontotext.com/owlim/ (*NEED IMPLEMENTATION*)
+* "Open Virtuoso":http://docs.openlinksw.com/virtuoso/ (*NEED IMPLEMENTATION*)
 
 Any of these stores can be manipulated with Blueprints through their Sail interfaces. Here is a list of aspects of RDF that should be understood when dealing with Blueprints over an RDF store.
 
