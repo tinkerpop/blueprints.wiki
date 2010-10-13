@@ -1,3 +1,3 @@
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/tinkerpop-logo-small.jpg!
 
-TinkerGraph is a lightweight in-memory property graph that serves as the reference implementation for the [[property graph model]]. If you have a small graph that can be loaded and saved using the [[GraphML reader and writer library]], then TinkerGraph can be handy to use.
+TinkerGraph is a lightweight in-memory property graph that serves as the reference implementation for the [[property graph model]]. If you have a small graph that can be loaded and saved using the [[GraphML reader and writer library]], then TinkerGraph can be handy to use. Note that there is no dependency requirements to use TinkerGraph as it comes packaged with the Blueprints distribution.
