@@ -9,7 +9,7 @@ Blueprints is a collection of abstract data models, their implementations, and t
 # [[Property Graph Model]]
 ** [[Graph Morphisms]]
 ** [[Property Graph Model Test Suite]]
-** Implementations
+** [[Property Graph Implementations]]
   **** [[TinkerGraph]]
   **** [[Neo4j Graph Database]]
   **** [[Sesame Sail Quad Store]]
