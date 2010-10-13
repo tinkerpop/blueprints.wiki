@@ -18,6 +18,10 @@ bc. <dependency>
   <version>0.2.1-SNAPSHOT</version>
 </dependency>
 
+* Moved to @graphdb-deps@ database dependency management model
+* @OrientGraph@ now implements @TransactionalGraph@ interface
+* Added more test cases to @TransactionalGraphTestSuite@
+
 h3. Version 0.2 (Kermit -- September 22, 2010)
 
 bc. <dependency>
