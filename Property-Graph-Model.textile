@@ -8,8 +8,8 @@ The property graph interfaces are itemized below and in the following sub-sectio
 # *element*: an object that maintains properties (i.e. key/value pair map).
   ** *vertex*: an object that is connected to other objects by edges.
   ** *edge*: an object that connects two vertices.
-# *index*: an object that maintains a index of vertices and edges by their properties.
-  ** *automatic index*: an index that manages itself
+# *index*: an object that maintains a map structure of key/value pairs to elements.
+  ** *automatic index*: an index that manages itself as elements are updated.
 
 In order to aid in the understanding of the various methods defined below, the following diagram identifies the names of the different components of a graph.
 
@@ -59,7 +59,7 @@ bc. public Vertex getOutVertex();
 public Vertex getInVertex();
 public String getLabel();
 
-h2. Index
+h2. Index<T extends Element>
 
 bc. public String getIndexName();
 public Class<T> getIndexClass();
