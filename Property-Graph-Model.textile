@@ -59,7 +59,7 @@ bc. public Vertex getOutVertex();
 public Vertex getInVertex();
 public String getLabel();
 
-h2. Index<T extends Element>
+h2. Index [T extends Element]
 
 bc. public String getIndexName();
 public Class<T> getIndexClass();
