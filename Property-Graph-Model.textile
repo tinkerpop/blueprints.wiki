@@ -1,4 +1,4 @@
-Blueprints provides a property graph data model. The property graph model is made up of a collection of Java interfaces. In order to make a graph framework "Blueprints-enabled", all that is required is that these interfaces be implemented. Moreover, any applications that write to the Blueprints property graph model API can make use of different graph frameworks (i.e. plug and play graph backends). This section will describe the interfaces of the property graph model.
+Blueprints provides a property graph data model. The property graph model is made up of a collection of Java interfaces. In order to make a graph framework "Blueprints-enabled," all that is required is that these interfaces be implemented. Moreover, any applications that write to the Blueprints property graph model API can make use of different graph frameworks (i.e. plug and play graph backends). This section will describe the interfaces of the property graph model.
 
 The property graph interfaces are itemized below and in the following sub-sections, their method signatures presented.
 
