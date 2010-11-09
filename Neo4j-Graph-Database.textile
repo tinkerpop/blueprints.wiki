@@ -16,4 +16,3 @@ If you reviewed the Neo4j slides above (especially slide 15), you would have rea
 # *No user defined element identifiers*: Neo4j is the gatekeeper and creator of vertex and edge identifiers. Thus, when creating a new vertex or edge, the provided object identifier is ignored.
 # *No self-loops*: Neo4j does not allow a vertex to have an outgoing or incoming edge to itself.
 # *Only primitive property values*: Neo4j requires that the value objects in the property map of an element be Java primitives, @java.lang.String@s, or arrays of primitives and @java.lang.String@s.
-# *There exists one reference vertex*: Neo4j creates a single vertex called the "reference vertex" when a new database is created. This vertex can be deleted.
