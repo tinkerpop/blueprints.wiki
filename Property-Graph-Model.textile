@@ -63,6 +63,7 @@ h2. Index [T extends Element]
 
 bc. public String getIndexName();
 public Class<T> getIndexClass();
+public Type getIndexType();
 public void put(String key, Object value, T element);
 public Iterable<T> get(String key, Object value);
 public void remove(String key, Object value, T element);
