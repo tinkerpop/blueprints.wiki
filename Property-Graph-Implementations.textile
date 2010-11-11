@@ -10,3 +10,9 @@ bc. <dependency>
 </dependency>
 
 To tailor to particular implementations, please see the @<dependency/>@ snippets in the subsections that follow in this documentation.
+
+bc. <repository>
+  <id>tinkerpop-repository</id>
+  <name>TinkerPop Maven2 Repository</name>
+  <url>http://tinkerpop.com/maven2</url>
+</repository> 
