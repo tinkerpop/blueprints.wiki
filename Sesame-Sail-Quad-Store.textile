@@ -40,7 +40,7 @@ bc. <depedency>
 Any of these stores can be manipulated with Blueprints through their Sail interfaces. Here is a list of aspects of RDF that should be understood when dealing with Blueprints over an RDF store.
 
 # *No duplicate edges*: RDF considers two edges the same if they share the same subject, predicate, object, and graph. Thus, edges with these in common are, in fact, the same edge.
-# *No indices*: There are no indices as no elements have properties that can not be accessed simply by using @g:id(graph?, object)@.
+# *No indices*: There are no indices as no elements have properties that can not be accessed simply by using @g:id-v(graph?, object)@.
 # *Infinite vertices*: RDF is edge based and as such, every possible vertex exists. It is only when finding outgoing or incoming edges to some vertex do you recognize it within a larger graph structure. For this reason, you can not iterate over all vertices in the graph.
 
 ==<hr/>==
