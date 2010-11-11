@@ -8,9 +8,9 @@ bc. <repository>
 
 ==<hr/>==
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-kermi.png!
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-smurf.png!
 
-h3. Version 0.2.1 (Kermit -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.3 (Smurf -- NOT OFFICIALLY RELEASED YET)
 
 bc. <dependency>
   <groupId>com.tinkerpop</groupId>
@@ -20,7 +20,26 @@ bc. <dependency>
 
 * Moved to @graphdb-deps@ database dependency management model
 * @OrientGraph@ now implements @TransactionalGraph@ interface
-* Added more test cases to @TransactionalGraphTestSuite@
+* Many updates to @TransactionalGraphTestSuite@
+** Large transactions now tested
+** Added timing tests to all tests
+* Updated @Index@ semantics where @get()@ no elements returns an empty iterator, not @null@
+* Updated the @toString()@ method of @TinkerGraph@ to display both vertex and edge counts
+* Removed object document model to focus Blueprints specifically on property graphs
+* Added support for multiple indices
+** Added @IndexableGraph@ interface
+** Added support for manual indexing through @Index@
+** Added support for auto indexing through @AutomaticIndex@
+** Added numerous test cases to the test suite
+* Removed support for TinkerDoc, MongoDB, and CouchDB
+* Updated of @GraphMLReader@
+** More efficient implementation
+** Can specify ids and labels through @_id@ and @_label@ data properties
+* Added @GraphMigrator@ to stream the data in on graph to another
+
+==<hr/>==
+
+!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-kermi.png!
 
 h3. Version 0.2 (Kermit -- September 22, 2010)
 
