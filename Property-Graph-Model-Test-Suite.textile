@@ -14,60 +14,76 @@ There currently exists the following test suites:
 
 h2. Testing a Property Graph Model Implementation
 
-To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, the @SuiteConfiguration@ object is used to specify peculiarities of the underlying framework so that the test suites will known what to expect from the underlying graph.
+To ensure that an implementation of the [[property graph model]] is implemented correctly, a simple "JUnit":http://www.junit.org/ test case of the following form will determine its compliance. Unfortunately, there is no perfect general interface solution that will work regardless of the underlying graph framework, while being specific enough to be useful. For this reason, a @GraphTest@ has public boolean fields that need to be set that specify the peculiarities of the graph framework.
 
 ```java
-public class TinkerGraphTest extends TestCase {
+public class TinkerGraphTest extends GraphTest {
 
-    private static final SuiteConfiguration config = new SuiteConfiguration();
-
-    static {
-        config.allowsDuplicateEdges = true;
-        config.allowsSelfLoops = true;
-        config.requiresRDFIds = false;
-        config.isRDFModel = false;
-        config.supportsVertexIteration = true;
-        config.supportsEdgeIteration = true;
-        config.supportsVertexIndex = true;
-        config.supportsEdgeIndex = true;
-        config.ignoresSuppliedIds = false;
+    public TinkerGraphTest() {
+        this.allowsDuplicateEdges = true;
+        this.allowsSelfLoops = true;
+        this.ignoresSuppliedIds = false;
+        this.isPersistent = false;
+        this.isRDFModel = false;
+        this.supportsVertexIteration = true;
+        this.supportsEdgeIteration = true;
+        this.supportsVertexIndex = true;
+        this.supportsEdgeIndex = true;
     }
 
-    public void testVertexSuite() throws Exception {
-        doSuiteTest(new VertexTestSuite(config));
+    public void testVertexTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new VertexTestSuite(this));
+        printTestPerformance("VertexTestSuite", this.stopWatch());
     }
 
-    public void testEdgeSuite() throws Exception {
-        doSuiteTest(new EdgeTestSuite(config));
+    public void testEdgeTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new EdgeTestSuite(this));
+        printTestPerformance("EdgeTestSuite", this.stopWatch());
     }
 
-    public void testGraphSuite() throws Exception {
-        doSuiteTest(new GraphTestSuite(config));
+    public void testGraphTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new GraphTestSuite(this));
+        printTestPerformance("GraphTestSuite", this.stopWatch());
     }
 
-    public void testAutomaticIndexTestSuite() throws Exception {
-        doSuiteTest(new AutomaticIndexTestSuite(config));
+    public void testIndexableGraphTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new IndexableGraphTestSuite(this));
+        printTestPerformance("IndexableGraphTestSuite", this.stopWatch());
     }
 
     public void testIndexTestSuite() throws Exception {
-        doSuiteTest(new IndexTestSuite(config));
+        this.stopWatch();
+        doTestSuite(new IndexTestSuite(this));
+        printTestPerformance("IndexTestSuite", this.stopWatch());
     }
 
-    public void testIndexableGraphSuite() throws Exception {
-        doSuiteTest(new IndexableGraphTestSuite(config));
+    public void testAutomaticIndexTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new AutomaticIndexTestSuite(this));
+        printTestPerformance("AutomaticIndexTestSuite", this.stopWatch());
     }
 
-    public void testGraphMLReaderSuite() throws Exception {
-        doSuiteTest(new GraphMLReaderTestSuite(config));
+    public void testGraphMLReaderTestSuite() throws Exception {
+        this.stopWatch();
+        doTestSuite(new GraphMLReaderTestSuite(this));
+        printTestPerformance("GraphMLReaderTestSuite", this.stopWatch());
     }
 
-    private void doSuiteTest(final ModelTestSuite suite) throws Exception {
+    public Graph getGraphInstance() {
+        return new TinkerGraph();
+    }
+
+    public void doTestSuite(final TestSuite testSuite) throws Exception {
         String doTest = System.getProperty("testTinkerGraph");
         if (doTest == null || doTest.equals("true")) {
-            for (Method method : suite.getClass().getDeclaredMethods()) {
+            for (Method method : testSuite.getClass().getDeclaredMethods()) {
                 if (method.getName().startsWith("test")) {
                     System.out.println("Testing " + method.getName() + "...");
-                    method.invoke(suite, new TinkerGraph());
+                    method.invoke(testSuite);
                 }
             }
         }
@@ -75,35 +91,44 @@ public class TinkerGraphTest extends TestCase {
 }
 ```
 
-In the @pom.xml@ of Blueprints, you will notice a collection of defined system properties. Use these to ensure that the test cases run properly on your particular system when running @mvn install@.
+In the @pom.xml@ of Blueprints, you will notice a collection of defined system properties. Use these to ensure that the test cases run correctly on your particular system when running @mvn install@.
 
 ```xml
-<plugin>
-    <groupId>org.apache.maven.plugins</groupId>
-    <artifactId>maven-surefire-plugin</artifactId>
-    <version>2.4.2</version>
-    <configuration>
-        <systemProperties>
-            <!-- TINKERGRAPH TEST PROPERTIES -->
-            <property>
-                <name>testTinkerGraph</name>
-                <value>true</value>
-            </property>
-            <!-- NEO4J TEST PROPERTIES -->
-            <property>
-                <name>testNeo4j</name>
-                <value>true</value>
-            </property>
-            <property>
-                <name>neo4jDirectory</name>
-                <value>/tmp/blueprints_test</value>
-            </property>
-            <!-- SAIL TEST PROPERTIES -->
-            <property>
-                <name>testSail</name>
-                <value>true</value>
-            </property>
-        </systemProperties>
-    </configuration>
-</plugin>
+             <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>2.4.2</version>
+                <configuration>
+                    <systemProperties>
+                        <!-- TINKERGRAPH TEST PROPERTIES -->
+                        <property>
+                            <name>testTinkerGraph</name>
+                            <value>true</value>
+                        </property>
+                        <!-- NEO4J TEST PROPERTIES -->
+                        <property>
+                            <name>testNeo4j</name>
+                            <value>true</value>
+                        </property>
+                        <property>
+                            <name>neo4jDirectory</name>
+                            <value>/tmp/blueprints_test</value>
+                        </property>
+                        <!-- SAIL TEST PROPERTIES -->
+                        <property>
+                            <name>testSail</name>
+                            <value>true</value>
+                        </property>
+                        <!-- ORIENTGRAPH TEST PROPERTIES -->
+                        <property>
+                            <name>testOrientGraph</name>
+                            <value>true</value>
+                        </property>
+                        <property>
+                            <name>orientGraphDirectory</name>
+                            <value>/tmp/blueprints_test</value>
+                        </property>
+                    </systemProperties>
+                </configuration>
+            </plugin>
 ```
