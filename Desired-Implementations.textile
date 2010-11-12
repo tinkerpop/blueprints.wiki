@@ -4,7 +4,7 @@ It is a time consuming process to maintain Blueprints implementations as graph d
 
 Below is a list of desired implementations. This list is not intended to be exhaustive. Please feel free to add to the list.
 
-* "InfiniteGraph":http://www.infinitegraph.com/
+* "InfiniteGraph":http://www.infinitegraph.com/ (currently in development)
 * "InfoGrid":http://infogrid.org/
 * "DEX":http://www.sparsity-technologies.com/dex.php
 * "sones":http://www.sones.com/
