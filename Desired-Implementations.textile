@@ -1,6 +1,6 @@
-Maintaining Blueprints implementations, as graph database/framework versions and features change, is a time consuming endeavor. To better support the space of all such backends, many developers focusing on a particular implementations is an ideal way of ensuring that Blueprints has wide reach and is always consistent with backend developments. If there is a graph database/framework that is currently not supported by Blueprints and you are an expert with that system, please contribute.
+It is a time consuming process to maintain Blueprints implementations as graph database/framework versions and features change. Many developers focusing on a particular implementations is an ideal way of ensuring that Blueprints has wide reach and is always consistent with the latest developments. If there is a graph database/framework that is currently not supported by Blueprints and you are an expert with that system, please contribute an implementation.
 
-Below is a list of desired implementations:
+Below is a list of desired implementations. This list is not intended to be exhaustive, please feel free to add to this list.
 
 * "InfiniteGraph":http://www.infinitegraph.com/
 * "InfoGrid":http://infogrid.org/
@@ -9,6 +9,7 @@ Below is a list of desired implementations:
 * "vertexdb":http://www.dekorte.com/projects/opensource/vertexdb/
 * "Redis":http://code.google.com/p/redis/ (see "Blueredis":https://github.com/dmitriid/blueredis)
 * Sail-based RDF Stores
+** "4Store":http://4store.org/
 ** "AllegroGraph":http://www.franz.com/agraph/allegrograph/
 ** "OpenVirtuoso":http://virtuoso.openlinksw.com/
 ** "OWLim":http://www.ontotext.com/owlim/
