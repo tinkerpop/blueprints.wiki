@@ -21,7 +21,7 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
   **** [[Desired Implementations]] (help contribute)
 ** Extensions
   **** [[GraphML Reader and Writer Library]]
-  **** JUNG Graph Implementation
+  **** [[JUNG Graph Implementation]]
 # [[Release Notes]]
 
 ==<hr/>==
