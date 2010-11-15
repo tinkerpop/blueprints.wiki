@@ -14,7 +14,7 @@ for (Vertex vertex : graph.getVertices()) {
   System.out.println("The PageRank score of " + vertex + " is: " + pageRank.getVertexScore(vertex));
 }
 ```
-For those interested in visualization.
+For those interested in visualization, the visualization provided at the beginning of this page is done with the following.
 
 bc. <dependency>
   <groupId>net.sf.jung</groupId>
