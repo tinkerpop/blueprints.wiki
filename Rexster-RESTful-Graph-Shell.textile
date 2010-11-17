@@ -1,0 +1,1 @@
+!https://github.com/tinkerpop/rexster/raw/master/doc/images/rexster-logo.png!
