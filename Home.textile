@@ -1,6 +1,6 @@
 !http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-logo.png!
 
-Blueprints is a collection of interfaces, implementations, and test suites for the property graph data model. Blueprints is analogous to the "JDBC":http://en.wikipedia.org/wiki/Java_Database_Connectivity, but for graph databases. As such, it provides a common set of interfaces to allow developers to plug-and-play their graph database backend. Moreover, software written atop Blueprints works for all Blueprints-enabled graph databases (e.g. "Pipes":http://pipes.tinkerpop.com, "Gremlin":http://gremlin.tinkerpop.com, "Rexster":http://rexster.tinkerpop.com, etc.). The documentation herein will provide information regarding the use of Blueprints.[1]
+Blueprints is a collection of interfaces, implementations, and test suites for the property graph data model. Blueprints is analogous to the "JDBC":http://en.wikipedia.org/wiki/Java_Database_Connectivity, but for graph databases. As such, it provides a common set of interfaces to allow developers to plug-and-play their graph database backend. Moreover, software written atop Blueprints works over all Blueprints-enabled graph databases (e.g. "Pipes":http://pipes.tinkerpop.com, "Gremlin":http://gremlin.tinkerpop.com, "Rexster":http://rexster.tinkerpop.com, etc.). The documentation herein will provide information regarding the use of Blueprints.[1]
 
 * Blueprints 0.3 (COMING SOON)
 * Blueprints 0.2 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.2/api/
@@ -17,7 +17,7 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
   **** [[Neo4j Graph Database]]
   **** [[Sesame Sail Quad Store]]
   **** [[OrientDB Graph Database]]
-  **** Rexster RESTful Graph Shell
+  **** [[Rexster RESTful Graph Shell]]
   **** FileSystem Graph
   **** [[Desired Implementations]] (help contribute)
 ** Extensions
