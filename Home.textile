@@ -17,7 +17,7 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
   **** [[Neo4j Graph Database]]
   **** [[Sesame Sail Quad Store]]
   **** [[OrientDB Graph Database]]
-  **** ReXster RESTful Graph Shell
+  **** Rexster RESTful Graph Shell
   **** FileSystem Graph
   **** [[Desired Implementations]] (help contribute)
 ** Extensions
