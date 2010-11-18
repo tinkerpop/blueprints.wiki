@@ -14,7 +14,7 @@ for (Vertex vertex : graph.getVertices()) {
   System.out.println("The PageRank score of " + vertex + " is: " + pageRank.getVertexScore(vertex));
 }
 ```
-For those interested in visualization, the visualization provided at the beginning of this page is done with the following.
+For those interested in visualization, the visualization provided at the beginning of this page is done with the following. For more advanced usage of @JungGraph@ and JUNG visualization, please see "Wrender":http://wrender.tinkerpop.com.
 
 bc. <dependency>
   <groupId>net.sf.jung</groupId>
