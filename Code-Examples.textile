@@ -1,4 +1,4 @@
-This section will provide a collection of code examples that work with the Blueprints graph API. The in-memory TinkerGraph database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases. These code examples can be found in the main Blueprints distribution "at this location":https://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/impls/tg/CodeExamples.java.
+This section will provide a collection of code examples that work with the Blueprints graph API. The in-memory "TinkerGraph":http://github.com/tinkerpop/blueprints/wiki/TinkerGraph database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases. These code examples can be found in the main Blueprints distribution "at this location":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/impls/tg/CodeExamples.java.
 
 ==<hr/>==
 
@@ -13,3 +13,22 @@ a.setProperty("name", "peter");
 Edge e = graph.addEdge(null, a, b, "knows");
 graph.shutdown();
 ```
+==<hr/>==
+
+Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex @1@ from the graph by its @id@. Print some information about the vertex. Iterate through the outgoing edges of the vertex and print the edges.
+
+```java
+Graph graph = TinkerGraphFactory.createTinkerGraph();
+Vertex a = graph.getVertex("1");
+System.out.println("vertex " + a.getId() + " has name " + a.getProperty("name"));
+for(Edge e : a.getOutEdges()) {
+  System.out.println(e);
+}
+```
+
+The System.out after the code executes is:
+
+bc. vertex 1 has name marko
+e[7][1-knows->2]
+e[9][1-created->3]
+e[8][1-knows->4]
