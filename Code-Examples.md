@@ -1,1 +1,0 @@
-This section will provide a collection of code examples that work with the Blueprints graph API.
