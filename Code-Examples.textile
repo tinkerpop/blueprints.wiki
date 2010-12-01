@@ -1,6 +1,6 @@
-This section will provide a collection of code examples that work with the Blueprints graph API. The in-memory "TinkerGraph":http://github.com/tinkerpop/blueprints/wiki/TinkerGraph database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases. These code examples can be found in the main Blueprints distribution "at this location":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/impls/tg/CodeExamples.java.
+This section will provide a collection of code examples that work with the Blueprints graph API. The in-memory [[TinkerGraph]] database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases. These code examples can be found in the main Blueprints distribution "at this location":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/impls/tg/CodeExamples.java.
 
-==<hr/>==
+h3. Create a Simple Graph
 
 Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Shutdown the graph.
 
@@ -13,7 +13,8 @@ a.setProperty("name", "peter");
 Edge e = graph.addEdge(null, a, b, "knows");
 graph.shutdown();
 ```
-==<hr/>==
+
+h3. Iterate through the Edges of a Vertex
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex @1@ from the graph by its @id@. Print some information about the vertex. Iterate through the outgoing edges of the vertex and print the edges.
 
@@ -32,3 +33,17 @@ bc. vertex 1 has name marko
 e[7][1-knows->2]
 e[9][1-created->3]
 e[8][1-knows->4]
+
+h3. Use Indices to Get a Vertex by its Property
+
+Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. [[TinkerGraph]] implements the @IndexableGraph@ interface. Get the standard vertex index and then get all vertices named @marko@. Given that there is only one, we can simple next the first vertex out of the returned iterable. Print some information about the vertex.
+
+```java
+Graph graph = TinkerGraphFactory.createTinkerGraph();
+Vertex a = ((IndexableGraph)graph).getIndex(Index.VERTICES, Vertex.class).get("name", "marko").iterator().next();
+System.out.println("vertex " + a.getId() + " has age " + a.getProperty("age"));
+```
+
+The System.out after the code executes is:
+
+bc. vertex 1 has age 29
