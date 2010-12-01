@@ -4,6 +4,8 @@ This section will provide a collection of code examples that work with the Bluep
 # "Iterate through the Edges of a Vertex":#edge
 # "Use Indices to Get a Vertex by its Property":#index
 
+==<hr/>==
+
 h3(#create). Create a Simple Graph
 
 Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Shutdown the graph.
