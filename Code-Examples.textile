@@ -25,6 +25,8 @@ graph.shutdown();
 
 h3(#elements). Iterate through the Elements of a Graph
 
+Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Iterate through all the vertices and print them to @System.out@. Iterate through all the edges and print them to @System.out@.
+
 ```java
 public void testIteratingGraph() {
   Graph graph = TinkerGraphFactory.createTinkerGraph();
