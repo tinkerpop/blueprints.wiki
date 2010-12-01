@@ -9,17 +9,21 @@ This section will provide a collection of code examples that work with the Bluep
 
 h3(#create). Create a Simple Graph
 
-Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Shutdown the graph.
+Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Print the components of the graph.
 
 ```java
 Graph graph = new TinkerGraph();
 Vertex a = graph.addVertex(null);
 Vertex b = graph.addVertex(null);
 a.setProperty("name", "marko");
-a.setProperty("name", "peter");
+b.setProperty("name", "peter");
 Edge e = graph.addEdge(null, a, b, "knows");
-graph.shutdown();
+System.out.println(e.getOutVertex().getProperty("name") + "--" + e.getLabel() + "-->" + e.getInVertex().getProperty("name"));
 ```
+
+The @System.out@ after the code executes is:
+
+bc. marko--knows-->peter
 
 ==<hr/>==
 
