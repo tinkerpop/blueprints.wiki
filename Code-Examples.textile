@@ -1,6 +1,7 @@
 This section will provide a collection of code examples that work with the Blueprints graph API. The in-memory [[TinkerGraph]] database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases. These code examples can be found in the main Blueprints distribution "at this location":http://github.com/tinkerpop/blueprints/blob/master/src/test/java/com/tinkerpop/blueprints/pgm/impls/tg/CodeExamples.java.
 
 # "Create a Simple Graph":#create
+# "Iterate through the Elements of a Graph":#elements
 # "Iterate through the Edges of a Vertex":#edge
 # "Use Indices to Get a Vertex by its Property":#index
 
@@ -20,6 +21,41 @@ Edge e = graph.addEdge(null, a, b, "knows");
 graph.shutdown();
 ```
 
+==<hr/>==
+
+h3(#elements). Iterate through the Elements of a Graph
+
+```java
+public void testIteratingGraph() {
+  Graph graph = TinkerGraphFactory.createTinkerGraph();
+  System.out.println("Vertices of " + graph);
+  for (Vertex vertex : graph.getVertices()) {
+    System.out.println(vertex);
+  }
+  System.out.println("Edges of " + graph);
+  for (Edge edge : graph.getEdges()) {
+    System.out.println(edge);
+   }
+}
+```
+
+The @System.out@ after the code executes is:
+
+bc. Vertices of tinkergraph[vertices:6 edges:6]
+v[3]
+v[2]
+v[1]
+v[6]
+v[5]
+v[4]
+Edges of tinkergraph[vertices:6 edges:6]
+e[10][4-created->5]
+e[7][1-knows->2]
+e[9][1-created->3]
+e[8][1-knows->4]
+e[11][4-created->3]
+e[12][6-created->3]
+
 h3(#edge). Iterate through the Edges of a Vertex
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex @1@ from the graph by its @id@. Print some information about the vertex. Iterate through the outgoing edges of the vertex and print the edges.
@@ -33,7 +69,7 @@ for(Edge e : a.getOutEdges()) {
 }
 ```
 
-The System.out after the code executes is:
+The @System.out@ after the code executes is:
 
 bc. vertex 1 has name marko
 e[7][1-knows->2]
@@ -50,6 +86,6 @@ Vertex a = ((IndexableGraph)graph).getIndex(Index.VERTICES, Vertex.class).get("n
 System.out.println("vertex " + a.getId() + " has age " + a.getProperty("age"));
 ```
 
-The System.out after the code executes is:
+The @System.out@ after the code executes is:
 
 bc. vertex 1 has age 29
