@@ -9,7 +9,20 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
 
 ==<hr/>==
 
+```java
+Graph graph = new TinkerGraph();
+Vertex a = graph.addVertex(null);
+Vertex b = graph.addVertex(null);
+a.setProperty("name","marko");
+b.setProperty("name","peter");
+Edge e = graph.addEdge(null, a, b, "knows");
+graph.shutdown();
+```
+
+==<hr/>==
+
 # [[Property Graph Model]]
+** [[Code Examples]]
 ** [[Graph Morphisms]]
 ** [[Property Graph Model Test Suite]]
 ** [[Property Graph Implementations]]
