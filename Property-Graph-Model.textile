@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
 
 Blueprints provides a set of interfaces for the property graph data model. An example instance is diagrammed above. In order to make a data management system "Blueprints-enabled," these interfaces must be implemented. Any applications that bind to the Blueprints property graph model API can make use of different data management systems (i.e. plug and play graph backends). 
 
@@ -15,7 +15,7 @@ The property graph interfaces are itemized below and in the following sub-sectio
 
 In order to aid in the understanding of the various methods defined below, the following diagram identifies the names of the different components of a graph.
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
 
 h2. Graph
 
