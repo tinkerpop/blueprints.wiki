@@ -1,6 +1,6 @@
 In the world of graphs, there are numerous "graph types":http://en.wikipedia.org/wiki/Graph_%28mathematics%29. The diagram below describes the important feature of a collection of common graph types. Note that many of these types can be mixed and matched. For example, the [[property graph model]] of Blueprints can be seen as a *vertex/edge-labeled/attributed, directed, multi-graph*.
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types.jpg!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types.jpg!
 
 * *half-edge graph*: a unary edge graph where an edge connects only one vertex.
 * *multi-graph*: when edges are labeled, the various ways in which vertices are related can be denoted.
@@ -19,4 +19,4 @@ In the world of graphs, there are numerous "graph types":http://en.wikipedia.org
 
 The [[property graph model]] is a convenient graph data model. From the standpoint of a property graph its easy to represent other graph types. The following diagram provides the "morphisms":http://en.wikipedia.org/wiki/Morphism that go from one graph type to another. Note that a "hypergraph":http://en.wikipedia.org/wiki/Hypergraph can be modeled using a property graph, though its not as straightforward as modeling other graph types (see "modeling hypergraphs":http://wiki.github.com/tinkerpop/gremlin/modeling-hypergraphs in the "Gremlin":http://gremlin.tinkerpop.com documentation).
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-types-morphisms.jpg!
