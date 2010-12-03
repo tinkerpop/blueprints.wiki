@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-logo.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-logo.png!
 
 Blueprints is a collection of interfaces, implementations, and test suites for the property graph data model. Blueprints is analogous to the "JDBC":http://en.wikipedia.org/wiki/Java_Database_Connectivity, but for graph databases. As such, it provides a common set of interfaces to allow developers to plug-and-play their graph database backend. Moreover, software written atop Blueprints works over all Blueprints-enabled graph databases (e.g. "Pipes":http://pipes.tinkerpop.com, "Gremlin":http://gremlin.tinkerpop.com, "Rexster":http://rexster.tinkerpop.com, etc.). The documentation herein will provide information regarding the use of Blueprints.[1]
 
