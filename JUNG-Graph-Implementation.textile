@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/jung-visualization.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/jung-visualization.png!
 
 Blueprints provides an implementation of the "JUNG":http://jung.sourceforge.net/ @edu.uci.ics.jung.graph.Graph<Vertex, Edge>@ interface called @com.tinkerpop.blueprints.pgm.jung.JungGraph@.
 
