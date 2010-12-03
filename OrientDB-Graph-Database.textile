@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/orientdb-logo.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/orientdb-logo.png!
 
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
