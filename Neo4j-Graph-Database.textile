@@ -1,4 +1,4 @@
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
 
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
