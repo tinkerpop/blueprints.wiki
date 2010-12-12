@@ -9,8 +9,22 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
 
 ==<hr/>==
 
+```text
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>blueprints</artifactId>
+  <version>0.2.1-SNAPSHOT</version>
+</dependency>
+<depedency>
+   <groupId>com.tinkerpop</groupId>
+   <artifactId>graphdb-deps-neo4j</artifactId>
+   <version>0.1-SNAPSHOT</version>
+   <packaging>pom</packaging>
+</depedency>
+```
+
 ```java
-Graph graph = new TinkerGraph();
+Graph graph = new Neo4jGraph("/tmp/my_graph");
 Vertex a = graph.addVertex(null);
 Vertex b = graph.addVertex(null);
 a.setProperty("name","marko");
