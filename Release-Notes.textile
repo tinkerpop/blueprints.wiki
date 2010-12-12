@@ -8,7 +8,7 @@ bc. <repository>
 
 ==<hr/>==
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-smurf.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-smurf.png!
 
 h3. Version 0.3 (Smurf -- NOT OFFICIALLY RELEASED YET)
 
@@ -39,7 +39,7 @@ bc. <dependency>
 
 ==<hr/>==
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-kermi.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-kermi.png!
 
 h3. Version 0.2 (Kermit -- September 22, 2010)
 
@@ -66,7 +66,7 @@ Blueprints 0.2 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0
 
 ==<hr/>==
 
-!http://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bob-the-builder.png!
 
 h3. Version 0.1.1 (Bob the Builder -- March 7, 2010)
 
