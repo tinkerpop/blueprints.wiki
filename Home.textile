@@ -9,7 +9,7 @@ Blueprints is a collection of interfaces, implementations, and test suites for t
 
 ==<hr/>==
 
-```text
+```xml
 <dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
