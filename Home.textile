@@ -30,6 +30,7 @@ Vertex b = graph.addVertex(null);
 a.setProperty("name","marko");
 b.setProperty("name","peter");
 Edge e = graph.addEdge(null, a, b, "knows");
+e.setProperty("since", 2006);
 graph.shutdown();
 ```
 
