@@ -36,22 +36,25 @@ graph.shutdown();
 
 ==<hr/>==
 
-# [[Property Graph Model]]
+# Introduction
+** [[Property Graph Model]]
 ** [[Code Examples]]
 ** [[Graph Morphisms]]
 ** [[Property Graph Model Test Suite]]
-** [[Property Graph Implementations]]
-  **** [[TinkerGraph]]
-  **** [[Neo4j Graph Database]]
-  **** [[Sesame Sail Quad Store]]
-  **** [[OrientDB Graph Database]]
-  **** [[Rexster RESTful Graph Shell]]
-  **** FileSystem Graph
-  **** [[Desired Implementations]] (help contribute)
-** Extensions
-  **** [[GraphML Reader and Writer Library]]
-  **** [[JUNG Graph Implementation]]
-# [[Release Notes]]
+# [[Property Graph Implementations]]
+  ** [[TinkerGraph]]
+  ** [[Neo4j Graph Database]]
+  ** [[Sesame Sail Quad Store]]
+  ** [[OrientDB Graph Database]]
+  ** [[Rexster RESTful Graph Shell]]
+  ** FileSystem Graph
+  ** [[Desired Implementations]] (help contribute)
+# Extensions
+  ** [[GraphML Reader and Writer Library]]
+  ** [[JUNG Graph Implementation]]
+# Conclusion
+  ** [[Release Notes]]
+  ** Acknowledgments
 
 ==<hr/>==
 
