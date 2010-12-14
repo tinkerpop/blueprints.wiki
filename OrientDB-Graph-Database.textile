@@ -1,11 +1,13 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/orientdb-logo.png!
 
-bc. <depedency>
+```xml
+<depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-orientdb</artifactId>
    <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+```
 
 ```java
 Graph graph = new OrientGraph("local:/tmp/orient");
