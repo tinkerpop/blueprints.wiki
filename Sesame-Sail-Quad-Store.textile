@@ -11,27 +11,41 @@ p. Many triple and quad-store developers have implemented the Sail interface. Kn
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-sail</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+
+```java
+Graph graph = new MemoryStoreSailGraph();
+Graph graph = new NativeStoreSailGraph("/tmp/nativestore");
+```
 
 * "Neo4j":http://neo4j.org
 
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-neo4jsail</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+
+```java
+Graph graph = new Neo4jSailGraph("/tmp/neo4jsail");
+```
 
 * "Linked Data Sail":http://code.google.com/p/ripple/wiki/LinkedDataSail
 
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-lds</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+
+```java
+Graph graph = new LinkedDataSailGraph(new MemoryStoreGraph());
+Vertex v = graph.getVertex("http://dbpedia.org/resource/Graph_Database");
+```
 
 * "AllegroGraph":http://www.franz.com/agraph/allegrograph (*NEED IMPLEMENTATION*)
 * "OWLim":http://www.ontotext.com/owlim/ (*NEED IMPLEMENTATION*)
