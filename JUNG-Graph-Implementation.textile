@@ -16,11 +16,13 @@ for (Vertex vertex : graph.getVertices()) {
 ```
 For those interested in visualization, the visualization provided at the beginning of this page is done with the following. For more advanced usage of @JungGraph@ and JUNG visualization, please see "Wrender":http://wrender.tinkerpop.com.
 
-bc. <dependency>
+```xml
+<dependency>
   <groupId>net.sf.jung</groupId>
   <artifactId>jung-visualization</artifactId>
   <version>2.0</version>
 </dependency>
+```
 
 ```java
 public static void main(String[] args) {
