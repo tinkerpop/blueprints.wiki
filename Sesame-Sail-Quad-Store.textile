@@ -20,7 +20,7 @@ Graph graph = new MemoryStoreSailGraph();
 Graph graph = new NativeStoreSailGraph("/tmp/nativestore");
 ```
 
-* "Neo4j":http://neo4j.org
+* "Neo4j Sail":http://neo4j.org
 
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
