@@ -3,9 +3,13 @@
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-neo4j</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+
+```java
+Graph graph = new Neo4jGraph("/tmp/neo4j");
+```
 
 "Neo Technology":http://neotechnology.com are the developers of the "Neo4j graph database":http://neo4j.org. For a fine summary of the Neo4j graph database, please review the following presentation.
 
