@@ -3,9 +3,13 @@
 bc. <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-orientdb</artifactId>
-   <version>0.1-SNAPSHOT</version>
+   <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+
+```java
+Graph graph = new OrientGraph("local:/tmp/orient");
+```
 
 "Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientechnologies.com/orient-db.htm. OrientDB is pure to the property graph model.
 
