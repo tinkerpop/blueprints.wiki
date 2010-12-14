@@ -53,8 +53,8 @@ graph.shutdown();
   ** [[GraphML Reader and Writer Library]]
   ** [[JUNG Graph Implementation]]
 # Conclusion
-  ** [[Release Notes]]
   ** Acknowledgments
+  ** [[Release Notes]]
 
 ==<hr/>==
 
