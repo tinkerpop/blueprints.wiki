@@ -1,25 +1,36 @@
 All releases can be accessed through the TinkerPop Maven2 repository identified below.
 
-bc. <repository>
+```xml
+<repository>
   <id>tinkerpop-repository</id>
   <name>TinkerPop Maven2 Repository</name>
   <url>http://tinkerpop.com/maven2</url>
 </repository>
+```
 
 ==<hr/>==
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-smurf.png!
 
-h3. Version 0.3 (Smurf -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.3 (Smurf -- December 14, 2010)
 
-bc. <dependency>
+```xml
+<dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
-  <version>0.2.1-SNAPSHOT</version>
+  <version>0.3</version>
 </dependency>
+```
 
-* Moved to @graphdb-deps@ database dependency management model
+Blueprints 0.3 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.3/api/
+
+* Moved to @graphdb-deps-*@ database dependency management model
+** Neo4j 1.2.M05
+** OrientDB 0.9.24.1
+** Sail 2.3.1
+** Rexster 0.1
 * Removed object document model to focus Blueprints specifically on property graphs
+** Removed support for TinkerDoc, MongoDB, and CouchDB
 * @OrientGraph@ now implements @TransactionalGraph@ interface
 * Many updates to @TransactionalGraphTestSuite@
 ** Large transactions now tested
@@ -29,7 +40,6 @@ bc. <dependency>
 * Added support for multiple indices
 ** Added @IndexableGraph@, @Index@, and @AutomaticIndex@ interfaces
 ** Added numerous test cases to the test suite
-* Removed support for TinkerDoc, MongoDB, and CouchDB
 * Updated @GraphMLReader@
 ** More efficient implementation
 ** Can specify ids and labels through @_id@ and @_label@ data properties
@@ -43,11 +53,13 @@ bc. <dependency>
 
 h3. Version 0.2 (Kermit -- September 22, 2010)
 
-bc. <dependency>
+```xml
+<dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
   <version>0.2</version>
 </dependency>
+```
 
 Blueprints 0.2 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.2/api/
 
@@ -70,11 +82,13 @@ Blueprints 0.2 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0
 
 h3. Version 0.1.1 (Bob the Builder -- March 7, 2010)
 
-bc. <dependency>
+```xml
+<dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
   <version>0.1.1</version>
 </dependency>
+```
 
 Blueprints 0.1.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.1.1/api/
 
@@ -88,11 +102,13 @@ Blueprints 0.1.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints
 
 h3. Version 0.1 (Bob the Builder -- February 9, 2010)
 
-bc. <dependency>
+```xml
+<dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>blueprints</artifactId>
   <version>0.1</version>
 </dependency>
+```
 
 Blueprints 0.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.1/api/
 
