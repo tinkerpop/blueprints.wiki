@@ -1,11 +1,13 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
 
-bc. <depedency>
+```xml
+<depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-neo4j</artifactId>
    <version>0.3</version>
    <packaging>pom</packaging>
 </depedency>
+```
 
 ```java
 Graph graph = new Neo4jGraph("/tmp/neo4j");
