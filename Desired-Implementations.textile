@@ -10,7 +10,7 @@ Below is a list of desired implementations. This list is not intended to be exha
 * "sones":http://www.sones.com/
 * "vertexdb":http://www.dekorte.com/projects/opensource/vertexdb/
 * "Redis":http://code.google.com/p/redis/ (see "Blueredis":https://github.com/dmitriid/blueredis)
-* Sail-based RDF Stores
+* Sail-based RDF Stores (very easy to do as only a @Sail@ constructor is needed)
 ** "4Store":http://4store.org/
 ** "AllegroGraph":http://www.franz.com/agraph/allegrograph/
 ** "OpenVirtuoso":http://virtuoso.openlinksw.com/
