@@ -11,7 +11,8 @@ Below is the GraphML representation of the graph diagrammed above. Here are some
     **** *edge*: the beginning of an edge representation
       ****** *data*: the key/value data associated with a graph element
 
-bc. <?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns">
     <key id="weight" for="edge" attr.name="weight" attr.type="float"/>
     <key id="name" for="node" attr.name="name" attr.type="string"/>
@@ -62,3 +63,4 @@ bc. <?xml version="1.0" encoding="UTF-8"?>
         </edge>
     </graph>
 </graphml>
+```
