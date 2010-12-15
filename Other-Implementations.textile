@@ -4,4 +4,4 @@ Blueprints is a collection of interfaces. If these interfaces are implemented, t
 
 The naming convention for @impls@ and @oupls@ is as such.
   * @XXXGraph@: An implementation of the @Graph@ interface. @XXX@ is modeled as a @Graph@.
-  * @GraphXXX@: An implementation of the @XXX@ interface. @Graph@ is modeling a an @XXX@.
+  * @GraphXXX@: An implementation of the @XXX@ interface. @Graph@ is modeled as an @XXX@.
