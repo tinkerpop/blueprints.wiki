@@ -52,7 +52,7 @@ graph.shutdown();
   ** [[Desired Implementations]] (help contribute)
 # [[Other Implementations]]
   **  [[JUNG Graph Implementation]]
-  ** Sesame Sail Implementation
+  ** Sesame Sail Implementation (coming soon)
 # Extensions
   ** [[GraphML Reader and Writer Library]]
 # Conclusion
