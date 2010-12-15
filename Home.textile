@@ -49,9 +49,11 @@ graph.shutdown();
   ** [[Rexster RESTful Graph Shell]]
   ** FileSystem Graph
   ** [[Desired Implementations]] (help contribute)
+# [[Other Implementations]]
+  **  [[JUNG Graph Implementation]]
+  ** Sail Implementation
 # Extensions
   ** [[GraphML Reader and Writer Library]]
-  ** [[JUNG Graph Implementation]]
 # Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
