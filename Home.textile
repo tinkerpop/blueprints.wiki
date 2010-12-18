@@ -39,9 +39,11 @@ graph.shutdown();
 
 # Introduction
 ** [[Property Graph Model]]
-** [[Code Examples]]
 ** [[Graph Morphisms]]
 ** [[Property Graph Model Test Suite]]
+** [[Code Examples]]
+  **** Handling Indices
+  **** Handling Transactions
 # [[Property Graph Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Graph Database]]
