@@ -1,4 +1,4 @@
-A @Graph@ that implements @TransactionalGraph@ is a graph that supports Blueprints-style transactions. A @TransactionalGraph@ has the following methods.
+A @Graph@ that implements the @TransactionalGraph@ interface is a graph that supports Blueprints-style transactions. A @TransactionalGraph@ has the following methods:
 
 ```java
 public void setTransactionMode(Mode mode);
@@ -9,7 +9,7 @@ public void stopTransaction(Conclusion conclusion);
 
 h2. Transaction Mode
 
-A @TransactionalGraph@ supports two modes @Mode.AUTOMATIC@ and @Mode.MANUAL@. In automatic transaction mode, every manipulation to the graph (e.g. set/remove property, add/remove vertex, add/remove edge) is wrapped into a transaction and committed when the respective method completes. In this way, the developer does not need to start and stop transactions as this is automatically handled by the implementation. Upon construction, every @TransactionalGraph@ is in automatic transaction model. In manual transaction mode, the developer is required to manually start and stop transactions when editing the graph.
+A @TransactionalGraph@ supports two modes @Mode.AUTOMATIC@ and @Mode.MANUAL@. In automatic transaction mode, every manipulation of the graph (e.g. set/remove property, add/remove vertex, add/remove edge) is automatically wrapped in a transaction and committed when the respective method completes. In this way, the developer does not need to start and stop transactions as this is automatically handled by the implementation. Upon construction, every @TransactionalGraph@ is in automatic transaction model. In manual transaction mode, the developer is required to manually start and stop transactions when editing the graph. Note that automatic transactions are useful in terms of simplfying code, but are less performant than manual transactions.
 
 h2. Manual Transactions
 
