@@ -12,7 +12,7 @@ h2. Manual Indices
 There are two types of indices: @Type.AUTOMATIC@ and @Type.MANUAL@. A manual index requires the developer to manually put, get, and remove elements from the index. To create a manual index of vertices, do the following:
 
 ```java
-Index<Vertex> index = graph.createIndex("an_index", Vertex.class, Type.MANUAL);
+Index<Vertex> index = graph.createIndex("test-idx", Vertex.class, Type.MANUAL);
 ```
 
 The @Index@ interface has the following methods:
@@ -26,7 +26,7 @@ public Iterable<T> get(String key, Object value);
 public void remove(String key, Object value, T element);
 ```
 
-Given the @index@ class created previous, to add, query, and remove a vertex from this index, do the following:
+Given the @index@ object created previous, to add, query, and remove a vertex from this index, do the following:
 
 ```java
 index.put("a_key","a_value",vertex);
@@ -34,3 +34,21 @@ Iterable<Vertex> results = index.get("a_key","a_value");
 index.remove("a_key","a_value",vertex);
 ```
 With manual indices, the developer must be cognizant of maintaining the index with these methods.
+
+h2. Automatic Indices
+
+When the developer does not wish to maintain an index, the developer can rely on indices of @Type.AUTOMATIC@. An automatic index will automatically @put@ and @remove@ elements from an index as the element mutates. That is, an automatic index indexes the properties of an element where the property key is the key and the property value is the value. As these properties change, an automatic index automatically reflects these changes. To create an automatic index, do the following:
+
+```java
+Index<Vertex> autoIndex = graph.createIndex("test-aidx", Vertex.class, Type.AUTOMATIC);
+```
+
+The @AutomaticIndex@ interface extends @Index@ and provides, along with the @Index@ methods, the following methods:
+
+```java
+public void addAutoIndexKey(String key);
+public void removeAutoIndexKey(String key);
+public Set<String> getAutoIndexKeys();
+```
+
+An @AutomaticIndex@, when initially created will index all newly created vertices by all their properties. This is because @getAutoIndexKeys()@ returns @null@, where @null@ serves to denote wildcard. To restrict the index to be aware of only certain properties, use @addAutoIndexKey(String key)@.
