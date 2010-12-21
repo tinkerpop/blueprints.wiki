@@ -29,9 +29,9 @@ public void remove(String key, Object value, T element);
 Given the @index@ object created previous, to add, query, and remove a vertex from this index, do the following:
 
 ```java
-index.put("a_key","a_value",vertex);
-Iterable<Vertex> results = index.get("a_key","a_value");
-index.remove("a_key","a_value",vertex);
+index.put("name","peter",vertex);
+Iterable<Vertex> results = index.get("name","peter");
+index.remove("name","peter",vertex);
 ```
 
 With manual indices, the developer must be cognizant of maintaining the index with these methods.
