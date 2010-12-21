@@ -33,6 +33,7 @@ index.put("a_key","a_value",vertex);
 Iterable<Vertex> results = index.get("a_key","a_value");
 index.remove("a_key","a_value",vertex);
 ```
+
 With manual indices, the developer must be cognizant of maintaining the index with these methods.
 
 h2. Automatic Indices
@@ -51,4 +52,17 @@ public void removeAutoIndexKey(String key);
 public Set<String> getAutoIndexKeys();
 ```
 
-An @AutomaticIndex@, when initially created will index all newly created vertices by all their properties. This is because @getAutoIndexKeys()@ returns @null@, where @null@ serves to denote wildcard. To restrict the index to be aware of only certain properties, use @addAutoIndexKey(String key)@.
+An @AutomaticIndex@, when initially created will index all newly created vertices by all their properties. This is because @getAutoIndexKeys()@ returns @null@, where @null@ serves to denote wildcard. To restrict the index to be aware of only certain properties, use @addAutoIndexKey(String key)@. Here is an example of all this together:
+
+```java
+autoIndex.addAutoIndexKey("name");
+Vertex a = graph.addVertex(null);
+a.setProperty("name","pavel");
+a.setProperty("country","belarus");
+Iterable<Vertex> results = autoIndex.get("name","pavel");
+// results contains vertex a
+results = autoIndex.get("country","belarus");
+// results does not contain vertex a
+```
+
+*Note*: When an @IndexableGraph@ is created a new (not constructed, but when there is no historic persistence), it comes with two automatic indices named @Index.VERTICES@ and @Index.EDGES@. These indices automatically index any created vertices and edges, respectively. If these indices are not desired, simply @graph.dropIndex(Index.VERTICES)@ and @graph.dropIndex(Index.EDGES)@ before adding elements.
