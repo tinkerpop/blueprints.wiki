@@ -5,9 +5,7 @@ This section will provide a collection of code examples that work with the Bluep
 # "Iterate through the Edges of a Vertex":#edge
 # "Use Indices to Get a Vertex by its Property":#index
 
-==<hr/>==
-
-h3(#create). Create a Simple Graph
+h2(#create). Create a Simple Graph
 
 Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Print the components of the graph.
 
@@ -25,9 +23,7 @@ The @System.out@ after the code executes is:
 
 bc. marko--knows-->peter
 
-==<hr/>==
-
-h3(#elements). Iterate through the Elements of a Graph
+h2(#elements). Iterate through the Elements of a Graph
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Iterate through all the vertices and print them to @System.out@. Iterate through all the edges and print them to @System.out@.
 
@@ -62,7 +58,7 @@ e[8][1-knows->4]
 e[11][4-created->3]
 e[12][6-created->3]
 
-h3(#edge). Iterate through the Edges of a Vertex
+h2(#edge). Iterate through the Edges of a Vertex
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex @1@ from the graph by its @id@. Print some information about the vertex. Iterate through the outgoing edges of the vertex and print the edges.
 
@@ -82,7 +78,7 @@ e[7][1-knows->2]
 e[9][1-created->3]
 e[8][1-knows->4]
 
-h3(#index). Use Indices to Get a Vertex by its Property
+h2(#index). Use Indices to Get a Vertex by its Property
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. [[TinkerGraph]] implements the @IndexableGraph@ interface. Get the standard vertex index and then get all vertices named @marko@. Given that there is only one, we can simple next the first vertex out of the returned iterable. Print some information about the vertex.
 
