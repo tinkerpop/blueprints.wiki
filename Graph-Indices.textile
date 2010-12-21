@@ -1,0 +1,36 @@
+An @IndexableGraph@ is a @Graph@ that supports the indexing of its vertices and edges. An index is a data structure that allows for the fast retrieval of an element by a particular key/value pair. The @IndexableGraph@ interface has the following methods:
+
+```java
+public <T extends Element> Index<T> createIndex(String indexName, Class<T> indexClass, Index.Type type);
+public <T extends Element> Index<T> getIndex(String indexName, Class<T> indexClass);
+public Iterable<Index<? extends Element>> getIndices();
+public void dropIndex(String indexName);
+```
+
+h2. Manual Indices
+
+There are two types of indices: @Type.AUTOMATIC@ and @Type.MANUAL@. A manual index requires the developer to manually put, get, and remove elements from the index. To create a manual index of vertices, do the following:
+
+```java
+Index<Vertex> index = graph.createIndex("an_index", Vertex.class, Type.MANUAL);
+```
+
+The @Index@ interface has the following methods:
+
+```java
+public String getIndexName();
+public Class<T> getIndexClass();
+public Type getIndexType();
+public void put(String key, Object value, T element);
+public Iterable<T> get(String key, Object value);
+public void remove(String key, Object value, T element);
+```
+
+Given the @index@ class created previous, to add, query, and remove a vertex from this index, do the following:
+
+```java
+index.put("a_key","a_value",vertex);
+Iterable<Vertex> results = index.get("a_key","a_value");
+index.remove("a_key","a_value",vertex);
+```
+With manual indices, the developer must be cognizant of maintaining the index with these methods.
