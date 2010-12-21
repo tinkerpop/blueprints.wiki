@@ -44,7 +44,7 @@ graph.shutdown();
 ** [[Code Examples]]
 # Advanced Graph Handling
   **** [[Graph Transactions]]
-  **** Graph Indices
+  **** [[Graph Indices]]
 # [[Property Graph Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Graph Database]]
