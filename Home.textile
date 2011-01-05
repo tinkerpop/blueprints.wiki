@@ -50,8 +50,8 @@ graph.shutdown();
   ** [[Neo4j Implementation]]
   ** [[Sail Implementation]]
   ** [[OrientDB Implementation]]
-  ** [[Rexster RESTful Graph Shell]]
-  ** FileSystem Graph
+  ** [[Rexster Implementation]]
+  ** FileSystem Implementation
   ** [[Desired Implementations]] (help contribute)
 # [[Ouplementations]]
   ** [[JUNG Ouplementation]]
