@@ -45,11 +45,11 @@ graph.shutdown();
 # Advanced Graph Handling
   **** [[Graph Transactions]]
   **** [[Graph Indices]]
-# [[Property Graph Implementations]]
+# [[Implementations]]
   ** [[TinkerGraph]]
-  ** [[Neo4j Graph Database]]
-  ** [[Sesame Sail Quad Store]]
-  ** [[OrientDB Graph Database]]
+  ** [[Neo4j Implementation]]
+  ** [[Sail Implementation]]
+  ** [[OrientDB Implementation]]
   ** [[Rexster RESTful Graph Shell]]
   ** FileSystem Graph
   ** [[Desired Implementations]] (help contribute)
