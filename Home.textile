@@ -53,7 +53,7 @@ graph.shutdown();
   ** [[Rexster RESTful Graph Shell]]
   ** FileSystem Graph
   ** [[Desired Implementations]] (help contribute)
-# [[Other Implementations]]
+# [[Ouplementations]]
   ** [[JUNG Ouplementation]]
   ** [[Sail Ouplementation]]
 # Extensions
