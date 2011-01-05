@@ -54,8 +54,8 @@ graph.shutdown();
   ** FileSystem Graph
   ** [[Desired Implementations]] (help contribute)
 # [[Other Implementations]]
-  ** [[JUNG Implementation]]
-  ** [[Sail Implementation]]
+  ** [[JUNG Ouplementation]]
+  ** [[Sail Ouplementation]]
 # Extensions
   ** [[GraphML Reader and Writer Library]]
 # Conclusion
