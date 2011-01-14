@@ -58,3 +58,58 @@ while (sparqlResults.hasNext()) {
 SPARQL: SELECT ?x ?y WHERE { ?x <http://tinkerpop.com#knows> ?y }
 [y=http://tinkerpop.com#3;x=http://tinkerpop.com#1]
 ```
+
+h2. Moving Between Sail and Graph
+
+Its possible to get the @Graph@ that is being modeled as a @Sail@ and work from the Blueprints API perspective.
+
+```java
+Graph graph = ((GraphSail) sail).getGraph();
+System.out.println();
+for (Vertex v : graph.getVertices()) {
+    System.out.println("------");
+    System.out.println(v);
+    for (String key : v.getPropertyKeys()) {
+        System.out.println(key + "=" + v.getProperty(key));
+    }
+}
+for (Edge e : graph.getEdges()) {
+System.out.println("------");
+System.out.println(e);
+for (String key : e.getPropertyKeys()) {
+    System.out.println(key + "=" + e.getProperty(key));
+}
+```
+
+```text
+------
+v[2]
+value=U http://tinkerpop.com#3
+------
+v[1]
+value=U http://tinkerpop.com#1
+------
+v[0]
+value=urn:com.tinkerpop.blueprints.pgm.oupls.sail:namespaces
+------
+v[6]
+value=P josh
+------
+v[4]
+value=P marko
+------
+e[3][1-U http://tinkerpop.com#knows->2]
+cp=U http://tinkerpop.com U http://tinkerpop.com#knows
+c=U http://tinkerpop.com
+p=U http://tinkerpop.com#knows
+------
+e[7][2-U http://tinkerpop.com#name->6]
+cp=U http://tinkerpop.com U http://tinkerpop.com#name
+c=U http://tinkerpop.com
+p=U http://tinkerpop.com#name
+------
+e[5][1-U http://tinkerpop.com#name->4]
+cp=U http://tinkerpop.com U http://tinkerpop.com#name
+c=U http://tinkerpop.com
+p=U http://tinkerpop.com#name
+```
