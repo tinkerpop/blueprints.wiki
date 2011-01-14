@@ -61,7 +61,7 @@ SPARQL: SELECT ?x ?y WHERE { ?x <http://tinkerpop.com#knows> ?y }
 
 h2. Moving Between Sail and Graph
 
-Its possible to get the @Graph@ that is being modeled as a @Sail@ and work from the Blueprints API perspective.
+Its possible to get the @Graph@ that is being modeled as a @Sail@ and work from the Blueprints API perspective. In this way, its possible to leverage the tools provided for both @Sail@ and Blueprints @Graph@.
 
 ```java
 Graph graph = ((GraphSail) sail).getGraph();
