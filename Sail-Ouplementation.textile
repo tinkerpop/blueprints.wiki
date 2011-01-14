@@ -36,3 +36,7 @@ get statements: ?s ?p ?o ?g
 get statements: http://tinkerpop.com#3 ?p ?o ?g
 (http://tinkerpop.com#3, http://tinkerpop.com#name, "josh") [http://tinkerpop.com]
 ```
+
+h2. Using SPARQL
+
+"SPARQL":http://www.w3.org/TR/rdf-sparql-query/ is the standard query language for RDF stores.
