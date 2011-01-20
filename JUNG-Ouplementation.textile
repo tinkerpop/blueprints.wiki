@@ -14,7 +14,8 @@ for (Vertex vertex : graph.getVertices()) {
   System.out.println("The PageRank score of " + vertex + " is: " + pageRank.getVertexScore(vertex));
 }
 ```
-For those interested in visualization, the visualization provided at the beginning of this page is done with the following. For more advanced usage of @JungGraph@ and JUNG visualization, please see "Wrender":http://wrender.tinkerpop.com.
+
+For those interested in visualization, the visualization provided at the beginning of this page is done with the following. For more advanced usage of @GraphJung@ and JUNG visualization, please see "Wrender":http://wrender.tinkerpop.com.
 
 ```xml
 <dependency>
@@ -26,7 +27,7 @@ For those interested in visualization, the visualization provided at the beginni
 
 ```java
 public static void main(String[] args) {
-  JungGraph graph = new GraphJung(TinkerGraphFactory.createTinkerGraph());
+  GraphJung graph = new GraphJung(TinkerGraphFactory.createTinkerGraph());
   Layout<Vertex, Edge> layout = new CircleLayout<Vertex, Edge>(graph);
   layout.setSize(new Dimension(300, 300));
   BasicVisualizationServer<Vertex, Edge> viz = new BasicVisualizationServer<Vertex, Edge>(layout);
