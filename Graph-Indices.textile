@@ -41,7 +41,7 @@ h2. Automatic Indices
 When the developer does not wish to maintain an index, the developer can rely on indices of @Type.AUTOMATIC@. An automatic index will automatically @put@ and @remove@ elements from an index as the element mutates. That is, an automatic index indexes the properties of an element where the property key is the key and the property value is the value. As these properties change, an automatic index automatically reflects these changes. To create an automatic index, do the following:
 
 ```java
-Index<Vertex> autoIndex = graph.createIndex("test-aidx", Vertex.class, Type.AUTOMATIC);
+Index<Vertex> autoIndex = graph.createIndex("test-aidx", Vertex.class, Index.Type.AUTOMATIC);
 ```
 
 The @AutomaticIndex@ interface extends @Index@ and provides, along with the @Index@ methods, the following methods:
