@@ -12,7 +12,7 @@ h2. Manual Indices
 There are two types of indices: @Type.AUTOMATIC@ and @Type.MANUAL@. A manual index requires the developer to manually put, get, and remove elements from the index. To create a manual index of vertices, do the following:
 
 ```java
-Index<Vertex> index = graph.createIndex("test-idx", Vertex.class, Type.MANUAL);
+Index<Vertex> index = graph.createIndex("test-idx", Vertex.class, Index.Type.MANUAL);
 ```
 
 The @Index@ interface has the following methods:
