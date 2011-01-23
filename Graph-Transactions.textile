@@ -16,7 +16,7 @@ h2. Manual Transactions
 To put a graph in manual transaction model, evaluate the following:
 
 ```java
-txGraph.setTransactionMode(Mode.MANUAL);
+txGraph.setTransactionMode(TransactionalGraph.Mode.MANUAL);
 ```
 
 Upon doing so, any edit operation (or group of edit operations) must be wrapped in a transaction. This is done as follows.
@@ -24,7 +24,7 @@ Upon doing so, any edit operation (or group of edit operations) must be wrapped 
 ```java
 txGraph.startTransaction();
 // edit operations
-tx.stopTransaction(Conclusion.SUCCESS);
+tx.stopTransaction(TransactionalGraph.Conclusion.SUCCESS);
 ```
 
 There are two types of conclusions: @Conclusion.SUCCESS@ and @Conclusion.FAILURE@. When a transaction is successful, it is committed to the underlying store. When the transaction is a failure, then all the edit operations up to the start of the transaction are rolled back. *Note*: Blueprints-enabled graphs do not require transactions for read-based operations.
