@@ -36,15 +36,15 @@ graph.shutdown();
 
 ==<hr/>==
 
-# Introduction
-** [[Property Graph Model]]
-** [[Graph Morphisms]]
-** [[Property Graph Model Test Suite]]
-** [[Code Examples]]
-# Advanced Graph Handling
-  **** [[Graph Transactions]]
-  **** [[Graph Indices]]
-# [[Implementations]]
+* Introduction
+  ** [[Property Graph Model]]
+  ** [[Graph Morphisms]]
+  ** [[Property Graph Model Test Suite]]
+  ** [[Code Examples]]
+* Advanced Graph Handling
+  ** [[Graph Transactions]]
+  ** [[Graph Indices]]
+* [[Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Implementation]]
   ** [[Sail Implementation]]
@@ -52,12 +52,12 @@ graph.shutdown();
   ** [[Rexster Implementation]]
   ** FileSystem Implementation
   ** [[Desired Implementations]] (help contribute)
-# [[Ouplementations]]
+* [[Ouplementations]]
   ** [[JUNG Ouplementation]]
   ** [[Sail Ouplementation]]
-# Extensions
+* Extensions
   ** [[GraphML Reader and Writer Library]]
-# Conclusion
+* Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
 
