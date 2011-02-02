@@ -1,0 +1,1 @@
+A "helper class" is Blueprints is provided in the @com.tinkerpop.blueprints.pgm.util@ package. Helper classes provide (usually) static methods that yield hi-level support for manipulating various Blueprints objects. Of particular interest to this page of documentation, there are a collection of helper classes for handling indices.
