@@ -9,7 +9,7 @@ IndexableGraph graph = TinkerGraphFactory.createTinkerGraph();
 Set<String> indexKeys = new HashSet<String>();
 indexKeys.add("name");
 AutomaticIndex index = graph.createAutomaticIndex("test-idx", Vertex.class, indexKeys);
-index.get("name","marko") // returns an empty iterator
-AutomaticIndexHelper.reIndexElements(index, graph.getVertices()) // reindex all the vertices in the graph
-index.get("name","marko") // returns an iterator with v[1] in it
+index.get("name","marko"); // returns an empty iterator
+AutomaticIndexHelper.reIndexElements(index, graph.getVertices()); // reindex all the vertices in the graph
+index.get("name","marko"); // returns an iterator with v[1] in it
 ```
