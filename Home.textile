@@ -45,6 +45,7 @@ graph.shutdown();
 * Advanced Graph Handling
   ** [[Graph Transactions]]
   ** [[Graph Indices]]
+    **** [[Graph Indices Helper]]
 * [[Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Implementation]]
