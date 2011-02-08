@@ -4,7 +4,7 @@
 <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-orientdb</artifactId>
-   <version>0.3</version>
+   <version>??</version>
    <packaging>pom</packaging>
 </depedency>
 ```
