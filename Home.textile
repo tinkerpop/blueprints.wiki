@@ -18,6 +18,7 @@ Blueprints is a collection of interfaces, implementations, ouplementations, and 
 </dependency>
 <dependency>
    <groupId>com.tinkerpop</groupId>
+   <!-- neo4j used in this example -->
    <artifactId>graphdb-deps-neo4j</artifactId>
    <version>0.4</version>
    <packaging>pom</packaging>
