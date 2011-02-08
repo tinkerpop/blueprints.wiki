@@ -12,7 +12,7 @@ p. Many triple and quad-store developers have implemented the Sail interface. Kn
 <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-sail</artifactId>
-   <version>0.3</version>
+   <version>??</version>
    <packaging>pom</packaging>
 </depedency>
 ```
