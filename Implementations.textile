@@ -6,7 +6,8 @@ In order to connect a graph database to Blueprints, the Blueprints property grap
 <dependency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-all</artifactId>
-   <version>0.3</version>
+   <!-- version are equal to the Blueprints version -->
+   <version>??</version>
    <packaging>pom</packaging>
 </dependency>
 ```
