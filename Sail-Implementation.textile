@@ -28,7 +28,7 @@ Graph graph = new NativeStoreSailGraph("/tmp/nativestore");
 <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-neo4jsail</artifactId>
-   <version>0.3</version>
+   <version>??</version>
    <packaging>pom</packaging>
 </depedency>
 ```
@@ -43,7 +43,7 @@ Graph graph = new Neo4jSailGraph("/tmp/neo4jsail");
 <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-lds</artifactId>
-   <version>0.3</version>
+   <version>??</version>
    <packaging>pom</packaging>
 </depedency>
 ```
@@ -56,7 +56,7 @@ Vertex v = graph.getVertex("http://dbpedia.org/resource/Graph_Database");
 Any of these stores can be manipulated with Blueprints through their Sail interfaces. Here is a list of aspects of RDF that should be understood when dealing with Blueprints over an RDF store.
 
 # *No duplicate edges*: RDF considers two edges the same if they share the same subject, predicate, object, and graph. Thus, edges with these in common are, in fact, the same edge.
-# *No indices*: There are no indices as no elements have properties that can not be accessed simply by using @g:id-v(graph?, object)@.
+# *No indices*: There are no indices as no elements have properties that can not be accessed simply by using referencing their id (i.e. their URI, blank node, or literal string).
 # *Infinite vertices*: RDF is edge based and as such, every possible vertex exists. It is only when finding outgoing or incoming edges to some vertex do you recognize it within a larger graph structure. For this reason, you can not iterate over all vertices in the graph.
 
 ==<hr/>==
