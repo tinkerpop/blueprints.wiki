@@ -53,10 +53,6 @@ Graph graph = new LinkedDataSailGraph(new MemoryStoreGraph());
 Vertex v = graph.getVertex("http://dbpedia.org/resource/Graph_Database");
 ```
 
-* "AllegroGraph":http://www.franz.com/agraph/allegrograph (*NEED IMPLEMENTATION*)
-* "OWLim":http://www.ontotext.com/owlim/ (*NEED IMPLEMENTATION*)
-* "Open Virtuoso":http://docs.openlinksw.com/virtuoso/ (*NEED IMPLEMENTATION*)
-
 Any of these stores can be manipulated with Blueprints through their Sail interfaces. Here is a list of aspects of RDF that should be understood when dealing with Blueprints over an RDF store.
 
 # *No duplicate edges*: RDF considers two edges the same if they share the same subject, predicate, object, and graph. Thus, edges with these in common are, in fact, the same edge.
