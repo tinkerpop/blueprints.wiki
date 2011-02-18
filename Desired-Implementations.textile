@@ -6,7 +6,7 @@ Below is a list of desired implementations. This list is not intended to be exha
 
 * "InfiniteGraph":http://www.infinitegraph.com/ (currently in development)
 * "InfoGrid":http://infogrid.org/
-* "DEX":http://www.sparsity-technologies.com/dex.php
+* "DEX":http://www.sparsity-technologies.com/dex.php (currently in development)
 * "sones":http://www.sones.com/
 * "vertexdb":http://www.dekorte.com/projects/opensource/vertexdb/
 * "Redis":http://code.google.com/p/redis/ (see "Blueredis":https://github.com/dmitriid/blueredis)
