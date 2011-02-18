@@ -59,8 +59,9 @@ graph.shutdown();
 * [[Ouplementations]]
   ** [[JUNG Ouplementation]]
   ** [[Sail Ouplementation]]
-* Extensions
+* Utilities
   ** [[GraphML Reader and Writer Library]]
+  ** [[ReadOnly Implementation]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
