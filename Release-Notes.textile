@@ -22,6 +22,8 @@ h3. Version 0.5 (Scooby -- March 2, 2011)
 </dependency>
 ```
 
+Blueprints 0.5 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.5/api
+
 * Updated index model
 ** Changed the API and semantics of @AutomaticIndex@
 ** Changed the API of @IndexableGraph@
