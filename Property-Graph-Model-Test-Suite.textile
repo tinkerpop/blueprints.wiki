@@ -11,6 +11,18 @@ There currently exists the following test suites:
 # *TransactionalGraphTestSuite*: ensures that graphs that support transactions behave properly.
 # *VertexTestSuite*: ensure that vertices and their properties are added and removed properly.
 
+h2. Blueprints-Tests Dependency
+
+It is necessary that the Blueprints test suite is depended when testing a Blueprints-enabled graph framework. Simply import the @blueprints-test@. With this dependency the test suite is available.
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>blueprints-tests</artifactId>
+  <version>0.5</version>
+  <scope>test</scope>
+</dependency>
+```
 
 h2. Testing a Property Graph Model Implementation
 
@@ -29,6 +41,7 @@ public class TinkerGraphTest extends GraphTest {
         this.supportsEdgeIteration = true;
         this.supportsVertexIndex = true;
         this.supportsEdgeIndex = true;
+        this.supportsTransactions = false;
     }
 
     public void testVertexTestSuite() throws Exception {
