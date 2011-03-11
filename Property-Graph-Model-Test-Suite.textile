@@ -13,7 +13,7 @@ There currently exists the following test suites:
 
 h2. Blueprints-Tests Dependency
 
-It is necessary that the Blueprints test suite is depended when testing a Blueprints-enabled graph framework. Simply import the @blueprints-test@. With this dependency the test suite is available.
+It is necessary that the Blueprints test suite is depended when testing a Blueprints-enabled graph framework. Simply import the @blueprints-tests@. With this dependency the test suite is available.
 
 ```xml
 <dependency>
