@@ -43,7 +43,8 @@ public Mode getTransactionMode();
 h3. IndexableGraph (extends Graph)
 
 ```java
-public <T extends Element> Index<T> createIndex(String indexName, Class<T> indexClass, Index.Type type);
+public <T extends Element> Index<T> createManualIndex(String indexName, Class<T> indexClass);
+public <T extends Element> AutomaticIndex<T> createAutomaticIndex(String name, Class<T> indexClass);
 public <T extends Element> Index<T> getIndex(String indexName, Class<T> indexClass);
 public Iterable<Index> getIndices();
 public void dropIndex(String indexName);
@@ -89,7 +90,5 @@ public void remove(String key, Object value, T element);
 h3. AutomaticIndex (extends Index)
 
 ```java
-public void addAutoIndexKey(String key);
-public void removeAutoIndexKey(String key);
 public Set<String> getAutoIndexKeys();
 ```
