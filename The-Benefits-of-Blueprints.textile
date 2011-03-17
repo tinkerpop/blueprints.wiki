@@ -1,7 +1,7 @@
 Blueprints is a generic graph Java API that binds to various graph backeds (i.e. frameworks and databases). Below is a list of reasons for using Blueprints.
 
 * Blueprints makes it relatively easy to swap in and out different graph backends. In this way, its possible to avoid "vendor lock-in":http://en.wikipedia.org/wiki/Vendor_lock-in.
-* Any software built for Blueprints will work with any Blueprints-enabled graph backend.
+* Any software built for Blueprints will work with any Blueprints-enabled graph backend (e.g "Gremlin":http://gremlin.tinkerpop.com).
 * Blueprints comes with a large library of utilities to make it easy to manipulate a graph.
 * Blueprints can turn any graph databases into a RDF store (see [[Sail Ouplementation]]).
 * Blueprints can turn any RDF store into a graph database (see [[Sail Implementation]]).
