@@ -42,6 +42,7 @@ graph.shutdown();
 ==<hr/>==
 
 * Introduction
+  ** [[The Benefits of Blueprints]]
   ** [[Property Graph Model]]
   ** [[Graph Morphisms]]
   ** [[Property Graph Model Test Suite]]
