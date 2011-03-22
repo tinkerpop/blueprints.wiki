@@ -9,4 +9,8 @@
 </depedency>
 ```
 
+```java
+Graph graph = new DexGraph("/tmp/graph.dex");
+```
+
 "Dex":http://www.sparsity-technologies.com/dex is a graph database developed by "Sparsity Technologies":http://www.sparsity-technologies.com/.
