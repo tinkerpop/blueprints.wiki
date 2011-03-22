@@ -1,10 +1,12 @@
 !http://www.sparsity-technologies.com/images/sparsity_logo_web.png!
 
+```xml
 <depedency>
    <groupId>com.tinkerpop</groupId>
    <artifactId>graphdb-deps-dex</artifactId>
    <version>??</version>
    <packaging>pom</packaging>
 </depedency>
+```
 
 "Dex":http://www.sparsity-technologies.com/dex is a graph database developed by "Sparsity Technologies":http://www.sparsity-technologies.com/.
