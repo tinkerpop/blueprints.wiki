@@ -21,4 +21,4 @@ DEX natively supports the property graph data model defined by Blueprints. Howev
 
 Use of indices is limited when working with DEX and is explained as follows:
 # There is no support to create indices.
-# By default, there is @AutomaticIndex@ for each existing label which corresponds to the name of the index. Also, each index contains a key for each existing property.
+# By default, there is an @AutomaticIndex@ for each existing label which corresponds to the name of the index. Also, each index contains a key for each existing property.
