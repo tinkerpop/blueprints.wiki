@@ -59,8 +59,7 @@ graph.shutdown();
   ** [[OrientDB Implementation]]
   ** [[Dex Implementation]]
   ** [[Rexster Implementation]]
-  ** FileSystem Implementation
-  ** [[Desired Implementations]] (help contribute)
+  ** [[Desired Implementations]] (*help contribute*)
 * [[Ouplementations]]
   ** [[JUNG Ouplementation]]
   ** [[Sail Ouplementation]]
