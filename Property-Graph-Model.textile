@@ -79,6 +79,7 @@ public String getLabel();
 h2. Index [T extends Element]
 
 ```java
+public long count(String key, Object value);
 public String getIndexName();
 public Class<T> getIndexClass();
 public Type getIndexType();
