@@ -19,6 +19,7 @@ Index<Vertex> index = graph.createManualIndex("test-idx", Vertex.class);
 The @Index@ interface has the following methods:
 
 ```java
+public long count(String key, Object value);
 public String getIndexName();
 public Class<T> getIndexClass();
 public Type getIndexType();
