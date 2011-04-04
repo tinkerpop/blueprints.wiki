@@ -2,10 +2,9 @@
 
 ```xml
 <depedency>
-   <groupId>com.tinkerpop</groupId>
-   <artifactId>graphdb-deps-dex</artifactId>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-dex-graph</artifactId>
    <version>??</version>
-   <packaging>pom</packaging>
 </depedency>
 ```
 
