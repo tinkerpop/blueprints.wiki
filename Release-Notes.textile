@@ -23,7 +23,7 @@ h3. Version 0.6 (Oscar -- April 4, 2011)
 ```
 
 * Refactored to create a Maven multiproject with one module per major Blueprints component
-* Added @DexGraph@ implementation (Sparsity Technologies)
+* Added @DexGraph@ implementation ("Sparsity Technologies":http://www.sparsity-technologies.com/)
 * Bumped to OrientDB 1.0rc1-SNAPSHOT
 * Bumped to Neo4j 1.3M05
 * Fixed equals() and hashCode() bug in @ReadOnlyGraph@
