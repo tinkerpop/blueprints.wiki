@@ -6,8 +6,6 @@ bq.. The Storage And Inference Layer (Sail) API is a low level System API (SPI) 
 
 p. Many triple and quad-store developers have implemented the Sail interface. Known implementations are itemized below.
 
-* "OpenRDF":http://www.openrdf.org ("MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705, "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746)
-
 ```xml
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
@@ -15,6 +13,8 @@ p. Many triple and quad-store developers have implemented the Sail interface. Kn
    <version>??</version>
 </dependency>
 ```
+
+* "OpenRDF":http://www.openrdf.org ("MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705, "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746)
 
 ```java
 Graph graph = new MemoryStoreSailGraph();
