@@ -1,11 +1,11 @@
 [[http://www.sparsity-technologies.com/images/sparsity_logo_web.png]]
 
 ```xml
-<depedency>
+<dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-dex-graph</artifactId>
    <version>??</version>
-</depedency>
+</dependency>
 ```
 
 ```java
