@@ -1,12 +1,11 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
 
 ```xml
-<depedency>
-   <groupId>com.tinkerpop</groupId>
-   <artifactId>graphdb-deps-neo4j</artifactId>
+<dependency>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-neo4j</artifactId>
    <version>??</version>
-   <packaging>pom</packaging>
-</depedency>
+</dependency>
 ```
 
 ```java
