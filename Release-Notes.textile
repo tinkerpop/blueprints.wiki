@@ -22,7 +22,7 @@ h3. Version 0.6 (Oscar -- April 4, 2011)
 </dependency>
 ```
 
-Blueprints 0.5 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.6/api
+Blueprints 0.6 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.6/api
 
 * Refactored to create a Maven multiproject with one module per major Blueprints component
 * Added @DexGraph@ implementation ("Sparsity Technologies":http://www.sparsity-technologies.com/)
