@@ -14,14 +14,9 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 ==<hr/>==
 
 ```xml
-<dependency>
-  <groupId>com.tinkerpop.blueprints</groupId>
-  <artifactId>blueprints-core</artifactId>
-  <version>0.6</version>
-</dependency>
+<!-- neo4j used in this example -->
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
-   <!-- neo4j used in this example -->
    <artifactId>blueprints-neo4j-graph</artifactId>
    <version>0.6</version>
 </dependency>
