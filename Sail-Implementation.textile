@@ -4,7 +4,7 @@
 
 bq.. The Storage And Inference Layer (Sail) API is a low level System API (SPI) for RDF stores and inferencers. Its purpose is to abstract from the storage and inference details, allowing various types of storage and inference to be used. The Sail API is mainly of interest for those who are developing Sail implementations, for all others it suffices to know how to create and configure one. There are several implementations of the Sail API, for example the MemoryStore which stores RDF data in main memory, and the NativeStore which uses dedicated on-disk data structures for storage. (source "OpenRDF Sesame Users Guide":http://www.openrdf.org/doc/sesame2/2.3.0/users/index.html)
 
-p. Many triple and quad-store developers have implemented the Sail interface. Known implementations are itemized below.
+p. Many triple and quad-store developers have implemented the Sail interface. Supported implementations are provided below.
 
 ```xml
 <dependency>
