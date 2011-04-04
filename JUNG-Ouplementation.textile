@@ -1,11 +1,11 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/jung-visualization.png!
 
 ```xml
-<depedency>
+<dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-graph-jung</artifactId>
    <version>??</version>
-</depedency>
+</dependency>
 ```
 
 Blueprints provides an implementation of the "JUNG":http://jung.sourceforge.net/ @edu.uci.ics.jung.graph.Graph<Vertex, Edge>@ interface called @com.tinkerpop.blueprints.pgm.oupl.jung.GraphJung@.
