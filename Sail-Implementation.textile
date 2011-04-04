@@ -9,12 +9,11 @@ p. Many triple and quad-store developers have implemented the Sail interface. Kn
 * "OpenRDF":http://www.openrdf.org ("MemoryStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e705, "NativeStore":http://www.openrdf.org/doc/sesame2/2.3.0/users/ch08.html#d0e746)
 
 ```xml
-<depedency>
-   <groupId>com.tinkerpop</groupId>
-   <artifactId>graphdb-deps-sail</artifactId>
+<dependency>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-sail-graph</artifactId>
    <version>??</version>
-   <packaging>pom</packaging>
-</depedency>
+</dependency>
 ```
 
 ```java
@@ -23,15 +22,6 @@ Graph graph = new NativeStoreSailGraph("/tmp/nativestore");
 ```
 
 * "Linked Data Sail":http://code.google.com/p/ripple/wiki/LinkedDataSail
-
-```xml
-<depedency>
-   <groupId>com.tinkerpop</groupId>
-   <artifactId>graphdb-deps-lds</artifactId>
-   <version>??</version>
-   <packaging>pom</packaging>
-</depedency>
-```
 
 ```java
 Graph graph = new LinkedDataSailGraph(new MemoryStoreGraph());
