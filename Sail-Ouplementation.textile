@@ -1,11 +1,11 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/openrdf-logo.png!
 
 ```xml
-<depedency>
+<dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-graph-sail</artifactId>
    <version>??</version>
-</depedency>
+</dependency>
 ```
 
 
