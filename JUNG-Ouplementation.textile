@@ -1,6 +1,6 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/jung-visualization.png!
 
-```
+```xml
 <depedency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-graph-jung</artifactId>
