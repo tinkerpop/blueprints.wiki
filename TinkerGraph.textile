@@ -1,6 +1,14 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/tinkerpop-logo-small.jpg!
 
-TinkerGraph is a lightweight, "POJO":http://en.wikipedia.org/wiki/Plain_Old_Java_Object based, in-memory property graph that serves as the reference implementation for the [[property graph model]]. If you have a small graph that can be loaded and saved using the [[GraphML reader and writer library]], then TinkerGraph can be handy to use. There are no dependency requirements to use TinkerGraph as it comes packaged with the Blueprints distribution.
+```xml
+<dependency>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-core</artifactId>
+   <version>??</version>
+</dependency>
+```
+
+TinkerGraph is a lightweight, "POJO":http://en.wikipedia.org/wiki/Plain_Old_Java_Object based, in-memory property graph that serves as the reference implementation for the [[property graph model]]. If you have a small graph that can be loaded and saved using the [[GraphML reader and writer library]], then TinkerGraph can be handy to use. TinkerGraph packaged with the core Blueprints distribution.
 
 ```java
 Graph graph = new TinkerGraph();
