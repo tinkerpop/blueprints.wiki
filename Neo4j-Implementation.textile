@@ -3,7 +3,7 @@
 ```xml
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
-   <artifactId>blueprints-neo4j</artifactId>
+   <artifactId>blueprints-neo4j-graph</artifactId>
    <version>??</version>
 </dependency>
 ```
