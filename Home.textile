@@ -23,7 +23,7 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 ```
 
 For non-Maven users, *download the requisite jars*: 
-* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/0.6/blueprints-core-0.6.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/0.6/blueprints-core-0.6.jar:
+* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/0.6/blueprints-core-0.6.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/0.6/blueprints-core-0.6.jar
 * "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/0.6/blueprints-neo4j-graph-0.6.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/0.6/blueprints-neo4j-graph-0.6.jar
 (The general schema is @blueprints-{impl}-graph-{version}@ or @blueprints-graph-{oupl}-{version}@)
 
