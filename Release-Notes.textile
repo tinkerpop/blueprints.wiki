@@ -21,6 +21,8 @@ h3. Version 0.7 (Patrick -- May 8, 2011)
 </dependency>
 ```
 
+Blueprints 0.7 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.7/api
+
 * Updated @RexsterGraph@ to work with latest Rexster REST API changes
 * Bumped to Neo4j 1.4.M01
 * Bumped to OrientDB 1.0rc1
