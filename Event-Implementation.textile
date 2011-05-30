@@ -38,6 +38,8 @@ for (Edge edge : graph.getEdges()) {
 graph.clear();
 ```
 
+The following output would appear in the console:
+
 ```text
 Vertex [v[100]] added to graph [(event)tinkergraph[vertices:6 edges:3]]
 Vertex [v[4]] property [name] set to value of [noname] in graph [(event)tinkergraph[vertices:6 edges:6]]
