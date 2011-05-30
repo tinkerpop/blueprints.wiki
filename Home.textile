@@ -66,6 +66,7 @@ graph.shutdown();
 * Utilities
   ** [[GraphML Reader and Writer Library]]
   ** [[ReadOnly Implementation]]
+  ** [[Event Implementation]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
