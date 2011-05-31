@@ -24,7 +24,7 @@ Graph graph = new NativeStoreSailGraph("/tmp/nativestore");
 * "Linked Data Sail":http://code.google.com/p/ripple/wiki/LinkedDataSail
 
 ```java
-Graph graph = new LinkedDataSailGraph(new MemoryStoreGraph());
+Graph graph = new LinkedDataSailGraph(new MemoryStoreSailGraph());
 Vertex v = graph.getVertex("http://dbpedia.org/resource/Graph_Database");
 ```
 
