@@ -12,13 +12,13 @@ All releases can be accessed through the "TinkerPop":http://tinkerpop.com Maven2
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-winnie.png!
 
-h3. Version 0.8 (Winnie -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.8 (Winnie -- June 15, 2011)
 
 ```xml
 <dependency>
   <groupId>com.tinkerpop.blueprints</groupId>
   <artifactId>blueprints-core</artifactId>
-  <version>0.8-SNAPSHOT</version>
+  <version>0.8</version>
 </dependency>
 ```
 
