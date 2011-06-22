@@ -62,10 +62,8 @@ public Object getId();
 h3. Vertex (extends Element)
 
 ```java
-public Iterable<Edge> getOutEdges();
-public Iterable<Edge> getInEdges();
-public Iterable<Edge> getOutEdges(String label);
-public Iterable<Edge> getInEdges(String label);
+public Iterable<Edge> getOutEdges(String... labels);
+public Iterable<Edge> getInEdges(String... labels);
 ```
 
 h3. Edge (extends Element)
