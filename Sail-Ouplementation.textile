@@ -95,31 +95,35 @@ for (String key : e.getPropertyKeys()) {
 ```text
 ------
 v[2]
-value=U http://tinkerpop.com#3
+value=http://tinkerpop.com#3
+kind=uri
 ------
 v[1]
-value=U http://tinkerpop.com#1
+value=http://tinkerpop.com#1
+kind=uri
 ------
 v[0]
 value=urn:com.tinkerpop.blueprints.pgm.oupls.sail:namespaces
 ------
 v[6]
-value=P josh
+value=josh
+kind=literal
 ------
 v[4]
-value=P marko
+value=marko
+kind=literal
 ------
-e[3][1-U http://tinkerpop.com#knows->2]
+e[3][1-http://tinkerpop.com#knows->2]
 cp=U http://tinkerpop.com U http://tinkerpop.com#knows
 c=U http://tinkerpop.com
 p=U http://tinkerpop.com#knows
 ------
-e[7][2-U http://tinkerpop.com#name->6]
+e[7][2-http://tinkerpop.com#name->6]
 cp=U http://tinkerpop.com U http://tinkerpop.com#name
 c=U http://tinkerpop.com
 p=U http://tinkerpop.com#name
 ------
-e[5][1-U http://tinkerpop.com#name->4]
+e[5][1-http://tinkerpop.com#name->4]
 cp=U http://tinkerpop.com U http://tinkerpop.com#name
 c=U http://tinkerpop.com
 p=U http://tinkerpop.com#name
