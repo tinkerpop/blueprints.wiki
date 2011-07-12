@@ -128,3 +128,53 @@ cp=U http://tinkerpop.com U http://tinkerpop.com#name
 c=U http://tinkerpop.com
 p=U http://tinkerpop.com#name
 ```
+
+h2. Inferencing support
+
+Blueprints Sail implements "NotifyingSail":http://www.openrdf.org/doc/sesame2/api/org/openrdf/sail/NotifyingSail.html, produces "InferencerConnections":http://www.openrdf.org/doc/sesame2/api/org/openrdf/sail/inferencer/InferencerConnection.html, and does all of the right things under the hood to support Sesame-based reasoning/inferencing tools such as "ForwardChainingRDFSInferencer":http://www.openrdf.org/doc/sesame2/api/org/openrdf/sail/inferencer/fc/ForwardChainingRDFSInferencer.html, with no extra plumbing required.  For example:
+
+```java
+   Sail reasoner = new ForwardChainingRDFSInferencer(new GraphSail(new TinkerGraph()));
+   reasoner.initialize();
+```
+
+How it works: a reasoner such as ForwardChainingRDFSInferencer is expected to listen for RDF statements added to or removed from the base Sail (here: an instance of GraphSail) and to manage a collection of "inferred" statements accordingly.  The inferred statements are stored along with the explicitly asserted RDF statements in the base Sail.  In Blueprints Sail, these statements are marked with a special property, "inferred", which when present has the boolean value 'true', so you can see which edges "you" have added, and which edges the reasoner has added, when traversing the underlying Property Graph.  The following is a more detailed example:
+
+```java
+Resource beijing = new URIImpl("http://example.org/things/Beijing");
+Resource city = new URIImpl("http://example.org/terms/city");
+Resource place = new URIImpl("http://example.org/terms/place");
+
+Sail reasoner = new ForwardChainingRDFSInferencer(new GraphSail(new TinkerGraph()));
+reasoner.initialize();
+
+try {
+    SailConnection c = reasoner.getConnection();
+    try {
+        c.addStatement(city, RDFS.SUBCLASSOF, place);
+        c.addStatement(beijing, RDF.TYPE, city);
+        c.commit();
+
+        CloseableIteration<? extends Statement, SailException> i
+                = c.getStatements(beijing, null, null, true);
+        try {
+            while (i.hasNext()) {
+                System.out.println("statement " + i.next());
+            }
+        } finally {
+            i.close();
+        }
+    } finally {
+        c.close();
+    }
+} finally {
+    reasoner.shutDown();
+}
+```
+
+Output of the example:
+```
+statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-syntax-ns#type, http://www.w3.org/2000/01/rdf-schema#Resource)
+statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-syntax-ns#type, http://example.org/terms/place)
+statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-syntax-ns#type, http://example.org/terms/city)
+```
