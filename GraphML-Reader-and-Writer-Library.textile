@@ -94,7 +94,7 @@ GraphMLReader reader = new GraphMLReader(graph);
 reader.setVertexIdKey("_id");
 reader.setEdgeIdKey("_id");
 reader.setEdgeLabelKey("_label");
-reader.inputGraph(graphMLInputStream);
+reader.inputGraph(in);
 ```
 
 To output a graph in GraphML format, pass the graph into the GraphMLWriter constructor, then call outputGraph():
