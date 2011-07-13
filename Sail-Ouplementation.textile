@@ -19,6 +19,7 @@ A statement in RDF is a triple or quad. The components of a statement are called
 
 ```java
 Sail sail = new GraphSail(new TinkerGraph());
+sail.initialize();
 SailConnection sc = sail.getConnection();
 ValueFactory vf = sail.getValueFactory();
 sc.addStatement(vf.createURI("http://tinkerpop.com#1"), vf.createURI("http://tinkerpop.com#knows"), vf.createURI("http://tinkerpop.com#3"), vf.createURI("http://tinkerpop.com"));
