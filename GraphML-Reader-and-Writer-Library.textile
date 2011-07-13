@@ -135,7 +135,7 @@ writer.setNormalize(true);
 writer.outputGraph(out);
 ```
 
-The following is an example of normalized GraphML output.  Key definitions appear in alphabetical order, as do vertices and edges (according to the string representation of the id) and vertex and edge properties.  The XML is indented consistently, with one start or end tag per line:
+The following is an example of normalized GraphML output.  Key definitions appear in alphabetical order, as do vertices and edges (according to the string representation of the id) and vertex and edge properties.  The XML is indented consistently, with one start and/or end tag per line:
 
 ```xml
 <?xml version="1.0" ?>
@@ -193,4 +193,4 @@ The following is an example of normalized GraphML output.  Key definitions appea
 
 This format permits line diffs to be used to capture incremental changes to graphs, so that graphs can be conveniently checked in to a version control repository.  You can then commit changes to the graph and roll back to previous versions of the graph, just as you would do with a piece of source code.  Forking and merging graphs is also possible within certain limits.
 
-Note that normalizing output in GraphMLWriter is a memory-intensive process, so it is best used with small to medium-sized graphs.
+Note that normalizing output in GraphMLWriter is a memory-intensive process, so it is best used in connection with small to medium-sized graphs.
