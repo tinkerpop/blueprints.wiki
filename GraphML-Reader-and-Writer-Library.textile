@@ -127,7 +127,7 @@ There is an additional @GraphMLWriter@ method, described below, for enabling nor
 
 h2. Normalizing GraphMLWriter output
 
-@GraphMLWriter@'s default output is sufficient for saving all of the information in a graph in an interoperable format, which can be loaded in @GraphMLReader@ in order to re-create the graph.  However, another important use case for @GraphMLWriter@ has to do with versioning and collaborative editing of graphs.  If you call the @setNormalize@ method before calling @outputGraph@, @GraphMLWriter@ will apply additional formatting and constraints to the output so as to make it compatible with line-based versioning tools such as Subversion and Git, e.g.
+@GraphMLWriter@ 's default output is sufficient for saving all of the information in a graph in an interoperable format, which can be loaded in @GraphMLReader@ in order to re-create the graph.  However, another important use case for @GraphMLWriter@ has to do with versioning and collaborative editing of graphs.  If you call the @setNormalize@ method before calling @outputGraph@, @GraphMLWriter@ will apply additional formatting and constraints to the output so as to make it compatible with line-based versioning tools such as "Subversion":http://subversion.apache.org/ and "Git":http://git-scm.com/, e.g.
 
 ```java
 GraphMLWriter writer = new GraphMLWriter(graph);
@@ -193,4 +193,4 @@ The following is an example of normalized GraphML output.  Key definitions appea
 
 This format permits line diffs to be used to capture incremental changes to graphs, so that graphs can be conveniently checked in to a version control repository.  You can then commit changes to the graph and roll back to previous versions of the graph, just as you would do with a piece of source code.  Forking and merging graphs is also possible within certain limits.
 
-Note that normalizing output in GraphMLWriter is a memory-intensive process, so it is best used in connection with small to medium-sized graphs.
+Note that normalizing output in @GraphMLWriter@ is a memory-intensive process, so it is best used in connection with small to medium-sized graphs.
