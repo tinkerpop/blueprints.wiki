@@ -77,7 +77,7 @@ Note that line breaks and indentation have been added for clarity.  The default 
 
 h2. Usage
 
-To read GraphML data into a graph, pass the graph into the GraphMLReader constructor, then call inputGraph():
+To read GraphML data into a graph, pass the graph into the @GraphMLReader@ constructor, then call @inputGraph@:
 
 ```java
 Graph graph = ...
@@ -87,7 +87,7 @@ GraphMLReader reader = new GraphMLReader(graph);
 reader.inputGraph(in);
 ```
 
-Note that inputGraph() is also overloaded with a "buffer size" parameter.  Several setter methods are provided for customizing the property keys which GraphMLReader uses to map the GraphML data into the Property Graphs model.  If used, these should be called before inputGraph(), e.g.
+Note that @inputGraph@ is also overloaded with a "buffer size" parameter.  Several setter methods are provided for customizing the property keys which @GraphMLReader@ uses to map the GraphML data into the Property Graphs model.  If used, these should be called before @inputGraph@, e.g.
 
 ```java
 GraphMLReader reader = new GraphMLReader(graph);
@@ -97,7 +97,7 @@ reader.setEdgeLabelKey("_label");
 reader.inputGraph(in);
 ```
 
-To output a graph in GraphML format, pass the graph into the GraphMLWriter constructor, then call outputGraph():
+To output a graph in GraphML format, pass the graph into the @GraphMLWriter@ constructor, then call @outputGraph@:
 
 ```java
 Graph graph = ...
@@ -107,7 +107,7 @@ GraphMLWriter writer = new GraphMLWriter(graph);
 writer.outputGraph(out);
 ```
 
-If you have a large graph and you know the key and value type of all vertex and/or edge properties used in your graph, you can speed up outputGraph() by first specifying those properties, e.g.
+If you have a large graph and you know the key and value type of all vertex and/or edge properties used in your graph, you can speed up @outputGraph@ by first specifying those properties, e.g.
 
 ```java
 Map<String, String> vertexKeyTypes = new HashMap<String, String>();
@@ -123,11 +123,11 @@ writer.setEdgeKeyTypes(edgeKeyTypes);
 writer.outputGraph(out);
 ```
 
-There is an additional GraphMLWriter method, described below, for enabling normalized GraphML output for use with versioning tools.
+There is an additional @GraphMLWriter@ method, described below, for enabling normalized GraphML output for use with versioning tools.
 
 h2. Normalizing GraphMLWriter output
 
-GraphMLWriter's default output is sufficient for saving all of the information in a graph in an interoperable format, which can be loaded in GraphMLReader in order to re-create the graph.  However, another important use case for GraphMLWriter has to do with versioning and collaborative editing of graphs.  If you call the setNormalize() method before calling outputGraph(), GraphMLWriter will apply additional formatting and constraints to the output so as to make it compatible with line-based versioning tools such as Subversion and Git, e.g.
+@GraphMLWriter@'s default output is sufficient for saving all of the information in a graph in an interoperable format, which can be loaded in @GraphMLReader@ in order to re-create the graph.  However, another important use case for @GraphMLWriter@ has to do with versioning and collaborative editing of graphs.  If you call the @setNormalize@ method before calling @outputGraph@, @GraphMLWriter@ will apply additional formatting and constraints to the output so as to make it compatible with line-based versioning tools such as Subversion and Git, e.g.
 
 ```java
 GraphMLWriter writer = new GraphMLWriter(graph);
