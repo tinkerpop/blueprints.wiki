@@ -73,7 +73,7 @@ Below is the GraphML representation of the graph diagrammed above. Here are some
 </graphml>
 ```
 
-Note that line breaks and indentation have been added for clarity.  The default output contains no unnecessary whitespace, but GraphMLWriter does include an option to actually insert the whitespace, as well as ordering elements in the output (see below).
+Note that line breaks and indentation have been added for clarity.  The default output contains no unnecessary whitespace, but @GraphMLWriter@ does include an option to actually insert the whitespace, as well as ordering elements in the output (see below).
 
 h2. Usage
 
