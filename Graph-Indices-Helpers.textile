@@ -5,11 +5,11 @@ h2. AutomaticIndexHelper
 @AutomaticIndexHelper@ provides high-level methods for adding, removing, and reindexing elements in an @AutomaticIndex@. Here is an example.
 
 ```java
-IndexableGraph graph = TinkerGraphFactory.createTinkerGraph();
-Set<String> indexKeys = new HashSet<String>();
+graph = TinkerGraphFactory.createTinkerGraph();
+indexKeys = new HashSet<String>();
 indexKeys.add("name");
-AutomaticIndex index = graph.createAutomaticIndex("test-idx", Vertex.class, indexKeys);
+index = graph.createAutomaticIndex("test-idx", Vertex.class, indexKeys);
 index.get("name","marko"); // returns an empty iterator
-AutomaticIndexHelper.reIndexElements(graph, index, graph.getVertices()); // reindex all the vertices in the graph
+index = AutomaticIndexHelper.reIndexElements(graph, index, graph.getVertices()); // reindex all the vertices in the graph
 index.get("name","marko"); // returns an iterator with v[1] in it
 ```
