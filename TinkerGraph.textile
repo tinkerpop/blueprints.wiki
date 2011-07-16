@@ -12,6 +12,7 @@ TinkerGraph is a lightweight, "POJO":http://en.wikipedia.org/wiki/Plain_Old_Java
 
 ```java
 Graph graph = new TinkerGraph();
+Graph graph = new TinkerGraph("/tmp/tinkergraph"); // on graph.shutdown() the graph is serialized to disk
 ```
 
 There is a hardcoded representation of the graph diagrammed in [[Property Graph Model]]. This is useful as a small, play dataset to get acquainted with the Blueprints API.
