@@ -139,7 +139,7 @@ Blueprints Sail implements "NotifyingSail":http://www.openrdf.org/doc/sesame2/ap
    reasoner.initialize();
 ```
 
-How it works: a reasoner such as ForwardChainingRDFSInferencer is expected to listen for RDF statements added to or removed from the base Sail (here: an instance of GraphSail) and to manage a collection of "inferred" statements accordingly.  The inferred statements are stored along with the explicitly asserted RDF statements in the base Sail.  In Blueprints Sail, these statements are marked with a special property, "inferred", which when present has the boolean value 'true', so you can see which edges "you" have added, and which edges the reasoner has added, when traversing the underlying Property Graph.  The following is a more detailed example:
+How it works: a reasoner such as @ForwardChainingRDFSInferencer@ is expected to listen for RDF statements added to or removed from the base @Sail@ (here: an instance of @GraphSail@) and to manage a collection of "inferred" statements accordingly.  The inferred statements are stored along with the explicitly asserted RDF statements in the base @Sail@.  In Blueprints Sail, these statements are marked with a special property, @inferred@, which when present has the boolean value @true@, so you can see which edges "you" have added, and which edges the reasoner has added, when traversing the underlying Property Graph.  The following is a more detailed example:
 
 ```java
 Resource beijing = new URIImpl("http://example.org/things/Beijing");
