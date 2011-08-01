@@ -22,6 +22,8 @@ h3. Version 0.9 (Marvin -- August 1, 2011)
 </dependency>
 ```
 
+Blueprints 0.9 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.9/api
+
 * Updated Vertex API to have @getOutEdges(String...)@ and @getInEdges(String...)@
 * Updated @TinkerGraph@ to be @ConcurrentModificationException@ safe
 * Bumped to support Neo4j 1.4
