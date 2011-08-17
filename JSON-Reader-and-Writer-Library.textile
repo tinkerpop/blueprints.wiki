@@ -263,7 +263,6 @@ This format supports the following data types (which in turn represent those typ
 * Double
 * List
 * Map
-* Array
 
 Please note that complex objects stored as properties will be converted to strings by way of the object's @toString@ method.
 
