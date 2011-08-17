@@ -6,7 +6,7 @@
 </dependency>
 ```
 
-The "JSON":http://json.org reader and writer package allows an entire graph to be streamed to and from the standard JSON format utilized across the TinkerPop stack.  This format utilizes a simple structure of edges and vertices offering two options: one that includes data types and one that does not.
+The "JSON":http://json.org reader and writer package allows an entire graph to be streamed to and from the standard JSON format utilized across the TinkerPop stack.  This format utilizes a simple structure of edges and vertices offering two options: one that includes data types and one that does not.  While the writer has the option to output either JSON format, the reader is only capable of accepting the format that utilizes data types.
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
 
@@ -279,4 +279,12 @@ GraphJSONWriter writer = new GraphJSONWriter(graph);
 writer.outputGraph(out);
 ```
 
-@GraphJSONReader@ is on its way!
+As stated earlier, @GraphJSONReader@ must utilize the JSON format that contains explicit data types.  Simply pass what would likely be an empty graph into the constructor, then call @inputGraph@:
+
+```java
+Graph graph = ...
+InputStream in = ...
+
+GraphJSONReader reader = new GraphJSONReader(graph);
+writer.inputGraph(in);
+```
