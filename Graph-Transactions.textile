@@ -29,12 +29,7 @@ tx.stopTransaction(TransactionalGraph.Conclusion.SUCCESS);
 
 There are two types of conclusions: @Conclusion.SUCCESS@ and @Conclusion.FAILURE@. When a transaction is successful, it is committed to the underlying store. When the transaction is a failure, then all the edit operations up to the start of the transaction are rolled back. *Note*: Blueprints-enabled graphs do not require transactions for read-based operations.
 
-Finally, the relationship between automatic and manual transactions are explained with an example:
-
-```
-The @CommitManager@ class can be instantiated using @TransactionalGraphHelper.createCommitManager()@. A @CommitManager@ is useful when inserting large amounts of data into a @TransactionalGraph@. For example, a pattern that looks like this:
-
-When doing batch mutations using manual transactions, the code looks as follows:
+Finally, the relationship between automatic and manual transactions are explained with an example. When doing batch mutations using manual transactions, the code looks as follows:
 
 ```java
 int counter = 0;
