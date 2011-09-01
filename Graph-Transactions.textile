@@ -1,8 +1,9 @@
 A @Graph@ that implements the @TransactionalGraph@ interface is a graph that supports Blueprints-style transactions. A @TransactionalGraph@ has the following methods:
 
 ```java
-public void setTransactionBuffer(int bufferSize);
-public int getTransactionBuffer();
+public void setMaxBufferSize(int bufferSize);
+public int getMaxBufferSize();
+public int getCurrentBufferSize();
 public void startTransaction();
 public void stopTransaction(Conclusion conclusion);
 ```
@@ -16,7 +17,7 @@ h2. Transaction Examples
 To put a graph in manual transaction model, evaluate the following:
 
 ```java
-txGraph.setTransactionBuffer(0);
+txGraph.setMaxBufferSize(0);
 ```
 
 Upon doing so, any edit operation (or group of edit operations) must be wrapped in a transaction. This is done as follows.
@@ -33,7 +34,7 @@ Finally, the relationship between automatic and manual transactions are explaine
 
 ```java
 int counter = 0;
-txGraph.setTransactionBuffer(0);
+txGraph.setMaxBufferSize(0);
 txGraph.startTransaction();
 
 while(doingStuff) {
@@ -51,8 +52,10 @@ txGraph.stopTransaction(Conclusion.SUCCESS);
 This code, using automatic transaction handling can be simplified with a transaction buffer size of 1000.
 
 ```java
-txGraph.setTransactionBuffer(1000);
+txGraph.setMaxBufferSize(1000);
 while(doingStuff) {
   // do a graph manipulation
+  if((txGraph.getCurrentBufferSize()-1) % 1000 == 0)
+    System.out.print(".");
 }
 ```
