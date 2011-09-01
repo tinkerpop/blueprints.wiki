@@ -51,7 +51,6 @@ graph.shutdown();
   ** [[Code Examples]]
 * Advanced Graph Handling
   ** [[Graph Transactions]]
-    **** [[Graph Transactions Helpers]]
   ** [[Graph Indices]]
     **** [[Graph Indices Helpers]]
 * [[Implementations]]
