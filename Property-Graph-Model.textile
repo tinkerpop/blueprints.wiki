@@ -36,8 +36,8 @@ h3. TransactionalGraph (extends Graph)
 ```java
 public void startTransaction();
 public void stopTransaction(Conclusion conclusion);
-public void setTransactionMode(Mode mode);
-public Mode getTransactionMode();
+public void setTransactionBuffer(int bufferSize);
+public int getTransactionBuffer();
 ```
 
 h3. IndexableGraph (extends Graph)
