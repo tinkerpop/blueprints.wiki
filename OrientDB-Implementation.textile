@@ -1,5 +1,5 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/orientdb-logo.png!
-
+g
 ```xml
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
