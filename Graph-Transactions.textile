@@ -59,3 +59,7 @@ while(doingStuff) {
     System.out.print(".");
 }
 ```
+
+h2. Note on Automatic Transaction Semantics
+
+If a buffer has not been reached, it is possible to commit or rollback the buffer prematurely using @stopTransaction()@. From there, everything prior to the last commit will be committed (@Conclusion.SUCCESS@) or rolled back (@Conclusion.FAILURE@). Once the the transaction has been stopped, the current buffer size is reset to 0 and writes can occur again.
