@@ -41,13 +41,13 @@ graph.clear();
 The following output would appear in the console:
 
 ```text
-Vertex [v[100]] added to graph [(event)tinkergraph[vertices:6 edges:3]]
-Vertex [v[4]] property [name] set to value of [noname] in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[10][4-created->5]] property [weight] with value of [1.0] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[7][1-knows->2]] property [weight] with value of [0.5] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[9][1-created->3]] property [weight] with value of [0.4] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[8][1-knows->4]] property [weight] with value of [1.0] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[11][4-created->3]] property [weight] with value of [0.4] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Edge [e[12][6-created->3]] property [weight] with value of [0.2] removed in graph [(event)tinkergraph[vertices:6 edges:6]]
-Graph [(event)tinkergraph[vertices:0 edges:0]] cleared.
+Vertex [v[100]] added to graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Vertex [v[4]] property [name] set to value of [noname] in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[10][4-created->5]] property [weight] with value of [1.0] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[7][1-knows->2]] property [weight] with value of [0.5] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[9][1-created->3]] property [weight] with value of [0.4] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[8][1-knows->4]] property [weight] with value of [1.0] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[11][4-created->3]] property [weight] with value of [0.4] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Edge [e[12][6-created->3]] property [weight] with value of [0.2] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
+Graph [eventgraph[tinkergraph[vertices:6 edges:6]]] cleared.
 ```
