@@ -63,3 +63,10 @@ while(doingStuff) {
 h2. Note on Automatic Transaction Semantics
 
 When the max buffer size of a @TransactionalGraph@ is greater than @0@ (i.e. automatic mode) and the buffer max has not been reached, it is possible to commit or rollback the buffer prematurely using @stopTransaction()@. From there, everything prior to the last commit will be committed (@Conclusion.SUCCESS@) or rolled back (@Conclusion.FAILURE@). Once the the transaction has been stopped, the current buffer size is reset to 0 and writes can occur again. Finally, when the graph is @shutdown()@, any open transactions are successfully committed.
+
+The following methods do not obey the standard transaction semantics. They are not subject to commit and rollback behavior. Moreover, the starred methods will cause the complete transaction buffer to commit when evaluated.
+
+* @Graph.clear()@ (*)
+* @IndexableGraph.createManualIndex()@
+* @IndexableGraph.createAutomaticIndex()@
+* @IndexableGraph.dropIndex()@ (*)
