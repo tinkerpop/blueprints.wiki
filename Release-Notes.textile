@@ -21,6 +21,8 @@ h3. Version 1.0 (Blueprints -- September 18, 2011)
 </dependency>
 ```
 
+Blueprints 1.0 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.0/api
+
 * Bumped to support Neo4j 1.5.M01
 * Bumped to support OrientDB 1.0rc5
 * @RexsterGraph@ uses the actual count REST API instead of pulling back all results first and checking size
