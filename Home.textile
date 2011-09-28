@@ -57,7 +57,7 @@ graph.shutdown();
 * [[Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Implementation]]
-    **** [[Neo4jHa Implementation]]
+    **** [[Neo4j HA Implementation|Neo4jHa Implementation]]
     **** [[Neo4jBatch Implementation]]
   ** [[Sail Implementation]]
   ** [[OrientDB Implementation]]
