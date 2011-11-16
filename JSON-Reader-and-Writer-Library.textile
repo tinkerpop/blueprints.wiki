@@ -292,7 +292,7 @@ Graph graph = ...
 InputStream in = ...
 
 GraphJSONReader reader = new GraphJSONReader(graph);
-writer.inputGraph(in);
+reader.inputGraph(in);
 ```
 
 There are a number of static method overloads that offer more options and control.
