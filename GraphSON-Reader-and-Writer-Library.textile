@@ -275,7 +275,7 @@ Please note that complex objects stored as properties will be converted to strin
 
 h1. Usage
 
-To output a graph in JSON format, pass the graph into the @GraphJSONWriter@ constructor, then call @outputGraph@:
+To output a graph in JSON format, pass the graph into the @GraphSONWriter@ constructor, then call @outputGraph@:
 
 ```java
 Graph graph = ...
