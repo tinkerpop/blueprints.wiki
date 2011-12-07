@@ -22,6 +22,8 @@ h3. Version 1.1 (Blueberry -- December 7, 2011)
 </dependency>
 ```
 
+Blueprints 1.1 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.1/api
+
 * Fixed index consistency issue in @OrientGraph@
 * Added @Neo4jHaGraph@ allowing a more direct way to utilize Neo4j High Availability mode
 * General API consistency improvements
