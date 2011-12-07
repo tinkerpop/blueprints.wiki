@@ -12,6 +12,7 @@ Blueprints is a collection of interfaces, implementations, ouplementations, and 
 
 The documentation herein will provide information regarding the use of Blueprints.[1] Please join the Gremlin users group at "http://groups.google.com/group/gremlin-users":http://groups.google.com/group/gremlin-users for all "TinkerPop":http://tinkerpop.com related discussions. 
 
+* Blueprints 1.1 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.1/api/
 * Blueprints 1.0 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.0/api/
 * Blueprints 0.9 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.9/api/
 * Blueprints 0.8 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.8/api/
@@ -30,13 +31,13 @@ The documentation herein will provide information regarding the use of Blueprint
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-neo4j-graph</artifactId>
-   <version>1.0</version>
+   <version>1.1</version>
 </dependency>
 ```
 
 For non-Maven users, *download the requisite jars*: 
-* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.0/blueprints-core-1.0.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.0/blueprints-core-1.0.jar
-* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.0/blueprints-neo4j-graph-1.0.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.0/blueprints-neo4j-graph-1.0.jar
+* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.1/blueprints-core-1.1.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.1/blueprints-core-1.1.jar
+* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.1/blueprints-neo4j-graph-1.1.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.1/blueprints-neo4j-graph-1.1.jar
 (The general schema is @blueprints-{impl}-graph-{version}@ or @blueprints-graph-{oupl}-{version}@)
 
 ```java
