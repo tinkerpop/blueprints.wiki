@@ -77,10 +77,13 @@ graph.shutdown();
   ** [[JUNG Ouplementation]]
   ** [[Sail Ouplementation]]
 * Utilities
-  ** [[GraphML Reader and Writer Library]]
-  ** [[GraphSON Reader and Writer Library]]
-  ** [[ReadOnly Implementation]]
-  ** [[Event Implementation]]
+  ** Import/Export
+    *** [[GraphML Reader and Writer Library]]
+    *** [[GraphSON Reader and Writer Library]]
+  ** Wrappers
+    *** [[ReadOnly Implementation]]
+    *** [[Event Implementation]]
+    *** [[Named Implementation]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
