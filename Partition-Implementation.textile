@@ -1,12 +1,12 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/partition-graph.png!
 
-@PartitionGraph@ is a graph wrapper that partitions a the elements (vertices/edges) of a graph into String named partions. The idea behind @PartitionGraph@ is presented in the image above where each element is in a single partition (represented by its color). Partitions can be read, written to, and linked by edges that span one or two partitions.
+@PartitionGraph@ is a graph wrapper that partitions the elements (vertices/edges) of a graph into @String@ named partions. The idea behind @PartitionGraph@ is presented in the image above where each element is in a single partition (represented by its color). Partitions can be read, written to, and linked by edges that span one or two partitions.
 
 @PartitionGraph@ is simple to use. There are three primary variables in @PartitionGraph@:
 
   # *Partition Key*: The property key that denotes a @String@ value representing a partition.
-  # *Write Partition*: A @String@ denoting what to partition all future written elements will be in.
-  # *Read Partitions*: A @Set<String>@ of named partitions that can be read from.
+  # *Write Partition*: A @String@ denoting what partition all future written elements will be in.
+  # *Read Partitions*: A @Set<String>@ of partitions that can be read from.
 
 The best way to understand @PartitionGraph@ is via an example.
 
@@ -27,4 +27,4 @@ Edge e1 = graph.addEdge(null, v1, v2, "knows"); // e1 has a property of {_partit
 graph.getEdges(); // e1 is in the iterator
 ```
 
-By writing elements to particular partitions and then setting restricted read partions, allows the developer to create multiple graphs within a single address space. Moreover, by supporting references between partitions, it is possible to have merges of those partitions from yet another read partition perspective. Finally, there also exists @PartitionIndexableGraph@ with read partition respective index @get()@ and @count()@ methods.
+By writing elements to particular partitions and then restricting read partions, the developer is able to create multiple graphs within a single address space. Moreover, by supporting references between partitions, it is possible to have merges of those multiple graphs. Finally, there also exists @PartitionIndexableGraph@ with read partition respective index @get()@ and @count()@ methods.
