@@ -83,7 +83,7 @@ graph.shutdown();
   ** Wrappers
     *** [[ReadOnly Implementation]]
     *** [[Event Implementation]]
-    *** [[Named Implementation]]
+    *** [[Partition Implementation]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
