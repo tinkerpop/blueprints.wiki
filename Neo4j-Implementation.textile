@@ -16,3 +16,15 @@ Graph graph = new Neo4jGraph("/tmp/neo4j");
 
 # *No user defined element identifiers*: Neo4j is the gatekeeper and creator of vertex and edge identifiers. Thus, when creating a new vertex or edge, the provided object identifier is ignored.
 # *Only primitive property values*: Neo4j requires that the value objects in the property map of an element be Java primitives, @java.lang.String@s, or arrays of primitives and @java.lang.String@s.
+
+h2. Indices with Neo4jGraph
+
+It is possible to parameterize the indices created through Blueprints.
+
+```java
+graph.createAutomaticIndex("myIdx", Vertex.class, null, new Parameter("analyzer", LowerCaseKeywordAnalyzer.class.getName()));
+Vertex a = graph.addVertex(null);
+a.setProperty("name", "marko");
+Iterator itty = graph.getIndex("myIdx", Vertex.class).get("name", Neo4jTokens.QUERY_HEADER + "*rko").iterator();
+assertEquals(itty.next(), a);
+```
