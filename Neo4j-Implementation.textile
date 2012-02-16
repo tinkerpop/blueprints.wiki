@@ -19,7 +19,7 @@ Graph graph = new Neo4jGraph("/tmp/neo4j");
 
 h2. Indices with Neo4jGraph
 
-It is possible to parameterize the indices created through Blueprints.
+It is possible to parameterize the indices created through Blueprints. Learn more about the types of indices supported by Neo4j at "this location":http://docs.neo4j.org/chunked/milestone/indexing-create-advanced.html.
 
 ```java
 graph.createAutomaticIndex("myIdx", Vertex.class, null, new Parameter("analyzer", LowerCaseKeywordAnalyzer.class.getName()));
