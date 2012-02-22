@@ -1,3 +1,30 @@
+!https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-bluesky.png!
+
+h3. Version 1.2 (Blue Sky -- NOT OFFICIALLY RELEASED YET)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop.blueprints</groupId>
+  <artifactId>blueprints-core</artifactId>
+  <version>1.2-SNAPSHOT</version>
+</dependency>
+```
+
+* Fixed @Neo4jGraph@ index object caching bug which was made salient with multiple threads
+* Fixed @SailGraph@ to now commit transactions on shutdown
+* Updated @Neo4jGraph@ to use @GlobalGraphOperations@ methods for @getAllNodes()@ and @getAllRelationships()@
+* Bumped to support Neo4j 1.6
+* Fixed "fresh"-constructor bug in @Neo4jGraph@
+* Added method support for named graphs in @SailGraph@
+* Fixed named graph bug in @SailGraph@
+* @Neo4jBatchGraph@ now has nearly analogous behavior to any @IndexableGraph@ except for the ability to delete
+* Fixed issue with Neo4j's native automatic index and @Neo4jGraph.dropIndex()@
+* Added @NamedGraph@ utility to allow for graph partitions
+* Renamed packages where there is no @util.io@ and @util.wrappers@ for I/O and wrapper-based utilities
+* Added support for index parameters in @IndexableGraph@ (provided as optional parameters, thus backwards compatible)
+
+==<hr/>==
+
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-blueberry.png!
 
 h3. Version 1.1 (Blueberry -- December 7, 2011)
