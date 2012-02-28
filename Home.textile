@@ -31,14 +31,9 @@ The documentation herein will provide information regarding the use of Blueprint
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
    <artifactId>blueprints-neo4j-graph</artifactId>
-   <version>1.1</version>
+   <version>1.2</version>
 </dependency>
 ```
-
-For non-Maven users, *download the requisite jars*: 
-* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.1/blueprints-core-1.1.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-core/1.1/blueprints-core-1.1.jar
-* "http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.1/blueprints-neo4j-graph-1.1.jar":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints-neo4j-graph/1.1/blueprints-neo4j-graph-1.1.jar
-(The general schema is @blueprints-{impl}-graph-{version}@ or @blueprints-graph-{oupl}-{version}@)
 
 ```java
 Graph graph = new Neo4jGraph("/tmp/my_graph");
