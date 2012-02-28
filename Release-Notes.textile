@@ -10,6 +10,8 @@ h3. Version 1.2 (Blue Sky -- February 28, 2012)
 </dependency>
 ```
 
+Blueprints 1.2 "JavaDocs":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.2/api
+
 * Fixed @Neo4jGraph@ index object caching bug which was made salient with multiple threads
 * Fixed @SailGraph@ to now commit transactions on shutdown
 * Updated @Neo4jGraph@ to use @GlobalGraphOperations@ methods for @getAllNodes()@ and @getAllRelationships()@
