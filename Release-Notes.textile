@@ -13,7 +13,7 @@ h3. Version 1.2 (Blue Sky -- February 28, 2012)
 * Fixed @Neo4jGraph@ index object caching bug which was made salient with multiple threads
 * Fixed @SailGraph@ to now commit transactions on shutdown
 * Updated @Neo4jGraph@ to use @GlobalGraphOperations@ methods for @getAllNodes()@ and @getAllRelationships()@
-* Bumped to support Neo4j 1.6
+* Bumped to support Neo4j 1.6.1
 * Fixed "fresh"-constructor bug in @Neo4jGraph@
 * Added method support for named graphs in @SailGraph@
 * Fixed named graph bug in @SailGraph@
