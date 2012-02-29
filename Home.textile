@@ -26,6 +26,8 @@ Older JavaDocs: "1.1":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/bluep
 </dependency>
 ```
 
+Non-Maven users can get the raw jars from Apache's "Central Repository":http://search.maven.org/#browse%7C1398694123.
+
 ```java
 Graph graph = new Neo4jGraph("/tmp/my_graph");
 Vertex a = graph.addVertex(null);
@@ -36,7 +38,6 @@ Edge e = graph.addEdge(null, a, b, "knows");
 e.setProperty("since", 2006);
 graph.shutdown();
 ```
-
 ==<hr/>==
 
 * Introduction
