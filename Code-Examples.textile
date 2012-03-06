@@ -5,6 +5,8 @@ This section will provide a collection of code examples that work with the Bluep
 # "Iterate through the Edges of a Vertex":#edge
 # "Use Indices to Get a Vertex by its Property":#index
 
+<a name="create"></a>
+
 h2(#create). Create a Simple Graph
 
 Create a graph. Add two vertices. Set the @name@ property of each vertex. Create an @knows@ edge between the two vertices. Print the components of the graph.
@@ -22,6 +24,8 @@ System.out.println(e.getOutVertex().getProperty("name") + "--" + e.getLabel() + 
 The @System.out@ after the code executes is:
 
 bc. marko--knows-->peter
+
+<a name="elements"></a>
 
 h2(#elements). Iterate through the Elements of a Graph
 
@@ -58,6 +62,8 @@ e[8][1-knows->4]
 e[11][4-created->3]
 e[12][6-created->3]
 
+<a name="edge"></a>
+
 h2(#edge). Iterate through the Edges of a Vertex
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex @1@ from the graph by its @id@. Print some information about the vertex. Iterate through the outgoing edges of the vertex and print the edges.
@@ -77,6 +83,8 @@ bc. vertex 1 has name marko
 e[7][1-knows->2]
 e[9][1-created->3]
 e[8][1-knows->4]
+
+<a name="index"></a>
 
 h2(#index). Use Indices to Get a Vertex by its Property
 
