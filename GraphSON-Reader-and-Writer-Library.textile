@@ -6,7 +6,7 @@
 </dependency>
 ```
 
-The "JSON":http://json.org reader and writer package allows an entire graph to be streamed to and from the standard JSON format utilized across the TinkerPop stack called GraphSON.  The format comes in two flavors: one that uses explicit data typing within the JSON and one that does not.  For most scenarios, standard JSON without data typing should generally be acceptable.  Using the more verbose outputting of explicit data types only provides the added value of ensuring that numeric values are converted properly (ie. float versus double).
+The GraphSON reader and writer package allows an entire graph to be streamed to and from the standard "JSON":http://json.org format which is utilized across the TinkerPop stack.  The format comes in two flavors: one that uses explicit data typing within the JSON and one that does not.  For most scenarios, standard JSON without data typing should generally be acceptable.  Using the more verbose outputting of explicit data types only provides the added value of ensuring that numeric values are converted properly (ie. float versus double).
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
 
