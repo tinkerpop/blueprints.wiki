@@ -116,5 +116,11 @@ InputStream in = ...
 GMLReader reader = new GMLReader(graph);
 reader.inputGraph(in);
 ```
+By default, the @id@ property is used for vertex and edge ids. In GML edges may not have id, in this case an integer id will be generated. The @label@ property is used for edge labels and "undefined" if not present. The properties used for the vertex id, the edge id and the edge label can be set using.
 
-There are a number of static method overloads that offer more options and control.
+```java
+reader.setVertexId("propertyToUseAsVertexId");
+reader.setEdgeId("propertyToUseAsEdgeId");
+reader.setEdgeLabel("propertyToUseAsEdgeLabel");
+```
+If set manually the reader assumes that the ids are unique. There are a number of static method overloads that offer more options and control.
