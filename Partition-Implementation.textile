@@ -1,5 +1,13 @@
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/partition-graph.png!
 
+```xml
+<dependency>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-core</artifactId>
+   <version>??</version>
+</dependency>
+```
+
 @PartitionGraph@ is a graph wrapper that partitions the elements (vertices/edges) of a graph into @String@ named partitions (i.e. buckets, subgraphs, etc.). The idea behind @PartitionGraph@ is presented in the image above where each element is in a single partition (represented by its color). Partitions can be read from, written to, and linked/joined by edges that span one or two partitions (e.g. a tail vertex in one partition and a head vertex in another).
 
 @PartitionGraph@ is simple to use. There are three primary variables in @PartitionGraph@:
