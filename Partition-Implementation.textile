@@ -24,10 +24,10 @@ Vertex v1 = graph.addVertex(null); // v1 has a property of {_partition:"a"}
 graph.setWritePartition("b");
 Vertex v2 = graph.addVertex(null); // v2 has a property of {_partition:"b"}
 graph.getVertices(); // only v1 is in the iterator
-graph.addReadGraph("b"); 
+graph.addReadPartition("b"); 
 graph.getVertices() // both v1 and v2 are in the iterator
-graph.removeReadGraph("a");
-graph.removeReadGraph("b"); 
+graph.removeReadPartition("a");
+graph.removeReadPartition("b"); 
 graph.getVertices(); // no vertices are in the iterator
 
 graph.setWritePartition("c");
