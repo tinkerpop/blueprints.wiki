@@ -8,8 +8,9 @@ Below is a list of desired implementations. This list is not intended to be exha
 * "Versant Object Database":http://www.versant.com
 * "InfoGrid":http://infogrid.org/
 * "vertexdb":http://www.dekorte.com/projects/opensource/vertexdb/
-* "Redis":http://code.google.com/p/redis/ (see "Blueredis":https://github.com/dmitriid/blueredis)
+* "Redis":http://code.google.com/p/redis/ - see "Blueredis":https://github.com/dmitriid/blueredis
 * "AvocadoDB":http://www.avocadodb.org/
+* "Lucene":http://lucene.apache.org/core/ - see "Lumeo":https://github.com/karussell/lumeo
 * Sail-based RDF Stores (very easy to do as only a @Sail@ constructor is needed)
 ** "4Store":http://4store.org/
 ** "AllegroGraph":http://www.franz.com/agraph/allegrograph/
