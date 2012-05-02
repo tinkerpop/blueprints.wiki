@@ -37,7 +37,7 @@ When a non-null id is passed to @IdGraph.addVertex@ or @IdGraph.addEdge@, that i
 final Random random = new Random();
 IdIndexGraph.IdFactory f = new IdIndexGraph.IdFactory() {
     public Object createId() {
-        return random.nextInteger();
+        return random.nextInt();
     }};
 IndexableGraph g0 = new Neo4jGraph("/tmp/neo");
 Graph g = new IdGraph(g0, f);
