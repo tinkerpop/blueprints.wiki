@@ -31,7 +31,7 @@ Vertex v = g.addVertex("42");
 System.out.println(v.getId()); // prints "42"
 ```
 
-When a non-null id is passed to @IdGraph.addVertex@ or @IdGraph.addEdge@, that id will be used to uniquely identify the element.  When a null id is passed in, @IdGraph@ will choose an arbitrary id for you.  By default, this is a UUID string.  However, you can supply your own id factory by passing it into the @IdGraph@ constructor:
+When a non-null id is passed to @IdGraph.addVertex@ or @IdGraph.addEdge@, that id will be used to uniquely identify the element.  When @null@ is passed in, @IdGraph@ will generate an id for you.  By default, the generated id is a pseudo-random UUID string.  However, you can supply your own id factory when instantiating @IdGraph@:
 
 ```java
 final Random random = new Random();
