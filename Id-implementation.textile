@@ -35,7 +35,7 @@ When a non-null id is passed to @IdGraph.addVertex@ or @IdGraph.addEdge@, that i
 
 ```java
 final Random random = new Random();
-IdFactory f = new IdIndexGraph.IdFactory() {
+IdIndexGraph.IdFactory f = new IdIndexGraph.IdFactory() {
     public Object createId() {
         return random.nextInteger();
     }};
