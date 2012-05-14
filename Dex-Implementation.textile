@@ -14,17 +14,7 @@ Graph graph = new DexGraph("/tmp/graph.dex");
 
 "DEX":http://www.sparsity-technologies.com/dex is a graph database developed by "Sparsity Technologies":http://www.sparsity-technologies.com/. For a fine summary of the DEX graph database, please review the following "presentations":http://www.sparsity-technologies.com/dex_tutorials. The software can be downloaded from "here":http://www.sparsity-technologies.com/dex_downloads and be used with the default evaluation license (which restricts the amount of information DEX can deal with).
 
-DEX natively supports the property graph data model defined by Blueprints. However, there are a few peculiarities. 
-
-# *No user defined element identifiers*: DEX is the gatekeeper and creator of vertex and edge identifiers. Thus, when creating a new vertex or edge instance, the provided object identifier is ignored.
-# *Vertices are labeled too*: When adding vertices, the user can set @DEXGraph#LABEL@ to be used as the label of the vertex to be created. Also, the label of a vertex (or even an element) can be retrieved through the @DEXElement#LABEL_PROPERTY@ property.
-
-@DexGraph@ implements @IndexableGraph@. However, the use of indices is limited when working with DEX and is explained as follows:
-
-# There is no support to create indices.
-# By default, there is an @AutomaticIndex@ for each existing label which corresponds to the name of the index. Also, each index contains a key for each existing property.
-
-*Memory configuration*
+h2. Memory Configuration
 
 DEX memory is not managed by the JVM heap, so an specific memory configuration must be set for DEX in order to set the maximum amount of memory to be used by a DEX application.
 
@@ -64,4 +54,36 @@ for (final Vertex vertex : vv) {
     ee.close();
 }
 vv.close();
+```
+
+h2. DexGraph Feature List
+
+```
+supportsDuplicateEdges: true
+supportsSelfLoops: true
+supportsSerializableObjectProperty: false
+supportsBooleanProperty: true
+supportsDoubleProperty: true
+supportsFloatProperty: true
+supportsIntegerProperty: true
+supportsPrimitiveArrayProperty: false
+supportsUniformListProperty: false
+supportsMixedListProperty: false
+supportsLongProperty: false
+supportsMapProperty: false
+supportsStringProperty: true
+ignoresSuppliedIds: true
+isPersistent: true
+isRDFModel: false
+isWrapper: false
+supportsIndices: false
+supportsVertexIndex: false
+supportsEdgeIndex: false
+supportsKeyIndices: false
+supportsVertexKeyIndex: false
+supportsEdgeKeyIndex: false
+supportsEdgeIteration: true
+supportsVertexIteration: true
+supportsTransactions: false
+supportsThreadedTransactions: false
 ```
