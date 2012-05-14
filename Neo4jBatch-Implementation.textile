@@ -18,8 +18,7 @@ graph = new Neo4jGraph("/tmp/neo4j");
 *Note*: This is not a pure Blueprints implementation.  Consider the following issues when using @Neo4jBatchGraph@:
 
 # Delete methods (except for @Element.removeProperty()@) are not supported.
-# There are no default @Index.VERTICES@ and @Index.EDGES@ indices created at startup.
-# The Neo4j "reference node" (vertex 0) is not automagically deleted upon graph creation.
+# Key indices are not available until after the graph has been shutdown.
 
 Unlike @Neo4jGraph@, and like @TinkerGraph@, @Neo4jBatchGraph@ can accept a @long@ id on vertex creation:
 
