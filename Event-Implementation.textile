@@ -8,6 +8,8 @@
 
 @EventGraph@ and @EventIndexableGraph@ wrap any @Graph@ or @IndexableGraph@, respectively. The purpose of an @EventGraph@ is to raise events to one or more @GraphChangedListener@ as changes to the underlying @Graph@ occur.  The obvious limitation is that events will only be raised to listeners if the changes to the @Graph@ occur within the same process.
 
+@EventTransactionalGraph@ and @EventTransactionalIndexableGraph@ wrap any @TransactionalGraph@.  These wrappers behave in the same fashion as the aforementioned @EventGraph@ and @EventIndexableGraph@, but respect the concept of transactions, such that the events that are triggered during a transaction are queued until the transaction is successfully committed. Once committed, the events will fire in the order that they were queued.  If the transaction is rolled back the event queue is reset.
+
 The following events are raised:
 
 * New vertex
@@ -34,8 +36,6 @@ v.setProperty("name", "noname");
 for (Edge edge : graph.getEdges()) {
     edge.removeProperty("weight");
 }
-
-graph.clear();
 ```
 
 The following output would appear in the console:
@@ -49,5 +49,4 @@ Edge [e[9][1-created->3]] property [weight] with value of [0.4] removed in graph
 Edge [e[8][1-knows->4]] property [weight] with value of [1.0] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
 Edge [e[11][4-created->3]] property [weight] with value of [0.4] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
 Edge [e[12][6-created->3]] property [weight] with value of [0.2] removed in graph [eventgraph[tinkergraph[vertices:6 edges:6]]]
-Graph [eventgraph[tinkergraph[vertices:6 edges:6]]] cleared.
 ```
