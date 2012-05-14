@@ -49,7 +49,6 @@ graph.shutdown();
 * Advanced Graph Handling
   ** [[Graph Transactions]]
   ** [[Graph Indices]]
-    **** [[Graph Indices Helpers]]
 * [[Implementations]]
   ** [[TinkerGraph]]
   ** [[Neo4j Implementation]]
@@ -70,6 +69,7 @@ graph.shutdown();
     *** [[GraphML Reader and Writer Library]]
     *** [[GraphSON Reader and Writer Library]]
   ** Wrappers
+    *** [[Bulk Implementation]]
     *** [[ReadOnly Implementation]]
     *** [[Event Implementation]]
     *** [[Partition Implementation]]
