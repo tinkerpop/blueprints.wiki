@@ -79,3 +79,35 @@ Statements can only have a single property. Namely, the named graph property (@n
 The graph diagrammed in [[GraphML Reader and Writer Library]] would be represented in an RDF property graph as the following.
 
 !https://github.com/tinkerpop/gremlin/raw/master/doc/images/graph-example-1-rdf.jpg!
+
+h2. SailGraph Feature List
+
+```
+supportsDuplicateEdges: false
+supportsSelfLoops: true
+supportsSerializableObjectProperty: false
+supportsBooleanProperty: false
+supportsDoubleProperty: false
+supportsFloatProperty: false
+supportsIntegerProperty: false
+supportsPrimitiveArrayProperty: false
+supportsUniformListProperty: false
+supportsMixedListProperty: false
+supportsLongProperty: false
+supportsMapProperty: false
+supportsStringProperty: false
+ignoresSuppliedIds: false
+isPersistent: false
+isRDFModel: true
+isWrapper: false
+supportsIndices: false
+supportsVertexIndex: false
+supportsEdgeIndex: false
+supportsKeyIndices: false
+supportsVertexKeyIndex: false
+supportsEdgeKeyIndex: false
+supportsEdgeIteration: true
+supportsVertexIteration: false
+supportsTransactions: true
+supportsThreadedTransactions: false
+```
