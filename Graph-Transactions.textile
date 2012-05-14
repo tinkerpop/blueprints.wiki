@@ -17,6 +17,6 @@ h2. ThreadedTransactionalGraph and Multi-Threads for One Transaction
 
 A @ThreadedTransactionalGraph@ extends @TransactionalGraph@ with a single method.
 
-``java
+```java
 public TransactionalGraph startThreadTransaction()
 ```
