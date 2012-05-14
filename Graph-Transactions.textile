@@ -1,6 +1,6 @@
 A @Graph@ that implements the @TransactionalGraph@ or @ThreadedTransactionalGraph@ interfaces must natively support "transaction handling":http://en.wikipedia.org/wiki/Database_transaction.
 
-h2. @TransactionalGraph@ and Starting and Stopping Transactions
+h2. TransactionalGraph and Starting and Stopping Transactions
 
 A @TransactionalGraph@ has the following methods.
 
@@ -13,7 +13,7 @@ When a transaction is started, all the subsequent mutation operations in the tra
 
 To facilitate ease of use, a call to @startTransaction()@ is not required. If a mutating operation is evaluated and a transaction has not been started, then a transaction is automatically started. However, it is up to the user to @stopTransaction(Conclusion conclusion)@ or else they run the risk of a @OutOfMemoryException@ if too many mutations have occurred. Finally, note that a @TransactionalGraph.shutdown()@ will automatically successfully commit any open transaction.
 
-h2. @ThreadedTransactionalGraph@ and Multi-Threads for One Transaction
+h2. ThreadedTransactionalGraph and Multi-Threads for One Transaction
 
 A @ThreadedTransactionalGraph@ extends @TransactionalGraph@ with a single method.
 
