@@ -10,4 +10,4 @@ Blueprints is a generic graph Java API that binds to various graph backends (i.e
 * Blueprints can turn any RDF store into a graph database (see [[Sail Implementation]]).
 * Blueprints can turn any graph into a "JUNG":http://jung.sourceforge.net/ graph (see [[JUNG Ouplementation]]).
 * Blueprints has support for reading various file formats including "GraphML":http://graphml.graphdrawing.org/, "GML":http://en.wikipedia.org/wiki/Graph_Modelling_Language, and GraphSON.
-* Its open source and free to use under a liberal "BSD license":http://en.wikipedia.org/wiki/BSD_licenses.
+* Blueprints, and the rest of the TinkerPop stack, is open source and free to use under a liberal "BSD license":http://en.wikipedia.org/wiki/BSD_licenses.
