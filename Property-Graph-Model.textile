@@ -4,10 +4,10 @@ Blueprints provides a set of interfaces for the property graph data model. An ex
 
 The following diagram identifies the names of the different components of a graph. In general, here are the basic components of a property graph.
 
-* Graph: An object that contains vertices and edges.
-** Element: An object that can have any number of key/value pairs associated with it (i.e. properties)
-*** Vertex: An object that has incoming and outgoing edges.
-*** Edge: An object that has a tail and head vertex.
-** Index: An object that allows for the fast look up of elements within the graph.
+* *Graph*: An object that contains vertices and edges.
+** *Element*: An object that can have any number of key/value pairs associated with it (i.e. properties)
+*** *Vertex*: An object that has incoming and outgoing edges.
+*** *Edge*: An object that has a tail and head vertex.
+** *Index*: An object that allows for the fast look up of elements within the graph.
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
