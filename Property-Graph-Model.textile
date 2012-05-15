@@ -1,13 +1,12 @@
 [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg|height=486px]]
 
-Blueprints provides a set of interfaces for the property graph data model. An example instance is diagrammed above. In order to make a data management system "Blueprints-enabled," the Blueprints interfaces must be implemented. However, note that there are various @Graph@ interfaces, each with increasing functionality. If an application only needs a @Graph@, then a @TransactionalGraph@ implementation is not needed by the underlying graph database.
+Blueprints provides a set of interfaces for the property graph data model. An example instance is diagrammed above. In order to make a data management system "Blueprints-enabled," the Blueprints interfaces must be implemented. However, note that there are various @Graph@ interfaces, each with different types of functionality. For example, if an application only needs a @Graph@, then a @TransactionalGraph@ implementation is not required of the underlying graph.
 
-The following diagram identifies the names of the different components of a graph. In general, here are the basic components of a property graph.
+The following diagram identifies the names of the different components of a @Graph@. In general, these are the basic components of a property graph.
 
 * *Graph*: An object that contains vertices and edges.
 ** *Element*: An object that can have any number of key/value pairs associated with it (i.e. properties)
 *** *Vertex*: An object that has incoming and outgoing edges.
 *** *Edge*: An object that has a tail and head vertex.
-** *Index*: An object that allows for the fast look up of elements within the graph.
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
