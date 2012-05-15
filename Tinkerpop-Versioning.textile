@@ -1,0 +1,15 @@
+!http://tinkerpop.com/images/tinkerpop-splash.png!
+
+The "TinkerPop":http://tinkerpop.com versioning model has the following convention.
+
+
+*x.y.z*
+* x: major release with all components in sync
+* y: minor release with all components in sync
+* z: fixes, features, optimizations with number being project specific.
+
+For new projects coming into TinkerPop, the following versioning convention is used.
+
+*0.x*
+
+Once the fledgling project is mature enough, it joins the main TinkerPop version sync.
