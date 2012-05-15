@@ -1,0 +1,15 @@
+[[http://www.stacymakescents.com/wp-content/uploads/haystack-clip-art.gif|width=250px]]
+
+The Blueprints "batch package" comes with a collection of wrappers for handling various batch loading scenarios. 
+
+h2. BufferGraph
+
+@BufferGraph@ takes a @TransactionalGraph@ and will automatically commit a transaction after some specified number of mutations. For example:
+
+```java
+BufferGraph graph = new BufferGraph(...) // some transactional graph
+graph.setBufferSize(1000); // automatically commit after 1000 mutations
+while(...) {
+   // do mutation operations (add/remove vertices/edges)
+}
+```
