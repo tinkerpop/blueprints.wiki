@@ -17,7 +17,7 @@ Vertex b = graph.addVertex(null);
 a.setProperty("name", "marko");
 b.setProperty("name", "peter");
 Edge e = graph.addEdge(null, a, b, "knows");
-System.out.println(e.getOutVertex().getProperty("name") + "--" + e.getLabel() + "-->" + e.getInVertex().getProperty("name"));
+System.out.println(e.getVertex(OUT).getProperty("name") + "--" + e.getLabel() + "-->" + e.getVertex(IN).getProperty("name"));
 ```
 
 The @System.out@ after the code executes is:
@@ -71,7 +71,7 @@ Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Get vertex
 Graph graph = TinkerGraphFactory.createTinkerGraph();
 Vertex a = graph.getVertex("1");
 System.out.println("vertex " + a.getId() + " has name " + a.getProperty("name"));
-for(Edge e : a.getOutEdges()) {
+for(Edge e : a.getEdges(OUT)) {
   System.out.println(e);
 }
 ```
