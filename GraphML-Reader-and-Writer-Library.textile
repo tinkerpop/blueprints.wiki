@@ -83,8 +83,7 @@ To read GraphML data into a graph, pass the graph into the @GraphMLReader@ const
 Graph graph = ...
 InputStream in = ...
 
-GraphMLReader reader = new GraphMLReader(graph);
-reader.inputGraph(in);
+GraphMLReader.inputGraph(graph, in);
 ```
 
 Note that @inputGraph@ is also overloaded with a "buffer size" parameter.  Several setter methods are provided for customizing the property keys which @GraphMLReader@ uses to map the GraphML data into the Property Graphs model.  If used, these should be called before @inputGraph@, e.g.
@@ -103,8 +102,7 @@ To output a graph in GraphML format, pass the graph into the @GraphMLWriter@ con
 Graph graph = ...
 OutputStream out = ...
 
-GraphMLWriter writer = new GraphMLWriter(graph);
-writer.outputGraph(out);
+GraphMLWriter.outputGraph(graph, out);
 ```
 
 If you have a large graph and you know the key and value type of all vertex and/or edge properties used in your graph, you can speed up @outputGraph@ by first specifying those properties, e.g.
