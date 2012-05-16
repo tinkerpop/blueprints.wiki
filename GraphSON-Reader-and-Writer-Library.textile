@@ -281,8 +281,7 @@ To output a graph in JSON format, pass the graph into the @GraphSONWriter@ const
 Graph graph = ...
 OutputStream out = ...
 
-GraphSONWriter writer = new GraphSONWriter(graph);
-writer.outputGraph(out);
+GraphSONWriter.outputGraph(graph, out);
 ```
 
 The @GraphSONReader@ works in a similar format.  Simply pass what would likely be an empty graph into the constructor, then call @inputGraph@:
@@ -291,8 +290,7 @@ The @GraphSONReader@ works in a similar format.  Simply pass what would likely b
 Graph graph = ...
 InputStream in = ...
 
-GraphSONReader reader = new GraphSONReader(graph);
-reader.inputGraph(in);
+GraphSONReader.inputGraph(graph, in);
 ```
 
 There are a number of static method overloads that offer more options and control.
