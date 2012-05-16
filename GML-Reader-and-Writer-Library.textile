@@ -103,8 +103,7 @@ To output a graph in GML format, pass the graph into the @GMLWriter@ constructor
 Graph graph = ...
 OutputStream out = ...
 
-GMLWriter writer = new GMLWriter(graph);
-writer.outputGraph(out);
+GMLWriter.outputGraph(graph, out);
 ```
 
 The @GMLReader@ works in a similar format.  Simply pass what would likely be an empty graph into the constructor, then call @inputGraph@:
