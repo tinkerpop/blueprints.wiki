@@ -112,8 +112,7 @@ The @GMLReader@ works in a similar format.  Simply pass what would likely be an 
 Graph graph = ...
 InputStream in = ...
 
-GMLReader reader = new GMLReader(graph);
-reader.inputGraph(in);
+GMLReader.inputGraph(graph, in);
 ```
 By default, the @id@ property is used for vertex and edge ids. In GML edges may not have id, in this case an integer id will be generated. The @label@ property is used for edge labels and "undefined" if not present. The properties used for the vertex id, the edge id and the edge label can be set using.
 
