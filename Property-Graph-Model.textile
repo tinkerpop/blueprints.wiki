@@ -10,3 +10,16 @@ The following diagram identifies the names of the different components of a @Gra
 *** *Edge*: An object that has a tail and head vertex.
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/property-graph-model.jpg!
+
+A property graph has these elements:
+  # a set of vertices
+  ** each vertex has a unique identifier.
+  ** each vertex has a set of outgoing edges.
+  ** each vertex has a set of incoming edges.
+  ** each vertex has a collection of properties defined by a map from key to value.
+  # a set of edges
+  ** each edge has a unique identifier.
+  ** each edge has an outgoing tail vertex.
+  ** each edge has an incoming head vertex.
+  ** each edge has a label that denotes the type of relationship between its two vertices.
+  ** each edge has a collection of properties defined by a map from key to value.
