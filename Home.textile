@@ -52,18 +52,18 @@ graph.shutdown();
   ** [[Vertex Query]]
 * [[Implementations]]
   ** [[TinkerGraph]]
-  ** [[Neo4j Implementation]]
-    **** [[Neo4jHA Implementation]]
-    **** [[Neo4jBatch Implementation]]
-  ** [[Sail Implementation]]
-  ** [[OrientDB Implementation]]
-  ** [[Dex Implementation]]
-  ** [[InfiniteGraph Implementation]]
-  ** [[Rexster Implementation]]
+  ** [[Neo4j Implementation]] (@Neo4jGraph@)
+    **** [[Neo4jHA Implementation]] (@Neo4jHaGraph@)
+    **** [[Neo4jBatch Implementation]] (@Neo4jBatchGraph@)
+  ** [[Sail Implementation]] (@SailGraph@)
+  ** [[OrientDB Implementation]] (@OrientGraph@)
+  ** [[Dex Implementation]] (@DexGraph@)
+  ** [[InfiniteGraph Implementation]]  (@IGGraph@)
+  ** [[Rexster Implementation]] (@RexsterGraph@)
   ** [[Desired Implementations]] (*help contribute*)
 * [[Ouplementations]]
-  ** [[JUNG Ouplementation]]
-  ** [[Sail Ouplementation]]
+  ** [[JUNG Ouplementation]] (@GraphJung@)
+  ** [[Sail Ouplementation]] (@GraphSail@)
 * Utilities
   ** Import/Export
     *** [[GML Reader and Writer Library]]
@@ -71,10 +71,10 @@ graph.shutdown();
     *** [[GraphSON Reader and Writer Library]]
   ** Wrappers
     *** [[Bulk Implementation]]
-    *** [[ReadOnly Implementation]]
-    *** [[Event Implementation]]
-    *** [[Partition Implementation]]
-    *** [[Id Implementation]]
+    *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
+    *** [[Event Implementation]] (@EventGraph@)
+    *** [[Partition Implementation]] (@PartitionGraph@)
+    *** [[Id Implementation]] (@IdGraph@)
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
