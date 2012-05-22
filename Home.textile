@@ -70,7 +70,7 @@ graph.shutdown();
     *** [[GraphML Reader and Writer Library]]
     *** [[GraphSON Reader and Writer Library]]
   ** Wrappers
-    *** [[Bulk Implementation]]
+    *** [[Batch Implementation]] (@BatchGraph@)
     *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
     *** [[Event Implementation]] (@EventGraph@)
     *** [[Partition Implementation]] (@PartitionGraph@)
