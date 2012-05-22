@@ -1,3 +1,5 @@
+[[http://upload.wikimedia.org/wikipedia/commons/2/2c/Fingerprintforcriminologystubs2.png|width=100px]]
+
 ```xml
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
