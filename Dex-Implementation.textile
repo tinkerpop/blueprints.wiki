@@ -24,6 +24,12 @@ Vertex v = graph.addVertex(null)
 assertTrue(v.getProperty(StringFactory.LABEL).equals("people"));
 ```
 
+The @DexGraph#label@ property is also relevant for other methods. Go to the javadoc of each of the following methods to see how:
+* @DexGraph#addVertex@
+* @DexGraph#createKeyIndex(String, Class<T>)@
+* @DexGraph#getEdges(String, Object)@
+* @DexGraph#getVertices(String, Object)@
+
 h2. Memory Configuration
 
 Dex memory is not managed by the JVM heap, so an specific memory configuration must be set for Dex in order to set the maximum amount of memory to be used by a Dex application.
@@ -47,15 +53,17 @@ for (final Vertex vertex : graph.getVertices()) {
 }
 ```
 
-all retrieved collections won't be closed until the graph database is stopped. Of course, keep active this amount of resources will have a negative impact in the performance. To avoid this, we should implement something like this:
+all retrieved collections won't be closed until the graph database is stopped. Of course, keep active this amount of resources will have a negative impact in the performance. 
+
+To avoid this, all retrieved collections from methods in the Dex implementation implement @CloseableIterable@. Thus, we could implement the previous traversal as follows:
 
 ```java
-DexIterable<Vertex> vv = (DexIterable<Vertex>)graph.getVertices();
+CloseableIterable<Vertex> vv = (CloseableIterable<Vertex>)graph.getVertices();
 for (final Vertex vertex : vv) {
-    DexIterable<Edge> ee = (DexIterable<Edge>)vertex.getOutEdges();
+    CloseableIterable<Edge> ee = (CloseableIterable<Edge>)vertex.getOutEdges();
     for (final Edge edge : ee) {
         final Vertex vertex2 = edge.getInVertex();
-        DexIterable<Edge> ee2 = (DexIterable<Edge>)vertex2.getOutEdges();
+        CloseableIterable<Edge> ee2 = (CloseableIterable<Edge>)vertex2.getOutEdges();
         for (final Edge edge2 : ee2) {
             ...
         }
@@ -69,31 +77,33 @@ vv.close();
 h2. DexGraph Feature List
 
 ```
-supportsDuplicateEdges: true
-supportsSelfLoops: true
-supportsSerializableObjectProperty: false
-supportsBooleanProperty: true
-supportsDoubleProperty: true
-supportsFloatProperty: true
-supportsIntegerProperty: true
-supportsPrimitiveArrayProperty: false
-supportsUniformListProperty: false
-supportsMixedListProperty: false
-supportsLongProperty: false
-supportsMapProperty: false
-supportsStringProperty: true
-ignoresSuppliedIds: true
-isPersistent: true
-isRDFModel: false
-isWrapper: false
-supportsIndices: false
-supportsVertexIndex: false
-supportsEdgeIndex: false
-supportsKeyIndices: false
-supportsVertexKeyIndex: false
-supportsEdgeKeyIndex: false
-supportsEdgeIteration: true
-supportsVertexIteration: true
-supportsTransactions: false
-supportsThreadedTransactions: false
+supportsDuplicateEdges = true;
+supportsSelfLoops = true;
+isPersistent = true;
+isRDFModel = false;
+supportsVertexIteration = true;
+supportsEdgeIteration = true;
+supportsVertexIndex = false;
+supportsEdgeIndex = false;
+ignoresSuppliedIds = true;
+supportsTransactions = false;
+supportsIndices = false;
+
+supportsSerializableObjectProperty = false;
+supportsBooleanProperty = true;
+supportsDoubleProperty = true;
+supportsFloatProperty = true;
+supportsIntegerProperty = true;
+supportsPrimitiveArrayProperty = false;
+supportsUniformListProperty = false;
+supportsMixedListProperty = false;
+supportsLongProperty = false;
+supportsMapProperty = false;
+supportsStringProperty = true;
+
+isWrapper = false;
+supportsKeyIndices = true;
+supportsVertexKeyIndex = true;
+supportsEdgeKeyIndex = true;
+supportsThreadedTransactions = false;
 ```
