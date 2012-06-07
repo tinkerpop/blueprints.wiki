@@ -38,6 +38,8 @@ Edge e = graph.addEdge(null, a, b, "knows");
 e.setProperty("since", 2006);
 graph.shutdown();
 ```
+*[[The Major Differences Between Blueprints 1.x and 2.x]]*
+
 ==<hr/>==
 
 * Introduction
