@@ -12,7 +12,7 @@ To account for these two models, there were two packages: @com.tinkerpop.bluepri
 
 h2. KeyIndexableGraph and the new AutomaticIndices
 
-There is no more notion of @AutomaticIndex@ in Blueprints 2. Many graph databases such as @DexGraph@, @IGGraph@, and @TitanGraph@ do not support the notion of arbitrary indexing. Instead, they simply allow an element to be indexed by its key/value property pairs. As such, @KeyIndexableGraph@ provides an interface to this basic indexing functionality (see [[Graph Indices]]). To index a the @name@ key of all vertices, simply do:
+There is no more notion of @AutomaticIndex@ in Blueprints 2. Many graph databases such as @DexGraph@, @IGGraph@, and @TitanGraph@ do not support the notion of arbitrary indexing. Instead, they simply allow an element to be indexed by its key/value property pairs. As such, @KeyIndexableGraph@ provides an interface to this basic indexing functionality (see [[Graph Indices]]). To index the @name@ key of all vertices, simply do:
 
 ```java
 graph.createKeyIndex("name", Vertex.class);
