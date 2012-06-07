@@ -46,7 +46,7 @@ Edge.getVertex(Direction direction)
 
 h2. Vertex Query
 
-There is a new method in the @Vertex@ class called @Vertex.query()@. This method returns a @Query@ object that has a "fluent interface":http://en.wikipedia.org/wiki/Fluent_interface. They @Query@ object is a way of intelligently selecting adjacent vertices or incident edges to a vertex. Please learn more about @Query@ on the [[Vertex Query]] wiki page.
+There is a new method in the @Vertex@ class called @Vertex.query()@. This method returns a @Query@ object that has a "fluent interface":http://en.wikipedia.org/wiki/Fluent_interface. The @Query@ object is a way of intelligently selecting adjacent vertices or incident edges to a vertex. Please learn more about @Query@ on the [[Vertex Query]] wiki page.
 
 h2. BatchGraph and the Removal of TransactionalGraph Buffers
 
@@ -58,7 +58,7 @@ TransactionalGraph.getMaxBufferSize();
 TransactionalGraph.getCurrentBufferSize()
 ```
 
-These methods were used to allow automatic commits of "chunks" of data. Those chunks were the size of the buffer. This functionality was deemed too specific a use case and should not be mixed in with @TransactionalGraph@. As such, this behavior has now been relegated to @BatchGraph@ (see [[Batch Implementation]]).
+These methods were used to automatically commits "chunks" of data. Those chunks were the size of the buffer. This functionality was deemed too specific a use case and should not be mixed in with @TransactionalGraph@. As such, this behavior has now been relegated to @BatchGraph@ (see [[Batch Implementation]]).
 
 h2. TransactionalGraph Semantics and ThreadedTransactionalGraph
 
@@ -68,7 +68,7 @@ There are two types of "wrapping" Blueprints implementations.
   # @WrapperGraph@: The underlying graph is a Blueprints @Graph@
   # @MetaGraph@: The underlying graph is a vendor specific API.
 
-Blueprints provides numerous @WrapperGraph@ implementations that allow users add-on functionality to their graph. Examples include @ReadOnlyGraph@, @IdGraph@, @BatchGraph@, etc. Most vendors make use of @MetaGraph@ where their Blueprints implementation wraps their native API. Thus, there are two methods to be aware of in these respective interfaces.
+Blueprints provides numerous @WrapperGraph@ implementations that allow users add-on functionality to their graph. Examples include @ReadOnlyGraph@, @IdGraph@, @BatchGraph@, etc. Next, most vendors make use of @MetaGraph@ where their Blueprints implementation wraps their native API. Thus, there are two methods to be aware of in these respective interfaces.
 
 ```java
 T extends Graph WrapperGraph.getBaseGraph() // can recursively go down if T is a WrapperGraph
