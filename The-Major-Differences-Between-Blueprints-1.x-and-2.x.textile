@@ -50,4 +50,14 @@ There is a new method in the @Vertex@ class called @Vertex.query()@. This method
 
 h2. BatchGraph and the Removal of TransactionalGraph Buffers
 
+In Blueprints 1.x, @TransactionalGraph@ had the following methods.
+
+```java
+TransactionalGraph.setMaxBufferSize(long size)
+TransactionalGraph.getMaxBufferSize();
+TransactionalGraph.getCurrentBufferSize()
+```
+
+These methods were used to allow automatic commits of "chunks" of data. Those chunks were the size of the buffer. This functionality was deemed too specific a use case and should not be mixed in with @TransactionalGraph@. As such, this behavior has now been relegated to @BatchGraph@ (see [[Batch Implementation]]).
+
 h2. TransactionalGraph Semantics and ThreadedTransactionalGraph
