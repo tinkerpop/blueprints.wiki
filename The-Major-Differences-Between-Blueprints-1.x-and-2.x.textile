@@ -61,3 +61,16 @@ TransactionalGraph.getCurrentBufferSize()
 These methods were used to allow automatic commits of "chunks" of data. Those chunks were the size of the buffer. This functionality was deemed too specific a use case and should not be mixed in with @TransactionalGraph@. As such, this behavior has now been relegated to @BatchGraph@ (see [[Batch Implementation]]).
 
 h2. TransactionalGraph Semantics and ThreadedTransactionalGraph
+
+h2. WrapperGraph and MetaGraph
+
+There are two types of "wrapping" Blueprints implementations.
+  # @WrapperGraph@: The underlying graph is a Blueprints @Graph@
+  # @MetaGraph@: The underlying graph is a vendor specific API.
+
+Blueprints provides numerous @WrapperGraph@ implementations that allow users add-on functionality to their graph. Examples include @ReadOnlyGraph@, @IdGraph@, @BatchGraph@, etc. Most vendors make use of @MetaGraph@ where their Blueprints implementation wraps their native API. Thus, there are two methods to be aware of in these respective interfaces.
+
+```java
+T extends Graph WrapperGraph.getBaseGraph() // can recursively go down if T is a WrapperGraph
+T MetaGraph.getRawGraph() // returns the raw vendor specific graph object
+```
