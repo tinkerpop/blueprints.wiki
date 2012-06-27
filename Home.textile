@@ -55,7 +55,7 @@ graph.shutdown();
   ** [[Graph Indices]]
   ** [[Vertex Query]]
 * [[Implementations]]
-  ** [[TinkerGraph]]
+  ** [[TinkerGraph]] (@TinkerGraph@)
   ** [[Neo4j Implementation]] (@Neo4jGraph@)
     **** [[Neo4jHA Implementation]] (@Neo4jHaGraph@)
     **** [[Neo4jBatch Implementation]] (@Neo4jBatchGraph@)
