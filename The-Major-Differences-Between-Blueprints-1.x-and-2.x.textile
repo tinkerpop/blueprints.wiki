@@ -62,6 +62,9 @@ These methods were used to automatically commits "chunks" of data. Those chunks 
 
 h2. TransactionalGraph Semantics and ThreadedTransactionalGraph
 
+In @TransactionalGraph@ each transaction is bound to an executing thread and a transaction is automatically started with the first operation on the graph (read or write). Hence, @TransactionalGraph.startTransaction()@ is not needed and has been removed. The user only needs to mark the end of a transaction by calling @TransactionalGraph.stopTransaction(Conclusion conclusion)@.
+To allow multiple threads to execute in one transaction, which is useful when implementing parallelized graph algorithms, the @ThreadedTransactionalGraph@ interface has been added. It's @startTransaction()@ method returns a @TransactionalGraph@ object which represents a single transaction and can be accessed concurrently from multiple threads.
+
 h2. WrapperGraph and MetaGraph
 
 There are two types of "wrapping" Blueprints implementations.
