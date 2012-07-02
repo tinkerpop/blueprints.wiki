@@ -13,6 +13,7 @@ Transactions are automatically started with the first operation on the graph, th
 Transactions are bound to the current thread, which means that any graph operation executed by the thread occurs in the context of that transaction and that there may only be one thread executing in a single transaction. For thread independent transactions that allow concurrent thread access, use @ThreadedTransactionalGraph@.
 
 When a transaction is started, all the subsequent read and write operations occur within this transaction context. When the transaction is successfully stopped, those mutations operations are persisted and visible to other contexts interacting with the graph and all locks are released. If a transaction is failed, then the mutation operations are "rolled back" to when the transaction was started.
+
 @TransactionalGraph@ makes no assumptions about how transactions are implemented by a graph database. Hence, a transaction may fail at any point if a conflict arises that could not be resolved.
 
 Note, that a @TransactionalGraph.shutdown()@ will automatically successfully commit any open transaction. Also note, that keeping transactions open for a long time may result in @OutOfMemoryException@ if too many mutations have occurred and possible dead-locks if locks are held for too long in multi-user environments. 
@@ -42,14 +43,13 @@ v.setProperty("name","marko");
 
 h2. ThreadedTransactionalGraph and Multi-Threads for One Transaction
 
-@ThreadedTransactionalGraph@ provides more fine grained control over the transactional context.
-While @TransactionalGraph@ binds each transaction to the executing thread, @ThreadedTransactionalGraph.startTransaction()@ returns a @TransactionalGraph@ that represents its own transactional context independent of the executing thread.
+@ThreadedTransactionalGraph@ provides more fine grained control over the transactional context.  While @TransactionalGraph@ binds each transaction to the executing thread, @ThreadedTransactionalGraph.startTransaction()@ returns a @TransactionalGraph@ that represents its own transactional context independent of the executing thread.
 Hence, one can have multiple threads operating against a single transaction represented by the returned TransactionalGraph object. This is useful for parallelizing graph algorithms.
 
 A @ThreadedTransactionalGraph@ extends @TransactionalGraph@ with a single method.
 
 ```java
-public TransactionalGraph startTransaction()
+public TransactionalGraph startThreadTransaction()
 ```
 
 The returned transaction represented by a @TransactionalGraph@ object needs to be explicitly closed by calling @TransactionalGraph.stopTransaction(Conclusion conclusion)@. Calling @TransactionalGraph.shutdown()@ will successfully commit the transaction without closing the underlying graph database.
