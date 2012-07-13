@@ -15,6 +15,7 @@ import com.tinkerpop.blueprints.impls.tg.TinkerGraph;
 import com.tinkerpop.blueprints.Graph;
 import com.tinkerpop.blueprints.Vertex;
 import com.tinkerpop.blueprints.Edge;
+import com.tinkerpop.blueprints.Direction;
 
 Graph graph = new TinkerGraph();
 Vertex a = graph.addVertex(null);
@@ -22,7 +23,7 @@ Vertex b = graph.addVertex(null);
 a.setProperty("name", "marko");
 b.setProperty("name", "peter");
 Edge e = graph.addEdge(null, a, b, "knows");
-System.out.println(e.getVertex(OUT).getProperty("name") + "--" + e.getLabel() + "-->" + e.getVertex(IN).getProperty("name"));
+System.out.println(e.getVertex(Direction.OUT).getProperty("name") + "--" + e.getLabel() + "-->" + e.getVertex(Direction.IN).getProperty("name"));
 ```
 
 The @System.out@ after the code executes is:
