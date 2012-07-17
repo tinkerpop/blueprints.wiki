@@ -64,6 +64,7 @@ graph.shutdown();
   ** [[Dex Implementation]] (@DexGraph@)
   ** [[InfiniteGraph Implementation]]  (@IGGraph@)
   ** "Titan Implementation":http://thinkaurelius.github.com/titan/ (@TitanGraph@)
+  ** "MongoDB Implementation":https://github.com/datablend/blueprints-mongodb (@MongoDBGraph@)
   ** [[Rexster Implementation]] (@RexsterGraph@)
   ** [[Desired Implementations]] (*help contribute*)
 * [[Ouplementations]]
