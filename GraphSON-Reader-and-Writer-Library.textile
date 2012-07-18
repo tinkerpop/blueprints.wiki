@@ -294,3 +294,17 @@ GraphSONReader.inputGraph(graph, in);
 ```
 
 There are a number of static method overloads that offer more options and control.
+
+h1. GraphSONUtility Usage
+
+The @GraphSONUtility@ class is used by both @GraphSONReader@ and @GraphSONWriter@ to convert individual graph elements (vertices and edges) to and from the GraphSON format with conversion options to both a "Jettison":http://jettison.codehaus.org/ @JSONObject@ and a "Jackson":http://jackson.codehaus.org/ @ObjectNode@.  Usage is as follows:
+
+```java
+Vertex v = graph.getVertex(1);
+JSONObject json = GraphSONUtility.jsonFromElement(v);
+System.out.println(json.toString())
+
+Vertex convertedBack = GraphSONUtility.vertexFromJson(json, new GraphElementFactory(graph), false, null);
+```
+
+The @GraphElementFactory@ is an implementation of the @ElementFactory@ class, that utilizes a @Graph@ instance to construct @Vertex@ and @Edge@ instances.  In most cases, the @GraphElementFactory@ is all that is needed to use the @GraphSONUtility@, though in cases where vertices or edges need to be constructed outside of the context of a @Graph@ implementation, it might be necessary to implement a custom implementation.
