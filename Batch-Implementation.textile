@@ -64,3 +64,19 @@ new one.
 The for-loop then iterates over all the quad String arrays and creates an edge for each by first retrieving or creating the vertex end points
 and then creating the edge. Note, that we set the edge property immediately after creating the edge. This is required because
 edges are only kept in memory until the next edge is created for efficiency reasons.
+
+h2. Incremental Loading
+
+The above describes how @BatchGraph@ can be used to load data into a graph under the assumption that the wrapped graph is initially empty. @BatchGraph@ can also be used to incrementally batch load edges and vertices into a graph with existing data. In this case, vertices may already exist for given ids.
+
+If the wrapped graph does not ignore ids, then enabling incremental batch loading is as simple as calling @setLoadingFromScratch(false)@, i.e. to disable the assumption that data is loaded into an empty graph. If the wrapped graph does ignore ids, then one has to tell @BatchGraph@ how to find existing vertices for a given id by specifying the vertex id key using @setVertexIdKey(uid)@ where _uid_ is some string for the property key. Also, uid must be "key indexed":https://github.com/tinkerpop/blueprints/wiki/Graph-Indices for this to work.
+
+```java
+graph.createKeyIndex("uid",Vertex.class);
+BatchGraph bgraph = new BatchGraph(graph, BatchGraph.IdType.STRING, 1000);
+bgraph.setVertexIdKey("uid);
+bgraph.setLoadingFromScratch(false);
+//Load data as shown above
+```
+
+Note, that incremental batch loading is more expensive than loading from scratch because @BatchGraph@ has to call on the wrapped graph to determine whether a vertex exists for a given id. 
