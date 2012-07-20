@@ -18,7 +18,8 @@ h2. Basic Statement Handling
 A statement in RDF is a triple or quad. The components of a statement are called: subject, predicate, object, and graph/context. The subject can be a URI or blank node. The predicate can only be a URI. The object can be a URI, blank node, or literal. Finally, the graph (or context) can be a URI or blank node.
 
 ```java
-Sail sail = new GraphSail(new TinkerGraph());
+TinkerGraph graph = new TinkerGraph();
+Sail sail = new GraphSail(graph);
 sail.initialize();
 SailConnection sc = sail.getConnection();
 ValueFactory vf = sail.getValueFactory();
@@ -37,6 +38,10 @@ results = sc.getStatements(vf.createURI("http://tinkerpop.com#3"), null, null, f
 while(results.hasNext()) {
     System.out.println(results.next());
 }
+
+sc.close();
+graph.shutdown();
+sail.shutDown();
 ```
 
 ```text
@@ -146,7 +151,8 @@ Resource beijing = new URIImpl("http://example.org/things/Beijing");
 Resource city = new URIImpl("http://example.org/terms/city");
 Resource place = new URIImpl("http://example.org/terms/place");
 
-Sail reasoner = new ForwardChainingRDFSInferencer(new GraphSail(new TinkerGraph()));
+Graph graph = new TinkerGraph();
+Sail reasoner = new ForwardChainingRDFSInferencer(new GraphSail(graph));
 reasoner.initialize();
 
 try {
@@ -171,6 +177,8 @@ try {
 } finally {
     reasoner.shutDown();
 }
+
+graph.shutdown();
 ```
 
 Output of the example:
