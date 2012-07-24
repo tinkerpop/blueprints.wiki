@@ -48,7 +48,7 @@ supportsThreadedTransactions: false
 
 h2. Notes on Caching and Concurrency
 
-By default, OrientDB keeps a per-database cache of vertices and their properties. This can cause issues with concurrent access to the database where different threads will receive inconsistent results when querying the database after writes.
+By default, "OrientDB keeps a per-database instance cache":http://code.google.com/p/orient/wiki/Caching of vertices and their properties. This can cause issues with concurrent access to the database where different threads will receive inconsistent results when querying the database after writes.
 
 A way around this is to disable OrientDB's L1 cache. This option can slow performance when doing certain graph operations. You can do this in code, before you create you graph with:
 
