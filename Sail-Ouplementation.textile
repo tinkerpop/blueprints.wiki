@@ -11,7 +11,16 @@
 
 "Sail":http://www.openrdf.org/doc/sesame2/api/org/openrdf/sail/Sail.html is an "RDF":http://www.w3.org/RDF/ triple/quad store interface developed by "OpenRDF":http://openrdf.org. Any database the implements the Sail interfaces properly is a valid RDF triple/quad store. A graph database is a great way to build a triple/quad store because its possible to mix indexing and graph traversals to solve the RDF "pattern match" problem. To go from @Graph@ to @Sail@, simply use @GraphSail@. @GraphSail@ requires an @IndexableGraph@ (e.g. @TinkerGraph@, @Neo4jGraph@, @OrientGraph@). The examples below use [[TinkerGraph]] and expose it as a @GraphSail@ and thus, a @Sail@. While some basic examples are provided, please refer to the "OpenRDF":http://openrdf.org Sail documentation for a complete review of the framework.
 
-*NOTE ON TRANSACTION SAFETY:* as of Blueprints 2.0, there are several outstanding issues in the @Neo4jGraph@ and @OrientGraph@ implementations which negatively affect the transaction safety of GraphSail (see    "here":https://github.com/tinkerpop/blueprints/issues/274, "here":https://github.com/tinkerpop/blueprints/issues/236, and "here":https://github.com/tinkerpop/blueprints/issues/268), among other applications.  We are working to resolve these issues as soon as possible.  In the meantime, please "contact us":mailto:josh@fortytwo.net if you encounter any problems, and we will do our best to provide a workaround.
+*NOTE ON TRANSACTION SAFETY:* as of Blueprints 2.0, there are issues in the @Neo4jGraph@ and @OrientGraph@ implementations which affect the transaction safety of GraphSail (see "here":https://github.com/tinkerpop/blueprints/issues/236, and "here":https://github.com/tinkerpop/blueprints/issues/268), among other applications.  There is a workaround for the Neo4jGraph issue (see below), while the OrientGraph issue has yet to be resolved.  In the meantime, please "contact us":mailto:josh@fortytwo.net if you encounter any problems, and we will do our best to come up with a targeted solution.
+
+To ensure the transaction safety of Neo4jGraph, use the @setCheckElementsInTransaction@ method, e.g.
+
+```java
+Neo4jGraph graph = new Neo4jGraph("/path/to/db");
+graph.setCheckElementsInTransaction(true);
+Sail sail = new GraphSail(graph);
+sail.initialize();
+```
 
 h2. Basic Statement Handling
 
