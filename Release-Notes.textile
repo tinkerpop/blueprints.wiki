@@ -5,6 +5,33 @@ h2. Blueprints 2.y.z
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-2.png!
 
+h3. Version 2.1.0 (August 4, 2012)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop.blueprints</groupId>
+  <artifactId>blueprints-core</artifactId>
+  <version>2.1.0</version>
+</dependency>
+```
+
+* Enable tests for @KeyIndexableGraph@ under @RexsterGraph@.  Issue with casting index values resolved.
+* Optimized the pom.xml for both the parent and child projects
+* Added Travis continuous integration support
+* Made @OrientGraph@ and @Neo4jGraph@ Element constructors public
+* Provided a method to turn on/off @Neo4jGraph@ transaction consistency checking. Default behavior being native Neo4j.
+* Removed @TransactionalGraph.startTransaction()@ as transactions are auto-started
+* Bumped to support Dex 4.6.0
+* Bumped to support Neo4j 1.8.M06
+* An @Element@ can not have a property key that is the empty string
+* Update @RexsterGraph@ to utilize Vertex Query API of Rexster.
+* Renaming of GraphSONFactory to GraphSONUtility and various method renaming within that class.
+* Fixed an iterable consistency issue in @Neo4jGraph@
+* Removed unneeded Exception catching in both @Neo4jGraph@ and @OrientGraph@
+* Bumped to support Orient 1.1.0
+
+==<hr/>==
+
 h3. Version 2.0.0 (May 23, 2012)
 
 ```xml
@@ -37,7 +64,7 @@ h3. Version 2.0.0 (May 23, 2012)
 * Added @IdGraph@ to support the user defined ids for those @Graphs@ that ignore user supplied ids
 * Added @ThreadTransactionalGraph@ to support multiple threads within a single transaction
 * Changed the @Vertex@ API to only have three methods: @getEdges()@, @getVertices()@, and @query()@
-* Bumped to support Orient 1.0.1
+* Bumped to support OrientDB 1.0.1
 * Added @BatchGraph@ to support bulk loading of data
 
 ==<hr/>==
