@@ -90,7 +90,7 @@ h2. Moving Between Sail and Graph
 Its possible to get the @Graph@ that is being modeled as a @Sail@ and work from the Blueprints API perspective. In this way, its possible to leverage the tools provided for both @Sail@ and Blueprints @Graph@.
 
 ```java
-Graph graph = ((GraphSail) sail).getGraph();
+Graph graph = ((GraphSail) sail).getBaseGraph();
 System.out.println();
 for (Vertex v : graph.getVertices()) {
     System.out.println("------");
@@ -100,10 +100,11 @@ for (Vertex v : graph.getVertices()) {
     }
 }
 for (Edge e : graph.getEdges()) {
-System.out.println("------");
-System.out.println(e);
-for (String key : e.getPropertyKeys()) {
-    System.out.println(key + "=" + e.getProperty(key));
+    System.out.println("------");
+    System.out.println(e);
+    for (String key : e.getPropertyKeys()) {
+        System.out.println(key + "=" + e.getProperty(key));
+    }
 }
 ```
 
