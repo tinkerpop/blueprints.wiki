@@ -63,9 +63,9 @@ graph.shutdown();
   ** [[Sail Implementation]] (@SailGraph@)
   ** [[OrientDB Implementation]] (@OrientGraph@)
   ** [[Dex Implementation]] (@DexGraph@)
-  ** [[InfiniteGraph Implementation]]  (@IGGraph@)
-  ** "Titan Implementation":http://thinkaurelius.github.com/titan/ (@TitanGraph@)
-  ** "MongoDB Implementation":https://github.com/datablend/blueprints-mongodb (@MongoDBGraph@)
+  ** [[InfiniteGraph Implementation]]  (@IGGraph@ - *3rd party*)
+  ** "Titan Implementation":http://thinkaurelius.github.com/titan/ (@TitanGraph@  - *3rd party*)
+  ** "MongoDB Implementation":https://github.com/datablend/blueprints-mongodb (@MongoDBGraph@  - *3rd party*)
   ** [[Rexster Implementation]] (@RexsterGraph@)
   ** [[Desired Implementations]] (*help contribute*)
 * [[Ouplementations]]
