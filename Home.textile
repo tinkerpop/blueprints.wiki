@@ -82,6 +82,10 @@ graph.shutdown();
     *** [[Event Implementation]] (@EventGraph@)
     *** [[Partition Implementation]] (@PartitionGraph@)
     *** [[Id Implementation]] (@IdGraph@)
+  ** Generators
+    *** [[Degree Distribution Generator]]
+    *** [[Community Generator]]
+    *** [[Distribution]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
