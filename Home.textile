@@ -91,7 +91,7 @@ graph.shutdown();
 * Related Third-Party Projects
   ** [[Bulbflow|http://bulbflow.com/]] (python)
   ** [[blueprints-python|https://github.com/Printemps/python-blueprints]] (python)
-  ** [[clj-blueprints|https://github.com/eduardoejp/clj-blueprints]] (clojure)
+  ** [[clj-blueprints2|https://github.com/olabini/clj-blueprints]] (clojure)
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
