@@ -88,6 +88,10 @@ graph.shutdown();
     *** [[Degree Distribution Generator]]
     *** [[Community Generator]]
     *** [[Distribution]]
+* Related Third-Party Projects
+  ** [[Bulbflow|http://bulbflow.com/]] (python)
+  ** [[blueprints-python|https://github.com/Printemps/python-blueprints]] (python)
+  ** [[clj-blueprints|https://github.com/eduardoejp/clj-blueprints]] (clojure)
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
