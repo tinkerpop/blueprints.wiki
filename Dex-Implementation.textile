@@ -99,7 +99,7 @@ supportsIntegerProperty = true;
 supportsPrimitiveArrayProperty = false;
 supportsUniformListProperty = false;
 supportsMixedListProperty = false;
-supportsLongProperty = false;
+supportsLongProperty = true;
 supportsMapProperty = false;
 supportsStringProperty = true;
 
