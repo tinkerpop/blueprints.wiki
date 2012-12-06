@@ -85,10 +85,6 @@ graph.shutdown();
     *** [[Event Implementation]] (@EventGraph@)
     *** [[Partition Implementation]] (@PartitionGraph@)
     *** [[Id Implementation]] (@IdGraph@)
-  ** Generators
-    *** [[Degree Distribution Generator]]
-    *** [[Community Generator]]
-    *** [[Distribution]]
 * Related Third-Party Projects
   ** [[Bulbflow|http://bulbflow.com/]] (python)
   ** [[blueprints-python|https://github.com/Printemps/python-blueprints]] (python)
