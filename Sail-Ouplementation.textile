@@ -197,3 +197,13 @@ statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-s
 statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-syntax-ns#type, http://example.org/terms/place)
 statement (http://example.org/things/Beijing, http://www.w3.org/1999/02/22-rdf-syntax-ns#type, http://example.org/terms/city)
 ```
+
+h2. Handling of duplicate statements
+
+Triple store implementations differ in their enforcement of set semantics with respect to the statements in a store.  If you add two identical statements to the store, then you iterate or query over matching statements, should you have two matches, or only one?  Blueprints Sail allows you to have it either way, but defaults to strict set semantics.  To treat the triple store as a bag of statements instead of a set, use `enforceUniqueStatements`, e.g.
+
+```java
+gSail.enforceUniqueStatements(false);
+```
+
+Note that there is a significant performance advantage to using bag semantics, so it is advantageous in applications which load large amounts of data, and in which duplicate statements are not likely to be a problem.
