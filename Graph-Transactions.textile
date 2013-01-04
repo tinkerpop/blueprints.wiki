@@ -43,13 +43,13 @@ v.setProperty("name","marko");
 
 h2. ThreadedTransactionalGraph and Multi-Threads for One Transaction
 
-@ThreadedTransactionalGraph@ provides more fine grained control over the transactional context.  While @TransactionalGraph@ binds each transaction to the executing thread, @ThreadedTransactionalGraph.startTransaction()@ returns a @TransactionalGraph@ that represents its own transactional context independent of the executing thread.
+@ThreadedTransactionalGraph@ provides more fine grained control over the transactional context.  While @TransactionalGraph@ binds each transaction to the executing thread, @ThreadedTransactionalGraph.newTransaction()@ returns a @TransactionalGraph@ that represents its own transactional context independent of the executing thread.
 Hence, one can have multiple threads operating against a single transaction represented by the returned TransactionalGraph object. This is useful for parallelizing graph algorithms.
 
 A @ThreadedTransactionalGraph@ extends @TransactionalGraph@ with a single method.
 
 ```java
-public TransactionalGraph startThreadTransaction()
+public TransactionalGraph newTransaction()
 ```
 
 The returned transaction represented by a @TransactionalGraph@ object needs to be explicitly closed by calling @TransactionalGraph.stopTransaction(Conclusion conclusion)@. Calling @TransactionalGraph.shutdown()@ will successfully commit the transaction without closing the underlying graph database.
