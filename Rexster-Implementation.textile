@@ -42,4 +42,4 @@ gremlin> g.execute("g.v(x.toArray())",jsonParams)
 ==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"},{"name":"vadas","age":27,"_id":"2","_type":"vertex"}] 
 ```
 
-Note that the Gremlin Extension must be configured in Rexster for this function to work.
+Note that the "Gremlin Extension":https://github.com/tinkerpop/rexster/wiki/Gremlin-Extension must be configured in Rexster for this function to work.
