@@ -17,7 +17,7 @@ Graph graph = new RexsterGraph("http://localhost:8182/graphs/tinkergraph");
 *Note* - @RexsterGraph@ is not meant for high-performing graph traversals.  It is best suited for two things:
 
 # Providing a convenient way to browse a remote graph with the Blueprints API.
-# Exposing an easy way to issue requests to the "Gremlin Extension":https://github.com/tinkerpop/rexster/wiki/Gremlin-Extension Rexster via the @execute@ method defined below.
+# Exposing an easy way to issue requests to the "Gremlin Extension":https://github.com/tinkerpop/rexster/wiki/Gremlin-Extension in Rexster via the @execute@ method defined below.
 
 h2. Gremlin Scripts
 
