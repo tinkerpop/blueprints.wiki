@@ -6,7 +6,17 @@
 </dependency>
 ```
 
-The GraphSON reader and writer package allows an entire graph to be streamed to and from the standard "JSON":http://json.org format which is utilized across the TinkerPop stack.  The format comes in two flavors: one that uses explicit data typing within the JSON and one that does not.  For most scenarios, standard JSON without data typing should generally be acceptable.  Using the more verbose outputting of explicit data types only provides the added value of ensuring that numeric values are converted properly (ie. float versus double).
+GraphSON is a "JSON-based":http://json.org format for individual graph elements (i.e. vertices and edges).  How these elements are organized and utilized when written as a complete graph can also be considered GraphSON format.  In other words, the schema for GraphSON is very flexible and therefore, any JSON document or fragment that is produced by or can be consumed by the Blueprints "IO packages":https://github.com/tinkerpop/blueprints/tree/master/blueprints-core/src/main/java/com/tinkerpop/blueprints/util/io/graphson can be considered valid GraphSON.
+
+h1. Reading and Writing an Entire Graph
+
+The GraphSON reader and writer package allows an entire graph to be streamed to and from the standard JSON format which is utilized across the TinkerPop stack.  GraphSON can be read or written in several styles: 
+
+* JSON-based data types
+* Explicit data typing within the JSON 
+* A compact format where certain property keys can be ignored
+
+For most scenarios, standard JSON without data typing should generally be acceptable.  Using the more verbose outputting of explicit data types only provides the added value of ensuring that numeric values are converted properly (ie. float versus double).
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg!
 
