@@ -40,14 +40,14 @@ h3. Supplying a factory for the generated ids
 By default, the generated id is a pseudo-random UUID string.  However, you can supply your own vertex and/or edge id factory after instantiating @IdGraph@:
 
 ```java
-IdIndexGraph.IdFactory vertexIdFactory = new IdIndexGraph.IdFactory() {
+IdIndexGraph.IdFactory f = new IdIndexGraph.IdFactory() {
     private int count = 0;
     public Object createId() {
         return "v" + ++count;
     }};
 KeyIndexableGraph base = new Neo4jGraph("/tmp/neo");
 Graph g = new IdGraph(base);
-g.setVertexIdFactory(vertexIdFactory);
+g.setVertexIdFactory(f);
 Vertex v = g.addVertex(null);
 System.out.println(v.getId()); // prints "v1"
 ```
