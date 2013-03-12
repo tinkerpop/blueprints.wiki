@@ -52,7 +52,7 @@ Vertex v = g.addVertex(null);
 System.out.println(v.getId()); // prints "v1"
 ```
 
-h3. Customizing only vertex ids or only edge ids
+h3. Only vertex ids or only edge ids
 
 Not all implementations of @KeyIndexableGraph@ support both @Vertex@ and @Edge@ indices, and there are applications for which you might not care about the ids of either your vertices or your edges (therefore, the use of properties and indices for the ids of the element class you don't care about is a waste of resources).  To accommodate these two scenarios, @IdGraph@ allows you to selectively enable custom id support for vertices and edges in an overloaded constructor:
 
