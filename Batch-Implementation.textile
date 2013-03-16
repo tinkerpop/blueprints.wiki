@@ -33,7 +33,7 @@ As an example, suppose we are loading a large number of edges defined by a Strin
 Assuming this array is very large, loading all these edges in a single transaction is likely to exhaust main memory. Furthermore, one would have to rely on the database indexes to retrieve previously created vertices for a given id. @BatchGraph@ addresses both of these issues.
 
 ```java
-BatchGraph bgraph = new BatchGraph(graph, BatchGraph.IdType.STRING, 1000);
+BatchGraph bgraph = new BatchGraph(graph, VertexIDType.STRING, 1000);
 for (String[] quad : quads) {
     Vertex[] vertices = new Vertex[2];
     for (int i=0;i<2;i++) {
@@ -45,7 +45,7 @@ for (String[] quad : quads) {
 }
 ```
 
-First, a @BatchGraph@ _bgraph_ is created wrapping an existing _graph_ and setting the id type to @IdType.STRING@ and the batch size to 1000. @BatchGraph@ maintains a mapping from the external vertex ids, in our example the first two entries in the String array describing the edge, to the internal vertex ids assigned by the wrapped graph database. Since this mapping is maintained in memory, it is potentially much faster than the database index. By specifying the @IdType@, @BatchGraph@ chooses the most memory-efficient mapping data structure and applies compression algorithms if possible. There are four different @IdTypes@:
+First, a @BatchGraph@ _bgraph_ is created wrapping an existing _graph_ and setting the id type to @VertexIDType.STRING@ and the batch size to 1000. @BatchGraph@ maintains a mapping from the external vertex ids, in our example the first two entries in the String array describing the edge, to the internal vertex ids assigned by the wrapped graph database. Since this mapping is maintained in memory, it is potentially much faster than the database index. By specifying the @VertexIDType@, @BatchGraph@ chooses the most memory-efficient mapping data structure and applies compression algorithms if possible. There are four different @VertexIDType@:
 
 * _OBJECT_ : For arbitrary object vertex ids. This is the most generic and least space efficient type.
 * _STRING_ : For string vertex ids. Attempts to apply string compression and prefixing strategies to reduce the memory footprint.
