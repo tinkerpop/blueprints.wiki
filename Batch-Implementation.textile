@@ -100,7 +100,7 @@ If the wrapped graph does not ignore ids, then enabling incremental batch loadin
 
 ```java
 graph.createKeyIndex("uid",Vertex.class);
-BatchGraph bgraph = new BatchGraph(graph, BatchGraph.IdType.STRING, 10000);
+BatchGraph bgraph = new BatchGraph(graph, VertexIDType.STRING, 10000);
 bgraph.setVertexIdKey("uid");
 bgraph.setLoadingFromScratch(false);
 //Load data as shown above
