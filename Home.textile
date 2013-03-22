@@ -18,10 +18,9 @@ Blueprints WikiDoc: "2.3.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.3.0/
 ==<hr/>==
 
 ```xml
-<!-- neo4j used in this example -->
 <dependency>
    <groupId>com.tinkerpop.blueprints</groupId>
-   <artifactId>blueprints-neo4j-graph</artifactId>
+   <artifactId>blueprints-core</artifactId>
    <version>2.3.0</version>
 </dependency>
 ```
