@@ -52,4 +52,4 @@ A @ThreadedTransactionalGraph@ extends @TransactionalGraph@ with a single method
 public TransactionalGraph newTransaction()
 ```
 
-The returned transaction represented by a @TransactionalGraph@ object needs to be explicitly closed by calling @TransactionalGraph.stopTransaction(Conclusion conclusion)@. Calling @TransactionalGraph.shutdown()@ will successfully commit the transaction without closing the underlying graph database.
+The returned transaction represented by a @TransactionalGraph@ object needs to be explicitly closed by calling @TransactionalGraph.commit()@. Calling @TransactionalGraph.shutdown()@ will successfully commit the transaction without closing the underlying graph database.
