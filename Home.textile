@@ -87,6 +87,7 @@ graph.shutdown();
   ** [[clj-blueprints2|https://github.com/olabini/clj-blueprints]] (clojure)
   ** [[blueprints-scala|https://github.com/anvie/blueprints-scala]] (scala)
   ** [[Archimedes|https://github.com/zmaril/archimedes]] (clojure)
+  ** [[Blueprints Griffon Plugin|http://artifacts.griffon-framework.org/plugin/blueprints]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
