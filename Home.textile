@@ -88,6 +88,7 @@ graph.shutdown();
   ** [[blueprints-scala|https://github.com/anvie/blueprints-scala]] (scala)
   ** [[Archimedes|https://github.com/zmaril/archimedes]] (clojure)
   ** [[Blueprints Griffon Plugin|http://artifacts.griffon-framework.org/plugin/blueprints]]
+  ** [[Gaedo Java Persistence Layer|https://github.com/Riduidel/gaedo]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
