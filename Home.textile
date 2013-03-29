@@ -89,6 +89,7 @@ graph.shutdown();
   ** [[Archimedes|https://github.com/zmaril/archimedes]] (clojure)
   ** [[Blueprints Griffon Plugin|http://artifacts.griffon-framework.org/plugin/blueprints]]
   ** [[Gaedo Java Persistence Layer|https://github.com/Riduidel/gaedo]]
+  ** [[Gephi Blueprints Plugin|https://github.com/datablend/gephi-blueprints-plugin]]
 * Conclusion
   ** [[Acknowledgments]]
   ** [[Release Notes]]
