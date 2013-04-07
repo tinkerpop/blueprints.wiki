@@ -11,6 +11,7 @@
 TinkerGraph is a lightweight, "POJO":http://en.wikipedia.org/wiki/Plain_Old_Java_Object based, in-memory property graph that serves as the reference implementation for the [[property graph model]]. If you have a small graph that can be loaded and saved using the [[GraphML reader and writer library]], then TinkerGraph can be handy to use.  It is also great for use in writing unit tests in place of other implementations that require greater resources. TinkerGraph packaged with the core Blueprints distribution.
 
 ```java
+// in-memory
 Graph graph = new TinkerGraph();
 
 // on graph.shutdown() the graph is serialized to disk with Java serialization
