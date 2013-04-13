@@ -18,3 +18,15 @@ The identifier parameter cannot be @null@ and if it is an exception should immed
 if (null == id)
     throw ExceptionFactory.vertexIdCanNotBeNull();
 ```
+
+h2. Other Tests
+
+In addition to the Blueprints Test Suite, developers have the option to test their implementations with other test suites higher in the stack.  These tests can help uncover other problems that the Blueprints tests don't (however, efforts are made to push the logic higher level tests down to Blueprints when problems are found).  Running these tests can provide additional confidence that there is consistency all the way to the top of the TinkerPop stack.
+
+h3. Rexster Integration Tests
+
+Rexster has a suite of integration tests that runs across multiple graphs to validate operational consistency of implementations.  To run the tests:
+
+1. Copy the jar file of the Blueprints implementation to the @REXSTER_HOME/ext@ directory.
+2. Pull the Rexster source code from GitHub and edit the "rexster.xml":https://github.com/tinkerpop/rexster/blob/master/rexster-server/src/integration/resources/com/tinkerpop/rexster/rexster-integration-test.xml used by the integration tests to include the graph configuration to include in the tests.
+3. Execute: @mvn clean install -Pintegration-test@ from the command line. 
