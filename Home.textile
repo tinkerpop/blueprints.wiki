@@ -44,13 +44,13 @@ graph.shutdown();
   ** [[The Benefits of Blueprints]]
   ** [[Property Graph Model]]
   ** [[Graph Morphisms]]
-  ** [[Property Graph Model Test Suite]]
+  ** [[Property Graph Model Test Suite]] (*implementation help*)
   ** [[Code Examples]]
 * Advanced Graph Handling
   ** [[Graph Transactions]]
   ** [[Graph Indices]]
   ** [[Vertex Query]]
-* [[Implementations]]
+* [[Implementations]] (*implementation help*)
   ** [[TinkerGraph]] (@TinkerGraph@)
   ** [[Neo4j Implementation]] (@Neo4jGraph@)
     **** [[Neo4jHA Implementation]] (@Neo4jHaGraph@)
