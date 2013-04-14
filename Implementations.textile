@@ -6,7 +6,7 @@ In order to connect a graph database to Blueprints, the Blueprints property grap
 
 h1. Developer Notes
 
-This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the TinkerPop stack.  Many of these details are enforced by the Blueprints test suite, so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
+This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the TinkerPop stack.  Many of these details are enforced by the Blueprints [[Property Graph Model Test Suite]], so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
 
 h2. getVertex/Edge
 
@@ -19,14 +19,27 @@ if (null == id)
     throw ExceptionFactory.vertexIdCanNotBeNull();
 ```
 
+h2. Deprecation
+
+Some methods of the Blueprints API are marked as @@deprecated@.  While this annotation does mean that the method is bound for future removal from the API, it may be smart to implement it anyway for backward compatibility with the rest of the stack.  Generally speaking other elements of the stack that depend on Blueprints, such as Rexster, will attempt to delay upgrade to newer methods over older ones in an effort to stay compatible with as many older Blueprints versions as possible.  The other reason to implement the deprecated methods is to allow users with older code to easily swap in the newly built implementation without having to make a lot of changes to their code that they may not be prepared to make.
+
 h2. Other Tests
 
 In addition to the Blueprints Test Suite, developers have the option to test their implementations with other test suites higher in the stack.  These tests can help uncover other problems that the Blueprints tests don't (however, efforts are made to push the logic higher level tests down to Blueprints when problems are found).  Running these tests can provide additional confidence that there is consistency all the way to the top of the TinkerPop stack.
 
 h3. Rexster Integration Tests
 
-Rexster has a suite of integration tests that runs across multiple graphs to validate operational consistency of implementations.  To run the tests:
+"Rexster":http://rexster.tinkerpop.com has a suite of integration tests that runs across multiple graphs to validate operational consistency of implementations.  It is assumed that the Blueprints implementation being tested has a configuration class so that it can be configured to run in Rexster. To run the tests:
 
 1. Copy the jar file of the Blueprints implementation to the @REXSTER_HOME/ext@ directory.
-2. Pull the Rexster source code from GitHub and edit the "rexster.xml":https://github.com/tinkerpop/rexster/blob/master/rexster-server/src/integration/resources/com/tinkerpop/rexster/rexster-integration-test.xml used by the integration tests to include the graph configuration to include in the tests.
-3. Execute: @mvn clean install -Pintegration-test@ from the command line. 
+1. Pull the Rexster source code from GitHub and edit the "rexster.xml":https://github.com/tinkerpop/rexster/blob/master/rexster-server/src/integration/resources/com/tinkerpop/rexster/rexster-integration-test.xml used by the integration tests to include the graph configuration to include in the tests.
+1. Execute: @mvn clean install -Pintegration-test@ from the command line. 
+
+h3. RexsterGraph Tests
+
+The [[RexsterGraph|Rexster Implementation]] runs the Property Graph Model Test Suite over a running instance of Rexster.  By default, the tests for @RexsterGraph@ are disabled.  It is assumed that the Blueprints implementation being tested has a configuration class so that it can be configured to run in Rexster. To run these tests:
+
+1. Pull the source code for Blueprints from GitHub and edit the "pom.xml":https://github.com/tinkerpop/blueprints/blob/master/blueprints-rexster-graph/pom.xml file.  Change the @-DtestRexsterGraph=false@ to @-DtestRexsterGraph=true@ so that the tests will be enabled.
+1. In Rexster, edit the @rexster.xml@ file to include the Blueprints implementation to be tested.  By default the @rexsterGraph@ tests try to use a graph named @emptygraph@, which is configured in the default @rexster.xml@ as a [[TinkerGraph|TinkerGraph Implementation]].  Either edit that configuration to be for the new graph or change the @RexsterGraph@ @pom.xml@ to point at a different graph by changing this settings: @-DrexsterGraphURI=http://127.0.0.1:8182/graphs/emptygraph@
+1. Start Rexster with: @rexster.sh -s@
+1. Run @mvn clean install@ on @RexsterGraph@ from the command line.
