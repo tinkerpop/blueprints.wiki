@@ -23,6 +23,16 @@ h2. Deprecation
 
 Some methods of the Blueprints API are marked as @@deprecated@.  While this annotation does mean that the method is bound for future removal from the API, it may be smart to implement it anyway for backward compatibility with the rest of the stack.  Generally speaking other elements of the stack that depend on Blueprints, such as Rexster, will attempt to delay upgrade to newer methods over older ones in an effort to stay compatible with as many older Blueprints versions as possible.  The other reason to implement the deprecated methods is to allow users with older code to easily swap in the newly built implementation without having to make a lot of changes to their code that they may not be prepared to make.
 
+h2. Rexster Support
+
+To be a complete Blueprints implementation it is important to make it possible to expose a Blueprints implementation through Rexster.  Doing do has the following benefits:
+
+* Accessibility of the implementation through to the top of the TinkerPop stack.
+* Makes the implementation consumable by the widest group of possible users as Rexster enables access to the graph through any language.
+* Through Rexster the implementation is consumable through other tools and frameworks, like "Bulbs":http://bulbflow.com, "Thunderdome":https://github.com/StartTheShift/thunderdome, "Faunus":http://faunus.thinkaurelius.com, etc.
+
+Adding Rexster Support usually just involves the creation of a single class file. This blog "post":http://stephen.genoprime.com/2012/05/03/graph-configuration-in-rexster.html discusses how to create a configuration and samples of the TinkerPop maintained Blueprints implementations can be found "here":https://github.com/tinkerpop/rexster/tree/master/rexster-server/src/main/java/com/tinkerpop/rexster/config.
+
 h2. Other Tests
 
 In addition to the Blueprints Test Suite, developers have the option to test their implementations with other test suites higher in the stack.  These tests can help uncover other problems that the Blueprints tests don't (however, efforts are made to push the logic higher level tests down to Blueprints when problems are found).  Running these tests can provide additional confidence that there is consistency all the way to the top of the TinkerPop stack.
