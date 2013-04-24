@@ -8,6 +8,14 @@ h1. Developer Notes
 
 This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the TinkerPop stack.  Many of these details are enforced by the Blueprints [[Property Graph Model Test Suite]], so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
 
+To be considered a _recognized_ Blueprints implementation (i.e. included on the Blueprints wiki as a third-party implementation, or otherwise promoted by TinkerPop), the implementation must meet these conditions:
+
+1. It must pass the Blueprints Test Suite.
+1. It must include a Rexster configuration class.
+1. It must include some form of documentation (e.g. README.md, Wiki, etc.)
+
+Those offering Blueprints implementations are encouraged to use the "gremlin-users":https://groups.google.com/forum/?fromgroups#!forum/gremlin-users mailing list to announce their releases and feature updates, as well as a to provide support to the community on usage.
+
 h2. getVertex/Edge
 
 The @getVertex@ and @getEdge@ methods on the @Graph@ class accept an @object@ type as the parameter for the respective vertex or edge identifier.  Always coerce that identifier to its expected type.  If the underlying graph, only expects a @long@ as an identifier, then ensure that the parameter is converted to a long (as it may come in as a @String@ or other such value).  If the identifier cannot be coerced to its expected type then simply return @null@.  
