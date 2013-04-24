@@ -6,13 +6,13 @@ In order to connect a graph database to Blueprints, the Blueprints property grap
 
 h1. Developer Notes
 
-This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the TinkerPop stack.  Many of these details are enforced by the Blueprints [[Property Graph Model Test Suite]], so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
+This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the "TinkerPop":http://tinkerpop.com stack.  Many of these details are enforced by the Blueprints [[Property Graph Model Test Suite]], so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
 
 To be considered a _recognized_ Blueprints implementation (i.e. included on the Blueprints wiki as a third-party implementation, or otherwise promoted by TinkerPop), the implementation must meet these conditions:
 
 # It must pass the Blueprints Test Suite.
 # It must include a Rexster configuration class.
-# It must include some form of documentation (e.g. README.md, Wiki, etc.)
+# It must include some form of documentation (e.g. README.md, wiki, etc.)
 
 Those offering Blueprints implementations are encouraged to use the "gremlin-users":https://groups.google.com/forum/?fromgroups#!forum/gremlin-users mailing list to announce their releases and feature updates, as well as a to provide support to the community on usage.
 
