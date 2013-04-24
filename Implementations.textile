@@ -6,6 +6,8 @@ In order to connect a graph database to Blueprints, the Blueprints property grap
 
 h1. Developer Notes
 
+[[https://raw.github.com/tinkerpop/blueprints/master/doc/images/blueprints-character-1.png|width=120px|align=left|float]]
+
 This section defines the general rules and standards by which Blueprints implementations are expected to work.  By following these implementation details, developers implementing the Blueprints API can expect consistent operations throughout the "TinkerPop":http://tinkerpop.com stack.  Many of these details are enforced by the Blueprints [[Property Graph Model Test Suite]], so there will be little choice in those areas when it comes to implementation, however others are merely convention and not explicitly enforced.  Choosing not to following convention will introduce risk that the implementation will not work as expected elsewhere in the stack.
 
 To be considered a _recognized_ Blueprints implementation (i.e. included on the Blueprints wiki as a third-party implementation, or otherwise promoted by TinkerPop), the implementation must meet these conditions:
