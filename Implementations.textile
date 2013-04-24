@@ -10,9 +10,9 @@ This section defines the general rules and standards by which Blueprints impleme
 
 To be considered a _recognized_ Blueprints implementation (i.e. included on the Blueprints wiki as a third-party implementation, or otherwise promoted by TinkerPop), the implementation must meet these conditions:
 
-1. It must pass the Blueprints Test Suite.
-1. It must include a Rexster configuration class.
-1. It must include some form of documentation (e.g. README.md, Wiki, etc.)
+# It must pass the Blueprints Test Suite.
+# It must include a Rexster configuration class.
+# It must include some form of documentation (e.g. README.md, Wiki, etc.)
 
 Those offering Blueprints implementations are encouraged to use the "gremlin-users":https://groups.google.com/forum/?fromgroups#!forum/gremlin-users mailing list to announce their releases and feature updates, as well as a to provide support to the community on usage.
 
