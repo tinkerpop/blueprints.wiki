@@ -60,6 +60,7 @@ graph.shutdown();
   ** [[Dex Implementation]] (@DexGraph@)
   ** [[Accumulo Implementation|https://github.com/mikelieberman/blueprints-accumulo-graph]] (@AccumuloGraph@ - *3rd party*)
   ** [[ArangoDB Implementation|https://github.com/triAGENS/blueprints-arangodb-graph]] (@ArangoDBGraph@ - *3rd party*)
+  ** [[Bitsy|https://bitbucket.org/lambdazen/bitsy/wiki/Home]] (@BitsyGraph@ - *3rd party*)
   ** [[FluxGraph - Datomic Implementation|https://github.com/datablend/fluxgraph]] (@FluxGraph@ - *3rd party*)
   ** [[FoundationDB Implementation|https://github.com/wwilson/blueprints-foundationdb-graph]] (@FoundationDBGraph@ - *3rd party*)
   ** [[InfiniteGraph Implementation]]  (@IGGraph@ - *3rd party*)
