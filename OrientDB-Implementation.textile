@@ -92,7 +92,7 @@ h2. Retro compatibility
 Since Blueprints 2.4.x the underlying structure used for graphs is changed to be much more lightweight. To open databases created with Blueprints 2.3.x or minor disable the new optimizations right after opened the graph:
 
 ```java
-Graph graph = new OrientGraph("local:/tmp/tinkerpop");
+OrientGraph graph = new OrientGraph("local:/tmp/tinkerpop");
 graph.setUseLightweightEdges(false);
 graph.setUseClassForEdgeLabel(false);
 graph.setUseClassForVertexLabel(false);
