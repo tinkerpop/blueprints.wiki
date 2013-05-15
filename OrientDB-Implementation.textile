@@ -23,6 +23,8 @@ Graph remoteGraph = new OrientGraph("memory:tinkerpop");
 
 h2. OrientGraph Feature List
 
+OrientGraph is transactional. This means that as soon as the graph is modified (add and remove vertex/edges, set properties) a new transaction is started automatically and it's committed manually or at the graph shutdown.
+
 ```
 supportsDuplicateEdges: true
 supportsSelfLoops: true
@@ -72,3 +74,29 @@ A more fine grained option is to have Orient force reload vertices when appropri
 h2. Custom Types
 
 OrientDB supports custom types for vertices and edges in an Object Oriented manner. Even if this isn't supported directly by Blueprints there are some tricks to use them. For more information look at "Custom types":https://github.com/nuvolabase/orientdb/wiki/Graph-Schema.
+
+h2. Other Graph types
+
+h3. Non Transactional Graph: OrientGraphNoTx
+
+OrientGraphNoTx is non transactional. This means that every non idempotent operations against the graph is atomic. Use this implementation to massive import graphs. Example:
+
+```java
+// OPEN THE GRAPH 'tinkerpop' ON LOCAL FILE SYSTEM
+Graph localGraph = new OrientGraphNoTx("local:/tmp/tinkerpop");
+```
+
+
+h2. Retro compatibility
+
+Since Blueprints 2.4.x the underlying structure used for graphs is changed to be much more lightweight. To open databases created with Blueprints 2.3.x or minor disable the new optimizations right after opened the graph:
+
+```java
+Graph graph = new OrientGraph("local:/tmp/tinkerpop");
+graph.setUseLightweightEdges(false);
+graph.setUseClassForEdgeLabel(false);
+graph.setUseClassForVertexLabel(false);
+graph.setUseVertexFieldsForEdgeLabels(false);
+
+// START USING IT
+```
