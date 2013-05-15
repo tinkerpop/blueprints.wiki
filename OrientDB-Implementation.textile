@@ -12,7 +12,7 @@
 Graph graph = new OrientGraph("local:/tmp/orient");
 ```
 
-"Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientechnologies.com/orient-db.htm.
+"Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientdb.org.
 
 h2. OrientGraph Feature List
 
@@ -64,5 +64,4 @@ A more fine grained option is to have Orient force reload vertices when appropri
 
 h2. Custom Types
 
-OrientDB supports custom types for vertices and edges in an Object Oriented manner. Even if this isn't supported directly by Blueprints there are some tricks to use them. For more information look at "Custom types":http://code.google.com/p/orient/wiki/GraphDatabaseTinkerpop#Custom_types.
-
+OrientDB supports custom types for vertices and edges in an Object Oriented manner. Even if this isn't supported directly by Blueprints there are some tricks to use them. For more information look at "Custom types":https://github.com/nuvolabase/orientdb/wiki/Graph-Schema.
