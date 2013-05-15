@@ -16,7 +16,7 @@ Graph localGraph = new OrientGraph("local:/tmp/tinkerpop");
 Graph remoteGraph = new OrientGraph("remote:localhost/tinkerpop");
 
 // OPEN THE GRAPH 'tinkerpop' CREATING IN MEMORY ONLY
-Graph remoteGraph = new OrientGraph("memory:tinkerpop");
+Graph memoryGraph = new OrientGraph("memory:tinkerpop");
 ```
 
 "Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientdb.org.
@@ -45,11 +45,12 @@ isRDFModel: false
 isWrapper: false
 supportsIndices: true
 supportsVertexIndex: true
-supportsEdgeIndex: true
+supportsEdgeIndex: true by default or false if setUseLightweightEdges(false)
 supportsKeyIndices: true
 supportsVertexKeyIndex: true
-supportsEdgeKeyIndex: true
-supportsEdgeIteration: true
+supportsEdgeKeyIndex: true by default or false if setUseLightweightEdges(false)
+supportsEdgeIteration: true by default or false if setUseLightweightEdges(false)
+supportsEdgeRetrieval: true by default or false if setUseLightweightEdges(false)
 supportsVertexIteration: true
 supportsTransactions: true
 supportsThreadedTransactions: false
@@ -86,7 +87,6 @@ OrientGraphNoTx is non transactional. This means that every non idempotent opera
 Graph localGraph = new OrientGraphNoTx("local:/tmp/tinkerpop");
 ```
 
-
 h2. Retro compatibility
 
 Since Blueprints 2.4.x the underlying structure used for graphs is changed to be much more lightweight. To open databases created with Blueprints 2.3.x or minor disable the new optimizations right after opened the graph:
@@ -97,6 +97,4 @@ graph.setUseLightweightEdges(false);
 graph.setUseClassForEdgeLabel(false);
 graph.setUseClassForVertexLabel(false);
 graph.setUseVertexFieldsForEdgeLabels(false);
-
-// START USING IT
 ```
