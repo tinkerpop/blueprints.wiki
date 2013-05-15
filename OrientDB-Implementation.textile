@@ -9,7 +9,14 @@
 ```
 
 ```java
-Graph graph = new OrientGraph("local:/tmp/orient");
+// OPEN THE GRAPH 'tinkerpop' ON LOCAL FILE SYSTEM
+Graph localGraph = new OrientGraph("local:/tmp/tinkerpop");
+
+// OPEN THE GRAPH 'tinkerpop' ON REMOTE SERVER (localhost). THE SERVER COULD RUN IN DISTRIBUTED MODE
+Graph remoteGraph = new OrientGraph("remote:localhost/tinkerpop");
+
+// OPEN THE GRAPH 'tinkerpop' CREATING IN MEMORY ONLY
+Graph remoteGraph = new OrientGraph("memory:tinkerpop");
 ```
 
 "Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientdb.org.
