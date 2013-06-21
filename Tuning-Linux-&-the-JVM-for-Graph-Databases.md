@@ -20,7 +20,7 @@ Tuning the Linux kernel, file system, and JVM options is important to get the be
 
 ### JVM Options
 
-Here are some Java options recommended by @xedin ...
+Here are some Java options recommended by [Pavel](https://github.com/xedin)...
 
 Tuning
 
