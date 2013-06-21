@@ -59,11 +59,8 @@ elevator=deadline
 
 ## OrientDB
 
-### JVM Options
-### Linux Kernel
-### Linux File System
-### EC2
-### More Documentation
+* [OrientDB Performance Tuning](https://github.com/nuvolabase/orientdb/wiki/Performance-Tuning)
+* [OrientDB Guide to Improving Performance Based on the Use Case](https://code.google.com/p/orient/wiki/PerformanceTuning)
 
 ## Titan
 
