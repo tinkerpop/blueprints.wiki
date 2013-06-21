@@ -23,7 +23,7 @@ Tuning the Linux kernel, file system, and JVM options is important to get the be
 Here are some Java options recommended by @xedin ...
 
 Tuning
-
+`
 -XX:+UseParNewGC
 -XX:+UseConcMarkSweepGC
 -XX:+CMSParallelRemarkEnabled
@@ -31,9 +31,9 @@ Tuning
 -XX:MaxTenuringThreshold=1
 -XX:CMSInitiatingOccupancyFraction=75
 -XX:+UseCMSInitiatingOccupancyOnly
-
+`
 Logging
-
+`
 -XX:+PrintGCDetails 
 -XX:+PrintGCDateStamps 
 -XX:+PrintHeapAtGC 
@@ -41,7 +41,7 @@ Logging
 -XX:+PrintGCApplicationStoppedTime
 -XX:+PrintPromotionFailure
 -Xloggc:/var/log/rexster-gc-date +%s.log
-
+`
 See https://github.com/tinkerpop/rexster/issues/271#issuecomment-13160693
 
 ElasticSearch also recommends/defaults to pretty much the same options:
