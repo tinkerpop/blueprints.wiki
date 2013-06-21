@@ -9,6 +9,50 @@ Tuning the Linux kernel, file system, and JVM options is important to get the be
 ### Linux File System
 ### EC2
 
+Recommendations by [https://github.com/jexp](Michael Hunger) (9/8/2011)...
+
+**Recommendations for using EBS (confirmed)**
+* create a raid0 of up to 8 ebs disks
+* use a different scheduler
+* Ubuntu Raid performance: http://www.stress-free.co.nz/tuning_ubuntus_software_raid
+
+**Recommendations for using EBS (not yet confirmed)**
+* pre initialize all of the volumes with dd
+* use a different fs than ext3 (ext2, jfs, xfs)
+* large chunk size for raid (256k)
+* larger read ahead buffer (256b -> 64k)
+* java -server -d64
+* test out ec2 instances and ebs volumes and discard the bad ones
+
+/etc/sysctl.conf
+```bash
+vm.dirty_background_ratio = 50
+vm.dirty_ratio = 80
+vm.overcommit_memory = 1
+```
+
+sysctl -p
+
+Different IO-scheduler:
+kernel boot parameter
+```
+elevator=as 
+(anticipatory scheduling)
+
+elevator=deadline
+(deadline scheduler)
+```
+
+Tools for monitoring io / latency
+* latencytop.com (from intel, decomposes wait issues)
+* gclogs (java -XX:+PrintGCTimeStamps -verbose:gc -Xloggc:gc.log )
+* top (iowait, cpu, mem)
+* ionice -p <pid> -c 1 -n 7
+* mpstat 3
+* iostat -m /dev/md0 /dev/md1 3
+* vmstat -S M 3
+* Bonnie++
+
 ## OrientDB
 
 ### JVM Options
