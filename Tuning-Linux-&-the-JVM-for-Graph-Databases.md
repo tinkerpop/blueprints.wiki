@@ -42,10 +42,8 @@ elevator=as
 elevator=deadline
 (deadline scheduler)
 ```
-### More Documentation
-* http://docs.neo4j.org/chunked/stable/linux-performance-guide.html
 
-Tools for monitoring io / latency
+**Tools for monitoring io / latency**
 * latencytop.com (from intel, decomposes wait issues)
 * gclogs (java -XX:+PrintGCTimeStamps -verbose:gc -Xloggc:gc.log )
 * top (iowait, cpu, mem)
@@ -54,6 +52,9 @@ Tools for monitoring io / latency
 * iostat -m /dev/md0 /dev/md1 3
 * vmstat -S M 3
 * Bonnie++
+
+### More Documentation
+* http://docs.neo4j.org/chunked/stable/linux-performance-guide.html
 
 ## OrientDB
 
