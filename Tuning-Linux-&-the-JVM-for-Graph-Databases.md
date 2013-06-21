@@ -55,8 +55,7 @@ elevator=deadline
 
 ### More Documentation
 * [Neo4j Configuration & Performance](http://docs.neo4j.org/chunked/stable/embedded-configuration.html)
-** http://docs.neo4j.org/chunked/stable/linux-performance-guide.html
-** http://docs.neo4j.org/chunked/stable/embedded-configuration.html
+
 
 ## OrientDB
 
