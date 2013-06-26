@@ -41,6 +41,15 @@ In the case of GML, GraphML and GraphSON, TinkerGraph will write two files to th
 
 Note that TinkerGraph can store any Java object within its properties, however the storage type chosen will limit the property types that can be persisted on @shutdown()@.  
 
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @TinkerGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.tg.TinkerGraph@ |
+| @blueprints.tg.directory@ | When absent the @GraphFactory@ assumes that an in-memory @TinkerGraph@ will be used, otherwise this property should be the directory in which to store the @TinkerGraph@. |
+| @blueprints.tg.file-type@ | If the @blueprints.tg.directory@ is set then this property specifies the storage type for the data and must match one of the available @TinkerGraph.FileType@ enum: @JAVA@, @GRAPHML@, @GRAPHSON@, or @GML@. If not specified, this setting defaults to @JAVA@. |
+
 h2. TinkerGraph Feature List
 
 ```
