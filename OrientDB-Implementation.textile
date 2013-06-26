@@ -21,6 +21,16 @@ Graph memoryGraph = new OrientGraph("memory:tinkerpop");
 
 "Orient Technologies":http://www.orientechnologies.com/ are the developers of "OrientDB":http://www.orientdb.org.
 
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @OrientGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.orient.OrientGraph@ |
+| @blueprints.orientdb.url@ | The connection URL for the @OrientGraph@ instance. |
+| @blueprints.orientdb.username@ | Username to connect to @OrientGraph@ instance. |
+| @blueprints.orientdb.password@ | Password to connect to @OrientGraph@ instance. |
+
 h2. OrientGraph Feature List
 
 OrientGraph is transactional. This means that as soon as the graph is modified (add and remove vertex/edges, set properties) a new transaction is started automatically and it's committed manually or at the graph shutdown.
