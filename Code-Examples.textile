@@ -45,7 +45,7 @@ Graph g = new TinkerGraph()
 Compare the above to the approach using @GraphFactory@:
 
 ```java
-Graph g = GraphFactory.open('graph.properties')
+Graph g = GraphFactory.open("graph.properties")
 ```
 
 where the @graph.properties@ file contains:
