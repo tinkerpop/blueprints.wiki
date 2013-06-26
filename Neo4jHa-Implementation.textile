@@ -15,3 +15,12 @@ Graph graph = new Neo4jHaGraph("/tmp/neo4j", configuration);
 ```
 
 @Neo4jHaGraph@ provides support for the Neo4j "High Availability Cluster (HA)":http://docs.neo4j.org/chunked/stable/ha.html which provides a fault-tolerant database structure and horizontal scaling capability.  Instantiating the @Neo4jHaGraph@ class requires several configuration elements as shown in the sample above as well as a running "Zookeeper":http://zookeeper.apache.org/ cluster for HA coordination. Setting up the cluster is described "here":http://docs.neo4j.org/chunked/stable/ha.html.
+
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @Neo4jHaGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.neo4j.Neo4jHaGraph@ |
+| @blueprints.neo4jha.directory@ | The directory of the @DexGraph@ instance. |
+| @blueprints.neo4jha.config.*@ | The prefix to use for any Neo4j HA specific "settings":http://docs.neo4j.org/chunked/stable/configuration-caches.html (e.g. @blueprints.neo4jha.config.machine_id@). |
