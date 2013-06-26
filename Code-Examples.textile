@@ -59,7 +59,8 @@ Both approaches create an in-memory @TinkerGraph@, but the @GraphFactory@ approa
 ```text
 blueprints.graph=com.tinkerpop.blueprints.impls.neo4j.Neo4jGraph
 blueprints.neo4j.directory=/tmp/neo4j
-blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M                blueprints.neo4j.conf.neostore.relationshipstore.db.mapped_memory=285M
+blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M               
+blueprints.neo4j.conf.neostore.relationshipstore.db.mapped_memory=285M
 ```
 
 The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.
