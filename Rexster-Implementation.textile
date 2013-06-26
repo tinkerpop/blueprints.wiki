@@ -19,6 +19,17 @@ Graph graph = new RexsterGraph("http://localhost:8182/graphs/tinkergraph");
 # Providing a convenient way to browse a remote graph with the Blueprints API.
 # Exposing an easy way to issue requests to the "Gremlin Extension":https://github.com/tinkerpop/rexster/wiki/Gremlin-Extension in Rexster via the @execute@ method defined below.
 
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @RexsterGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.rexster.RexsterGraph@ |
+| @blueprints.rexster.url@ | The URL of a Rexster server that @RexsterGraph@ will connect to. |
+| @blueprints.rexster.buffer-size@ | The buffer size that @RexsterGraph@ uses when returning data from Rexster. |
+| @blueprints.rexster.username@ | The username to use if Rexster is configured with security. |
+| @blueprints.rexster.password@ | The password to use if Rexster is configured with security. |
+
 h2. Gremlin Scripts
 
 It is possible to execute raw "Gremlin":http://gremlin.tinkerpop.com scripts through @RexsterGraph@ by using the @execute@ method.  The @execute@ method will always return a @JSONArray@ of results.  Using the Gremlin REPL:
