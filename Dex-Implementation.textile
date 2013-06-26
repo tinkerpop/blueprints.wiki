@@ -83,7 +83,7 @@ If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Exampl
 |_. key |_. description |
 | @blueprints.graph@ | @com.tinkerpop.blueprints.impls.dex.DexGraph@ |
 | @blueprints.dex.directory@ | The directory of the @DexGraph@ instance. |
-| @blueprints.tg.config@ | Location of the Dex configuration file. |
+| @blueprints.dex.config@ | Location of the Dex configuration file. |
 
 
 h2. DexGraph Feature List
