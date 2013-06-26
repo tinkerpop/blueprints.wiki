@@ -32,6 +32,38 @@ bc. marko--knows-->peter
 
 <a name="elements"></a>
 
+h3. Use GraphFactory
+
+The Blueprints @GraphFactory@ provides a common way to instantiate different @Graph@ implementations, thereby abstracting away the specifics of @Graph@ instance construction.  The benefit of this approach is that the construction of a @Graph@ instance can become a configuration as opposed to explicitly specifying a @Graph@ implementation in the code itself.
+
+To demonstrate this concept, consider the explicit approach to instantiating a @TinkerGraph@:
+
+```java
+Graph g = new TinkerGraph()
+```
+
+Compare the above to the approach using @GraphFactory@:
+
+```java
+Graph g = GraphFactory.open('graph.properties')
+```
+
+where the @graph.properties@ file contains:
+
+```text
+blueprints.graph=com.tinkerpop.blueprints.impls.tg.TinkerGraph
+```
+
+Both approaches create an in-memory @TinkerGraph@, but the @GraphFactory@ approach is a bit more resilient to change, as converting from @TinkerGraph@ to a different @Graph@ instance, such as @Neo4jGraph@, is accomplished by simply changing the configuration file:
+
+```text
+blueprints.graph=com.tinkerpop.blueprints.impls.neo4j.Neo4jGraph
+blueprints.neo4j.directory=/tmp/neo4j
+blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M                blueprints.neo4j.conf.neostore.relationshipstore.db.mapped_memory=285M
+```
+
+The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.
+
 h2(#elements). Iterate through the Elements of a Graph
 
 Load the TinkerPop play graph diagrammed in [[Property Graph Model]]. Iterate through all the vertices and print them to @System.out@. Iterate through all the edges and print them to @System.out@.
