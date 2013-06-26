@@ -43,6 +43,12 @@ To be a complete Blueprints implementation it is important to make it possible t
 
 Adding Rexster Support usually just involves the creation of a single class file. This blog "post":http://stephen.genoprime.com/2012/05/03/graph-configuration-in-rexster.html discusses how to create a configuration and samples of the TinkerPop maintained Blueprints implementations can be found "here":https://github.com/tinkerpop/rexster/tree/master/rexster-server/src/main/java/com/tinkerpop/rexster/config.
 
+h2. GraphFactory Support
+
+Blueprints provides a "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory, which allows for a generic way to instantiate @Graph@ implementations.  To support @GraphFactory@, a @Graph@ implementation must provide a constructor that takes a single argument of type @org.apache.commons.configuration.Configuration@.  It is up to each @Graph@ implementation to define what the structure of that file will be, but generally speaking, it is expected that the file will contain name-value pairs.  
+
+Blueprints uses a standard whereby the name in the pair is prefixed with @blueprints.graphname@, where the _graphname_ refers to a friendly name of the @Graph@ implementation. For example, @Neo4jGraph@ has a friendly configuration name of @neo4j@ and therefore a complete configuration name would look like: @blueprints.neo4j.directory@.
+
 h2. Other Tests
 
 In addition to the Blueprints Test Suite, developers have the option to test their implementations with other test suites higher in the stack.  These tests can help uncover other problems that the Blueprints tests don't (however, efforts are made to push the logic higher level tests down to Blueprints when problems are found).  Running these tests can provide additional confidence that there is consistency all the way to the top of the TinkerPop stack.
