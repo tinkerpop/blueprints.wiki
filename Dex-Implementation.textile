@@ -76,6 +76,16 @@ for (final Vertex vertex : vv) {
 vv.close();
 ```
 
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @DexGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.dex.DexGraph@ |
+| @blueprints.dex.directory@ | The directory of the @DexGraph@ instance. |
+| @blueprints.tg.config@ | Location of the Dex configuration file. |
+
+
 h2. DexGraph Feature List
 
 ```
