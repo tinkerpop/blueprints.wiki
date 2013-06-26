@@ -12,6 +12,15 @@
 Graph graph = new Neo4jGraph("/tmp/neo4j");
 ```
 
+h2. GraphFactory Settings
+
+If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory to instantiate a @Neo4jGraph@, the following properties will apply:
+
+|_. key |_. description |
+| @blueprints.graph@ | @com.tinkerpop.blueprints.impls.neo4j.Neo4jGraph@ |
+| @blueprints.neo4j.directory@ | The directory of the @DexGraph@ instance. |
+| @blueprints.neo4j.config.*@ | The prefix to use for any Neo4j specific "settings":http://docs.neo4j.org/chunked/stable/configuration-caches.html (e.g. blueprints.neo4j.config.string_block_size@). |
+
 h2. Neo4jGraph Feature List
 
 "Neo Technology":http://neotechnology.com are the developers of the "Neo4j graph database":http://neo4j.org. Neo4j natively supports the property graph data model. Note that Neo4j requires that the value objects in the property map of an element be Java primitives, @java.lang.String@ values, or arrays of primitives and @java.lang.String@ values.  @Neo4jElement@ will also accept a @Collection@ of like primitives or @java.lang.String@ values and will convert those to the appropriate array type for storage in Neo4j. 
