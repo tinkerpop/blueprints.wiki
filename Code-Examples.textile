@@ -63,7 +63,9 @@ blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M
 blueprints.neo4j.conf.neostore.relationshipstore.db.mapped_memory=285M
 ```
 
-The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.
+The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.  
+
+Not all @Graph@ implementations will support @GraphFactory@.  @Graph@ implementations that will work with @GraphFactory@ are ones that implement a constructor that takes an @org.apache.commons.configuration.Configuration@ object.  Those implementing the @Graph@ API can read more about this requirement "here":https://github.com/tinkerpop/blueprints/wiki/Implementations#graphfactory-support.
 
 h2(#elements). Iterate through the Elements of a Graph
 
