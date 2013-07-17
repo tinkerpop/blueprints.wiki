@@ -81,10 +81,10 @@ graph.shutdown();
     *** [[GraphSON Reader and Writer Library]]
   ** Wrappers
     *** [[Batch Implementation]] (@BatchGraph@)
-    *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
     *** [[Event Implementation]] (@EventGraph@)
-    *** [[Partition Implementation]] (@PartitionGraph@)
     *** [[Id Implementation]] (@IdGraph@)
+    *** [[Partition Implementation]] (@PartitionGraph@)
+    *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
 * Related Third-Party Projects
   ** [[Bulbflow|http://bulbflow.com/]] (python)
   ** [[blueprints-python|https://github.com/Printemps/python-blueprints]] (python)
