@@ -5,6 +5,47 @@ h2. Blueprints 2.y.z
 
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-2.png!
 
+h3. Version 2.4.0 (NOT OFFICIALLY RELEASED YET)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop.blueprints</groupId>
+  <artifactId>blueprints-core</artifactId>
+  <version>2.4.0-SNAPSHOT</version>
+</dependency>
+```
+
+* Disabled the unique-statements policy in @GraphSail@ by default, improving performance
+* Updated @KeyIndexableGraph@ test suite to ensure no requirement on returned @Iterable@ type.
+* @RexsteGraph@ properly supporting @boolean@ data types.
+* Added a @saveRDF()@ method to @SailGraph@
+* Added new edges-as-statements view style to @PropertyGraphSail@
+* @QueryTestSuite@ broken up into @GraphQueryTestSuite@ and @VertexQueryTestSuite@
+* Deprecated @Feature.isRDFModel@ is now removed
+* Added ability for a @GraphTest@ to have a graph specific test suite
+* A complete refactor of the id model in TestSuites (see @GraphTest.convertId()@, @GraphTest.convertLabel()@)
+* Moved @SailTokens@ out of blueprints-core and into blueprints-sail (@SailGraphTest@ refactor)
+* Configurable storage for @TinkerGraph@: GraphML, GraphSON and GML
+* @GraphChangedListener@ from @EventGraph@ can mutate graph without concurrent modification exception
+* Scope of @EventGraph@ base classes changed to @public@ for those wanting to extend up on them.
+* Bumped Dex to 4.8.2
+* Support both @byte@ and @short@ data types in GraphSON.
+* Convert @Array@ to @ArrayList@ in @Neo4jGraph@ when retrieving such property values
+* Bumped Neo4j to 1.9.2
+* Bumped OrientDB to 1.5.0
+* Added @has(key)@ and @hasNot(key)@ in @Query@ API
+* Added @has(key,predicate,value)@ in @Query@ API
+* Deprecated @Query.has(key,value,compare)@ in @Query@ API
+* Added @CompareRelation@ interface to support future compare-type operations
+* Ignore nulls property values in loading of GraphSON as graphs do not accept such values for element properties
+* Adding an edge with a @null@ value results in @IllegalArgumentException@
+* Added @GraphFactory@ support to allow for the creation of graphs via Apache @Configuration@
+* Added @EdgeHelper.getOther()@ utility method
+* Added informative messages for some failure conditions in the test suite
+* @RexsterGraph@ no longer supports Vertex Query by pushing the query down to Rexster (it uses the in-memory @DefaultVertexQuery@)
+
+==<hr/>==
+
 h3. Version 2.3.0 (March 20, 2013)
 
 ```xml
