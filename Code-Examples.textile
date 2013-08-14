@@ -77,7 +77,7 @@ c.setProperty("blueprints.graph", "com.tinkerpop.blueprints.impls.tg.TinkerGraph
 Graph g = GraphFactory.open(c);
 ```
 
-Not all @Graph@ implementations will support @GraphFactory@.  Those interested in learning which ones support it or those implementing the @Graph@ API can read more about this requirement "here":https://github.com/tinkerpop/blueprints/wiki/Implementations#graphfactory-support.
+Not all @Graph@ implementations will support @GraphFactory@ and usage of the @Map@ overload of the @open@ method is restricted to such @Graph@ implementations that accept name/value pairs for configuration.  In other words, a @Graph@ implementation utilizing an XML-based configuration may not work well with @Map@.  Those interested in learning which ones support it or those implementing the @Graph@ API can read more about this requirement "here":https://github.com/tinkerpop/blueprints/wiki/Implementations#graphfactory-support.
 
 h2(#elements). Iterate through the Elements of a Graph
 
