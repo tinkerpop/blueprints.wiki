@@ -86,8 +86,6 @@ graph.shutdown();
     *** [[Partition Implementation]] (@PartitionGraph@)
     *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
 * Related Third-Party Projects
-  ** [[Bulbflow|http://bulbflow.com/]] (python)
-  ** [[blueprints-python|https://github.com/Printemps/python-blueprints]] (python)
   ** [[clj-blueprints2|https://github.com/olabini/clj-blueprints]] (clojure)
   ** [[blueprints-scala|https://github.com/anvie/blueprints-scala]] (scala)
   ** [[Archimedes|https://github.com/zmaril/archimedes]] (clojure)
