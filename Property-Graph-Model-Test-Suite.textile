@@ -20,7 +20,7 @@ It is necessary that the Blueprints test suite is depended when testing a Bluepr
 ```xml
 <dependency>
   <groupId>com.tinkerpop.blueprints</groupId>
-  <artifactId>blueprints-tests</artifactId>
+  <artifactId>blueprints-test</artifactId>
   <version>??</version>
   <scope>test</scope>
 </dependency>
