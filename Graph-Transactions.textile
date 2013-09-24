@@ -87,7 +87,7 @@ new TransactionRetryHelper.Builder<Vertex>(graph).perform(new TransactionWork<Ve
     public Vertex execute(final TransactionalGraph graph) throws Exception {
         final Vertex v1 = graph.addVertex(null);
         final Vertex v2 = graph.addVertex(null);
-        g.addEdge(v1, v2, 'friend')
+        g.addEdge(v1, v2, "friend")
     }
 }).build().exponentialBackoff(16);
 ```
