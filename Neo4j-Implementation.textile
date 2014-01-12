@@ -8,6 +8,16 @@
 </dependency>
 ```
 
+*OR* (for Neo4j2 support)
+
+```xml
+<dependency>
+   <groupId>com.tinkerpop.blueprints</groupId>
+   <artifactId>blueprints-neo4j2-graph</artifactId>
+   <version>??</version>
+</dependency>
+```
+
 ```java
 Graph graph = new Neo4jGraph("/tmp/neo4j");
 ```
