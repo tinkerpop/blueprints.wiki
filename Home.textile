@@ -66,6 +66,7 @@ graph.shutdown();
   ** [[FluxGraph - Datomic Implementation|https://github.com/datablend/fluxgraph]] (@FluxGraph@ - *3rd party* - implements Blueprints 2.1.0)
   ** [[FoundationDB Implementation|https://github.com/wwilson/blueprints-foundationdb-graph]] (@FoundationDBGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[InfiniteGraph Implementation]]  (@IGGraph@ - *3rd party* - implements Blueprints 2.1.0)
+  ** [[JPA Implementation]] (@JpaGraph@ - *3rd party* - implements Blueprints 2.5.0)
   ** "MongoDB Implementation":https://github.com/datablend/blueprints-mongodb-graph (@MongoDBGraph@  - *3rd party* - implements Blueprints 2.3.0)
   ** [[Oracle NoSQL Implementation|https://github.com/dwmclary/blueprints-oracle-nosqldb]] (@KVGraph@ - *3rd party* - implements Blueprints 2.1.0)
   ** "SQL/JDBC Implementation":https://github.com/mikesname/blueprints-sql-graph - *3rd party* - implements Blueprints 2.4.0)
