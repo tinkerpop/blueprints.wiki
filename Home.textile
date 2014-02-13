@@ -58,7 +58,7 @@ graph.shutdown();
     **** [[Neo4jBatch Implementation]] (@Neo4jBatchGraph@)
   ** [[Sail Implementation]] (@SailGraph@)
   ** [[OrientDB Implementation]] (@OrientGraph@)
-  ** [[Dex Implementation]] (@DexGraph@)
+  ** [[Sparksee Implementation]] (@SparkseeGraph@)
   ** [[Rexster Implementation]] (@RexsterGraph@)
   ** [[Accumulo Implementation|https://github.com/mikelieberman/blueprints-accumulo-graph]] (@AccumuloGraph@ - *3rd party* - implements Blueprints 2.3.0)
   ** [[ArangoDB Implementation|https://github.com/triAGENS/blueprints-arangodb-graph]] (@ArangoDBGraph@ - *3rd party* - implements Blueprints 2.3.0)
