@@ -1,6 +1,6 @@
 !http:/www.orientechnologies.com/images/orientdb_small.png!
 
-Blueprints is the default Java API for OrientDB, so you don't need to include additional modules. For more information look at [OrientDB Blueprints API](https://github.com/orientechnologies/orientdb/wiki/Graph-Database-Tinkerpop).
+Blueprints is the default Java API for OrientDB, so you don't need to include additional modules. For more information look at "OrientDB Blueprints API":https://github.com/orientechnologies/orientdb/wiki/Graph-Database-Tinkerpop.
 
 ```java
 // OPEN THE GRAPH 'tinkerpop' ON LOCAL FILE SYSTEM
