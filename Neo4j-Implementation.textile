@@ -29,7 +29,7 @@ If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Exampl
 |_. key |_. description |
 | @blueprints.graph@ | @com.tinkerpop.blueprints.impls.neo4j.Neo4jGraph@ |
 | @blueprints.neo4j.directory@ | The directory of the @Neo4jGraph@ instance. |
-| @blueprints.neo4j.conf.*@ | The prefix to use for any Neo4j specific "settings":http://docs.neo4j.org/chunked/stable/configuration-caches.html (e.g. @blueprints.neo4j.config.string_block_size@). |
+| @blueprints.neo4j.conf.*@ | The prefix to use for any Neo4j specific "settings":http://docs.neo4j.org/chunked/stable/configuration-caches.html (e.g. @blueprints.neo4j.conf.string_block_size@). |
 
 h2. Neo4jGraph Feature List
 
