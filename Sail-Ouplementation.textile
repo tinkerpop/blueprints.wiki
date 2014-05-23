@@ -11,17 +11,6 @@
 
 "Sail":http://openrdf.callimachus.net/sesame/2.7/apidocs/org/openrdf/sail/Sail.html is an "RDF":http://www.w3.org/RDF/ triple/quad store interface for the "OpenRDF":http://openrdf.org Sesame framework. Any database the implements the Sail interface may be used as an RDF store. A graph database is a great way to build a triple/quad store because its possible to mix indexing and graph traversals to solve the RDF "pattern match" problem. To make a @Graph@ as an RDF store, simply use @GraphSail@. @GraphSail@ requires a @KeyIndexableGraph@ (e.g. @TinkerGraph@, @Neo4jGraph@, @OrientGraph@). @DexGraph@ is not supported at this time (see [[#279|https://github.com/tinkerpop/blueprints/issues/279]]). The examples below use [[TinkerGraph]] and expose it as a @GraphSail@ and thus, a @Sail@. While some basic examples are provided, please refer to the "OpenRDF":http://openrdf.org Sail documentation for a complete overview of the framework.
 
-*NOTE ON TRANSACTION SAFETY:* as of Blueprints 2.0, there are issues in the @Neo4jGraph@ and @OrientGraph@ implementations which affect the transaction safety of GraphSail (see "here":https://github.com/tinkerpop/blueprints/issues/236, and "here":https://github.com/tinkerpop/blueprints/issues/268), among other applications.  There is a workaround for the Neo4jGraph issue (see below), while the OrientGraph issue has yet to be resolved.  In the meantime, please "contact us":mailto:josh@fortytwo.net if you encounter any problems, and we will do our best to come up with a targeted solution.
-
-To ensure the transaction safety of Neo4jGraph, use the @setCheckElementsInTransaction@ method, e.g.
-
-```java
-Neo4jGraph graph = new Neo4jGraph("/path/to/db");
-graph.setCheckElementsInTransaction(true);
-Sail sail = new GraphSail(graph);
-sail.initialize();
-```
-
 h2. Basic Statement Handling
 
 A statement in RDF is a triple or quad. The components of a statement are called the subject, predicate, object, and graph/context. The subject can be a URI or blank node. The predicate can only be a URI. The object can be a URI, blank node, or literal. Finally, the graph (or context) can be a URI or blank node.
