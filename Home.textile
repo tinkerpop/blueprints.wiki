@@ -62,7 +62,7 @@ graph.shutdown();
   ** [[Accumulo Implementation|https://github.com/mikelieberman/blueprints-accumulo-graph]] (@AccumuloGraph@ - *3rd party* - implements Blueprints 2.3.0)
   ** [[ArangoDB Implementation|https://github.com/triAGENS/blueprints-arangodb-graph]] (@ArangoDBGraph@ - *3rd party* - implements Blueprints 2.3.0)
   ** [[Bitsy|https://bitbucket.org/lambdazen/bitsy/wiki/Home]] (@BitsyGraph@ - *3rd party* - implements Blueprints 2.4.0)
-  ** [[BigData|http://www.bigdata.com/blueprints]] (@BigdataGraph@ - *3rd party* - implements Blueprints 2.5.0)
+  ** [[Bigdata|http://www.bigdata.com/blueprints]] (@BigdataGraph@ - *3rd party* - implements Blueprints 2.5.0)
   ** [[FluxGraph - Datomic Implementation|https://github.com/datablend/fluxgraph]] (@FluxGraph@ - *3rd party* - implements Blueprints 2.1.0)
   ** [[FoundationDB Implementation|https://github.com/wwilson/blueprints-foundationdb-graph]] (@FoundationDBGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[InfiniteGraph Implementation]]  (@IGGraph@ - *3rd party* - implements Blueprints 2.1.0)
