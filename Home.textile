@@ -88,6 +88,7 @@ graph.shutdown();
     *** [[Id Implementation]] (@IdGraph@)
     *** [[Partition Implementation]] (@PartitionGraph@)
     *** [[ReadOnly Implementation]] (@ReadOnlyGraph@)
+    *** [[Antiquity - Versioned Graph|https://github.com/asaf/antiquity]] (*3d party*)
 * Related Third-Party Projects
   ** [[clj-blueprints2|https://github.com/olabini/clj-blueprints]] (clojure)
   ** [[blueprints-scala|https://github.com/anvie/blueprints-scala]] (scala)
