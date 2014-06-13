@@ -59,7 +59,7 @@ graph.shutdown();
   ** [[Sail Implementation]] (@SailGraph@)
   ** [[Sparksee Implementation]] (@SparkseeGraph@)
   ** [[Rexster Implementation]] (@RexsterGraph@)
-  ** [[Accumulo Implementation|https://github.com/JHUAPL/AccumuloGraph]] (@AccumuloGraph@ - *3rd party* - implements Blueprints 2.3.0)
+  ** [[Accumulo Implementation|https://github.com/JHUAPL/AccumuloGraph]] (@AccumuloGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[ArangoDB Implementation|https://github.com/triAGENS/blueprints-arangodb-graph]] (@ArangoDBGraph@ - *3rd party* - implements Blueprints 2.3.0)
   ** [[Bitsy|https://bitbucket.org/lambdazen/bitsy/wiki/Home]] (@BitsyGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[Bigdata|http://www.bigdata.com/blueprints]] (@BigdataGraph@ - *3rd party* - implements Blueprints 2.5.0)
