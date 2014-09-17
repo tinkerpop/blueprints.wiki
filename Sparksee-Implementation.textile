@@ -1,4 +1,4 @@
-[[http://www.sparsity-technologies.com/images/sparsity_logo_web.png]]
+[[http://sparsity-technologies.com/stationery/Sparksee-xs.png]]
 
 ```xml
 <dependency>
@@ -13,8 +13,6 @@ Graph graph = new SparkseeGraph("/tmp/graph.gdb");
 ```
 
 [[Sparksee|http://www.sparsity-technologies.com/.#sparksee]] is a graph database developed by [[Sparsity Technologies|http://www.sparsity-technologies.com/]] For a fine summary of the Sparksee graph database, please read the [[documentation|http://www.sparsity-technologies.com/.#documentation]] section. The software can be downloaded from [[here|http://www.sparsity-technologies.com/.#download]] and be used with the default evaluation license (which restricts the amount of information Sparksee can deal with).
-
-Note that while Sparksee does implement @TransactionalGraph@ it does not conform to its semantics.  Transactions in @SparkseeGraph@ translate to the Sparksee concept of a session and aid with the release of resources used by the graph when the session is complete.
 
 h2. Vertex label
 
@@ -31,6 +29,29 @@ The @SparkseeGraph#label@ property is also relevant for the following methods:
 * @SparkseeGraph#createKeyIndex(String, Class<T>)@
 * @SparkseeGraph#getEdges(String, Object)@
 * @SparkseeGraph#getVertices(String, Object)@
+
+h2. Property scope
+
+SparkseeGraph has two property scope models determined by the threadlocal variable SparkseeGraph.typeScope.
+
+By default it acts as the Blueprints property graph model where the properties are for all vertex or edges. However, for compatibilty with previous versions and databases created outside Blueprints you can toggle to the mode where the properties are restricted to a specific vertex or edge type.
+
+Take into account that the two attribute mode are mutually exclusive for example you can not see specific Vertex/Edge types if you are working with the pure blueprints property graph model. Thus, they can share the same name but contain different values.
+
+```java
+((SparkseeGraph) graph).label.set("people");
+Vertex v = graph.addVertex(null);
+v.setProperty("name", "foo");
+
+// Create a specefic type attribute
+((SparkseeGraph) graph).typeScope.set(true);
+// This creates the attribute name restricted to the type people.
+// It does not overwrite the attribute value foo of the Vertex attribute also called name.
+v.setProperty("name", "boo");
+// Restore the normal property graph behaviour
+((SparkseeGraph) graph).typeScope.set(false);
+```
+
 
 h2. Memory Configuration
 
@@ -98,7 +119,7 @@ supportsEdgeIteration = true;
 supportsVertexIndex = false;
 supportsEdgeIndex = false;
 ignoresSuppliedIds = true;
-supportsTransactions = false;
+supportsTransactions = true;
 supportsIndices = false;
 
 supportsSerializableObjectProperty = false;
@@ -118,4 +139,5 @@ supportsKeyIndices = true;
 supportsVertexKeyIndex = true;
 supportsEdgeKeyIndex = true;
 supportsThreadedTransactions = false;
+supportsThreadIsolatedTransactions = false;
 ```
