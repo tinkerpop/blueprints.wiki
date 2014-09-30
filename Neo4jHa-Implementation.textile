@@ -24,3 +24,5 @@ If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Exampl
 | @blueprints.graph@ | @com.tinkerpop.blueprints.impls.neo4j.Neo4jHaGraph@ |
 | @blueprints.neo4jha.directory@ | The directory of the @Neo4jHaGraph@ instance. |
 | @blueprints.neo4jha.conf.*@ | The prefix to use for any Neo4j HA specific "settings":http://docs.neo4j.org/chunked/stable/configuration-caches.html (e.g. @blueprints.neo4jha.config.machine_id@). |
+
+Warning: `GraphFactory` uses Apache Configuration to parse configuration files. Commas will be interpreted as list delimiters. Be sure to escape commas when specifying property values using a `\`.
