@@ -64,7 +64,6 @@ graph.shutdown();
   ** [[Bitsy|https://bitbucket.org/lambdazen/bitsy/wiki/Home]] (@BitsyGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[Bigdata|http://www.bigdata.com/blueprints]] (@BigdataGraph@ - *3rd party* - implements Blueprints 2.5.0)
   ** [[FluxGraph - Datomic Implementation|https://github.com/datablend/fluxgraph]] (@FluxGraph@ - *3rd party* - implements Blueprints 2.1.0)
-  ** [[FoundationDB Implementation|https://github.com/wwilson/blueprints-foundationdb-graph]] (@FoundationDBGraph@ - *3rd party* - implements Blueprints 2.4.0)
   ** [[InfiniteGraph Implementation]]  (@IGGraph@ - *3rd party* - implements Blueprints 2.1.0)
   ** "JPA Implementation":https://github.com/sgougi/blueprints-jpa-graph/ (@JpaGraph@ - *3rd party* - implements Blueprints 2.5.0)
   ** "MongoDB Implementation":https://github.com/datablend/blueprints-mongodb-graph (@MongoDBGraph@  - *3rd party* - implements Blueprints 2.3.0)
