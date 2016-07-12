@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/neotech-logo.png!:http://neotechnology.com
 
 ```xml
@@ -33,7 +41,7 @@ If using "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Exampl
 
 h2. Neo4jGraph Feature List
 
-"Neo Technology":http://neotechnology.com are the developers of the "Neo4j graph database":http://neo4j.org. Neo4j natively supports the property graph data model. Note that Neo4j requires that the value objects in the property map of an element be Java primitives, @java.lang.String@ values, or arrays of primitives and @java.lang.String@ values.  @Neo4jElement@ will also accept a @Collection@ of like primitives or @java.lang.String@ values and will convert those to the appropriate array type for storage in Neo4j. 
+"Neo Technology":http://neotechnology.com are the developers of the "Neo4j graph database":http://neo4j.org. Neo4j natively supports the property graph data model. Note that Neo4j requires that the value objects in the property map of an element be Java primitives, @java.lang.String@ values, or arrays of primitives and @java.lang.String@ values.  @Neo4jElement@ will also accept a @Collection@ of like primitives or @java.lang.String@ values and will convert those to the appropriate array type for storage in Neo4j.
 
 ```
 supportsDuplicateEdges: true

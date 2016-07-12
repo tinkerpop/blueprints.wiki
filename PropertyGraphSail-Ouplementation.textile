@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 PropertyGraphSail, like "Blueprints Sail":https://github.com/tinkerpop/blueprints/wiki/Sail-Ouplementation, adapts the Blueprints Property Graph data model to the Resource Description Framework ("RDF":http://en.wikipedia.org/wiki/Resource_Description_Framework).  However, it serves a different purpose.  Blueprints Sail allows *generic RDF data* to be stored in a Blueprints-compatible graph database like "Neo4j":http://neo4j.org/, or "OrientDB":http://www.orientdb.org/, while PropertyGraphSail allows *generic Blueprints graphs* to be accessed as if they were RDF data.
 
 For example, if you have a large dump of RDF data such as the "DBpedia":http://neo4j.org/ data set which you would like to store in Neo4j, then use Blueprints Sail.  If you have a bunch of "Grateful Dead":http://en.wikipedia.org/wiki/Grateful_Dead concert data you have put together in Blueprints and now you want to use RDF-based tools to expose or query the data, then use PropertyGraphSail.

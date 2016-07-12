@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-character-1.png|width=130px]] [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-character-2.png|width=100px]] [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-character-3.png|width=118px]]
 
 Blueprints 2 introduced numerous changes to the Blueprints API. This page helps to explain these differences so updating code from Blueprints 1.x to Blueprints 2.x is as easy as possible.
@@ -22,15 +30,15 @@ Now, when @graph.getVertices("name", "stephen")@ is evaluated, the @name@ index 
 
 For "manual indexing," there is still the notion of @IndexableGraph@ and the @Index@ class. This is used by graph engines like @Neo4jGraph@, @OrientGraph@, and @TinkerGraph@.
 
-Since automatic indices in Blueprints 1.x are now just normal indices in Blueprints 2.x, it is relatively easy to convert them as follows: 
+Since automatic indices in Blueprints 1.x are now just normal indices in Blueprints 2.x, it is relatively easy to convert them as follows:
 
 ```java
-graph.dropIndex("blueprints-1-auto-index-name") 
-graph.createKeyIndex(....) 
+graph.dropIndex("blueprints-1-auto-index-name")
+graph.createKeyIndex(....)
 ```
 
-When @graph.createKeyIndex()@ is executed, it will automatically re-index the graph.  The amount of time taken to complete this re-indexing is dependent upon the size of the graph and what is being indexed.  As an added step for safety, be sure to back up the Neo4j directory prior to re-indexing. 
- 
+When @graph.createKeyIndex()@ is executed, it will automatically re-index the graph.  The amount of time taken to complete this re-indexing is dependent upon the size of the graph and what is being indexed.  As an added step for safety, be sure to back up the Neo4j directory prior to re-indexing.
+
 h2. Vertex/Edge API and the Direction Enum
 
 In Blueprints 1.x, there existed the following @Vertex@ methods.

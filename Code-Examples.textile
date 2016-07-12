@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 This section will provide a collection of basic code examples that work with the Blueprints graph API. The in-memory [[TinkerGraph]] database will be used throughout the examples. Please feel free to alter the graph constructor to work with different graph databases.
 
 # "Create a Simple Graph":#create
@@ -59,11 +67,11 @@ Both approaches create an in-memory @TinkerGraph@, but the @GraphFactory@ approa
 ```text
 blueprints.graph=com.tinkerpop.blueprints.impls.neo4j.Neo4jGraph
 blueprints.neo4j.directory=/tmp/neo4j
-blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M               
+blueprints.neo4j.conf.neostore.nodestore.db.mapped_memory=285M
 blueprints.neo4j.conf.neostore.relationshipstore.db.mapped_memory=285M
 ```
 
-The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.  
+The structure of the properties file is dependent on the implementation itself with the only common and required key of @blueprints.graph@, which must be the full class name of the @Graph@ implementation.
 
 It is also possible to construct a @Graph@ from @GraphFactory@ with a @Map@ or dynamically constructed @Configuration@ object as follows:
 

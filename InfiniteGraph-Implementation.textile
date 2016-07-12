@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://download.infinitegraph.com/images/Objy-InfiniteGraph-with-slogan_Brandmark.png!
 
 "InfiniteGraph":http://www.infinitegraph.com/ is a distributed graph database that provides an implementation of the Blueprints API. This implementation is not distributed with Blueprints, but instead, with InfiniteGraph. The InfiniteGraph implementation may not be completely faithful to the Blueprints API. Please see this "Wiki Page":http://wiki.infinitegraph.com/3.2/w/?title=Understanding_InfiniteGraph_Blueprints_Capabilities_and_Limitations for known limitations.

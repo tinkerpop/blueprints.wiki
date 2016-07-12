@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 A @Graph@ that implements the @TransactionalGraph@ or @ThreadedTransactionalGraph@ interfaces must natively support "transaction handling":http://en.wikipedia.org/wiki/Database_transaction. A transaction describes a coherent and complete unit of work comprised of multiple read and write operations to be executed against the database together or not at all. In addition, transactions are needed to handle conflicts and consistency issues that arise when multiple users interact with the @Graph@ concurrently. The exact "ACID":http://en.wikipedia.org/wiki/ACID and "isolation":http://en.wikipedia.org/wiki/Isolation_(database_systems) level guarantees extended by a @TransactionalGraph@ or @ThreadedTransactionalGraph@ depend on the specific implementation.
 
 h2. TransactionalGraph and Starting and Stopping Transactions
@@ -17,7 +25,7 @@ When a transaction is started, all the subsequent read and write operations occu
 
 @TransactionalGraph@ makes no assumptions about how transactions are implemented by a graph database. Hence, a transaction may fail at any point if a conflict arises that could not be resolved.
 
-Note, that a @TransactionalGraph.shutdown()@ will automatically successfully commit any open transaction. Also note, that keeping transactions open for a long time may result in @OutOfMemoryException@ if too many mutations have occurred and possible dead-locks if locks are held for too long in multi-user environments. 
+Note, that a @TransactionalGraph.shutdown()@ will automatically successfully commit any open transaction. Also note, that keeping transactions open for a long time may result in @OutOfMemoryException@ if too many mutations have occurred and possible dead-locks if locks are held for too long in multi-user environments.
 
 Note, that element references created in a transactional context may not be accessed outside the transactional context.  Doing so may cause an exception. A transaction marks a complete unit of work and after it is stopped, its state may be discarded. Moreover, concurrently running transaction can render such references out-of-sync. Any references created during the transaction may therefore no longer be alive. Hence, the following code snippet may cause an exception:
 
@@ -56,7 +64,7 @@ The returned transaction represented by a @TransactionalGraph@ object needs to b
 
 h2. Transaction Retry Helper
 
-There are times when transactions fail and there are some @Graph@ implementations, such as "Titan":http://titan.thinkaurelius.com and "OrientDB":https://github.com/tinkerpop/blueprints/wiki/OrientDB-Implementation, that benefit from retrying the transaction with the expectation that the same transaction might succeed on a future attempt (e.g. the transaction fails due to a locking exception, but on retry the lock is no longer present and the transaction succeeds).  To help with this situation, the @TransactionRetryHelper@ provides a way to execute the work of a transaction within the context of a retry strategy.  
+There are times when transactions fail and there are some @Graph@ implementations, such as "Titan":http://titan.thinkaurelius.com and "OrientDB":https://github.com/tinkerpop/blueprints/wiki/OrientDB-Implementation, that benefit from retrying the transaction with the expectation that the same transaction might succeed on a future attempt (e.g. the transaction fails due to a locking exception, but on retry the lock is no longer present and the transaction succeeds).  To help with this situation, the @TransactionRetryHelper@ provides a way to execute the work of a transaction within the context of a retry strategy.
 
 The work performed in the transaction is defined by way of the @TransactionWork@ interface.  It has a single method which takes the @TransactionalGraph@ to do the work on:
 

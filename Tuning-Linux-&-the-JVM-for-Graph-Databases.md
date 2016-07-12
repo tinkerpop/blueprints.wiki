@@ -1,8 +1,16 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+#### Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+#### Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 # Tuning Linux & the JVM for Graph Databases
 
 Tuning the Linux kernel, file system, and JVM options is important to get the best performance out of any database. Here are recommendations and guidelines for different Blueprints databases. These are general best practices, but as always, you may need to adjust them for your use case.
 
-## Neo4j 
+## Neo4j
 
 ### JVM Options
 ### Linux Kernel
@@ -36,7 +44,7 @@ sysctl -p
 Different IO-scheduler:
 kernel boot parameter
 ```
-elevator=as 
+elevator=as
 (anticipatory scheduling)
 
 elevator=deadline
@@ -83,9 +91,9 @@ Tuning
 Logging
 
 ```bash
--XX:+PrintGCDetails 
--XX:+PrintGCDateStamps 
--XX:+PrintHeapAtGC 
+-XX:+PrintGCDetails
+-XX:+PrintGCDateStamps
+-XX:+PrintHeapAtGC
 -XX:+PrintTenuringDistribution
 -XX:+PrintGCApplicationStoppedTime
 -XX:+PrintPromotionFailure

@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://github.com/tinkerpop/rexster/raw/master/doc/images/rexster-logo.png!
 
 ```xml
@@ -37,25 +45,25 @@ It is possible to execute raw "Gremlin":http://gremlin.tinkerpop.com scripts thr
 ```text
 gremlin> g = new RexsterGraph("http://localhost:8182/graphs/tinkergraph")
 ==>rexstergraph[http://localhost:8182/graphs/tinkergraph[mocktinkertransactionalgraph[vertices:6 edges:6 directory:data/graph-example-1]]]
-gremlin> g.execute("g.v(1)")                                             
+gremlin> g.execute("g.v(1)")
 ==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"}]
 ```
 
 It is also possible to pass variables, as a second parameter, that will be bound to the script on execution.
 
 ```text
-gremlin> g.execute("g.v(x)",[x:1]) 
+gremlin> g.execute("g.v(x)",[x:1])
 ==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"}]
 gremlin> g.execute("g.v(x)",[x:1]).get(0).name
 ==>marko
-gremlin> g.execute("g.v(x.toArray())",'{"x":[1,2]}')       
+gremlin> g.execute("g.v(x.toArray())",'{"x":[1,2]}')
 ==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"},{"name":"vadas","age":27,"_id":"2","_type":"vertex"}]
 gremlin> import org.codehaus.jettison.json.JSONObject
 ...
-gremlin> jsonParams = new JSONObject('{"x":[1,2]}')  
+gremlin> jsonParams = new JSONObject('{"x":[1,2]}')
 ==>{"x":[1,2]}
-gremlin> g.execute("g.v(x.toArray())",jsonParams)    
-==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"},{"name":"vadas","age":27,"_id":"2","_type":"vertex"}] 
+gremlin> g.execute("g.v(x.toArray())",jsonParams)
+==>[{"name":"marko","age":29,"_id":"1","_type":"vertex"},{"name":"vadas","age":27,"_id":"2","_type":"vertex"}]
 ```
 
 Note that the "Gremlin Extension":https://github.com/tinkerpop/rexster/wiki/Gremlin-Extension must be configured in Rexster for this function to work.

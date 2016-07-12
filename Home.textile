@@ -1,10 +1,14 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/blueprints-logo.png|height=152px]]
 
-<a href="http://tinkerpop.com">[[https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/not-tinkerpop3-gremlin.png|height=200px|align=right|float]]</a> 
-
 [[https://github.com/tinkerpop/rexster/raw/master/doc/images/rexster-system-arch.png|width=350px|height=375px|align=right|float]]
-
-*IMPORTANT* - TinkerPop is now a part of the Apache Software Foundation and "TinkerPop 3.x":http://tinkerpop.incubator.apache.org/ is the latest incarnation of The TinkerPop.  This project is TinkerPop 2.x and is no longer active.  
 
 Blueprints is a collection of interfaces, implementations, ouplementations, and test suites for the property graph data model. Blueprints is analogous to the "JDBC":http://en.wikipedia.org/wiki/Java_Database_Connectivity, but for "graph databases":http://en.wikipedia.org/wiki/Graph_database. As such, it provides a common set of interfaces to allow developers to plug-and-play their graph database backend. Moreover, software written atop Blueprints works over all Blueprints-enabled graph databases. Within the TinkerPop software stack, Blueprints serves as the foundational technology for:
 
@@ -14,7 +18,7 @@ Blueprints is a collection of interfaces, implementations, ouplementations, and 
 * "Furnace":http://furnace.tinkerpop.com: A graph algorithms package
 * "Rexster":http://rexster.tinkerpop.com: A graph server
 
-The documentation herein will provide information regarding the use of Blueprints.[1] Please join the Gremlin users group at "http://groups.google.com/group/gremlin-users":http://groups.google.com/group/gremlin-users for all "TinkerPop":http://tinkerpop.com related discussions. 
+The documentation herein will provide information regarding the use of Blueprints.[1] Please join the Gremlin users group at "http://groups.google.com/group/gremlin-users":http://groups.google.com/group/gremlin-users for all "TinkerPop":http://tinkerpop.com related discussions.
 
 Blueprints JavaDoc: "2.6.0":http://tinkerpop.com/docs/javadocs/blueprints/2.6.0/ - "2.5.0":http://tinkerpop.com/docs/javadocs/blueprints/2.5.0/ - "2.4.0":http://tinkerpop.com/docs/javadocs/blueprints/2.4.0/ - "2.3.0":http://tinkerpop.com/docs/javadocs/blueprints/2.3.0/ - "2.2.0":http://tinkerpop.com/docs/javadocs/blueprints/2.2.0/ - "2.1.0":http://tinkerpop.com/docs/javadocs/blueprints/2.1.0/ - "2.0.0":http://tinkerpop.com/docs/javadocs/blueprints/2.0.0/ - "1.2":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.2/api/ - "1.1":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.1/api/ - "1.0":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/1.0/api/ - "0.9":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.9/api/ -  "0.8":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.8/api/ - "0.7":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.7/api/ - "0.6":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/blueprints/0.6/api/ - "0.5":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.5/api/ - "0.4":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.4/api/ - "0.3":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.3/api/ - "0.2":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.2/api/ - "0.1":http://tinkerpop.com/maven2/com/tinkerpop/blueprints/0.1/api/
 Blueprints WikiDoc: "2.6.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.5.0/Home.html - "2.5.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.5.0/Home.html - "2.4.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.4.0/Home.html - "2.3.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.3.0/Home.html - "2.2.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.2.0/Home.html - "2.1.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.1.0/Home.html - "2.0.0":http://tinkerpop.com/docs/wikidocs/blueprints/2.0.0/Home.html

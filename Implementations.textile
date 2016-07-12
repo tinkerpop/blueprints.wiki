@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/impls.png!
 
 In order to connect a graph database to Blueprints, the Blueprints property graph interfaces must be implemented. For non-native Blueprints graph databases, the raw graph database API and the Blueprints API need to be coupled. For native Blueprints graph databases, no such coupling is needed as only the interfaces need to be implemented. Each subsection discusses the various implementations of the Blueprints interfaces maintained by the main Blueprints distribution.
@@ -20,7 +28,7 @@ Those offering Blueprints implementations are encouraged to use the "gremlin-use
 
 h2. getVertex/Edge
 
-The @getVertex@ and @getEdge@ methods on the @Graph@ class accept an @object@ type as the parameter for the respective vertex or edge identifier.  Always coerce that identifier to its expected type.  If the underlying graph, only expects a @long@ as an identifier, then ensure that the parameter is converted to a long (as it may come in as a @String@ or other such value).  If the identifier cannot be coerced to its expected type then simply return @null@.  
+The @getVertex@ and @getEdge@ methods on the @Graph@ class accept an @object@ type as the parameter for the respective vertex or edge identifier.  Always coerce that identifier to its expected type.  If the underlying graph, only expects a @long@ as an identifier, then ensure that the parameter is converted to a long (as it may come in as a @String@ or other such value).  If the identifier cannot be coerced to its expected type then simply return @null@.
 
 The identifier parameter cannot be @null@ and if it is an exception should immediately be thrown:
 
@@ -47,10 +55,10 @@ h2. GraphFactory Support
 
 Blueprints provides a "GraphFactory":https://github.com/tinkerpop/blueprints/wiki/Code-Examples#use-graphfactory, which allows for a generic way to instantiate @Graph@ implementations.  To support @GraphFactory@, a the library must provide either or both of the following:
 
-* A @Graph@ implementation constructor that takes a single argument of type @org.apache.commons.configuration.Configuration@.  
-* A static _factory_ method that has a method called @open@ that takes a single argument of type @org.apache.commons.configuration.Configuration@.  
+* A @Graph@ implementation constructor that takes a single argument of type @org.apache.commons.configuration.Configuration@.
+* A static _factory_ method that has a method called @open@ that takes a single argument of type @org.apache.commons.configuration.Configuration@.
 
-It is up to each @Graph@ implementation to define what the @Configuration@ object contains, but generally speaking, it is expected that it will contain name-value pairs.  
+It is up to each @Graph@ implementation to define what the @Configuration@ object contains, but generally speaking, it is expected that it will contain name-value pairs.
 
 Blueprints uses a standard whereby the name in the pair is prefixed with @blueprints.graphname@, where the _graphname_ refers to a friendly name of the @Graph@ implementation. For example, @Neo4jGraph@ has a friendly configuration name of @neo4j@ and therefore a complete configuration name would look like: @blueprints.neo4j.directory@.
 
@@ -64,7 +72,7 @@ h3. Rexster Integration Tests
 
 1. Copy the jar file of the Blueprints implementation to the @REXSTER_HOME/ext@ directory.
 1. Pull the Rexster source code from GitHub and edit the "rexster.xml":https://github.com/tinkerpop/rexster/blob/master/rexster-server/src/integration/resources/com/tinkerpop/rexster/rexster-integration-test.xml used by the integration tests to include the graph configuration to include in the tests.
-1. Execute: @mvn clean install -Pintegration-test@ from the command line. 
+1. Execute: @mvn clean install -Pintegration-test@ from the command line.
 
 h3. RexsterGraph Tests
 

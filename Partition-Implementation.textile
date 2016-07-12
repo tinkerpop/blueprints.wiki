@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/partition-graph.png!
 
 ```xml
@@ -24,10 +32,10 @@ Vertex v1 = graph.addVertex(null); // v1 has a property of {_partition:"a"}
 graph.setWritePartition("b");
 Vertex v2 = graph.addVertex(null); // v2 has a property of {_partition:"b"}
 graph.getVertices(); // only v1 is in the iterator
-graph.addReadPartition("b"); 
+graph.addReadPartition("b");
 graph.getVertices() // both v1 and v2 are in the iterator
 graph.removeReadPartition("a");
-graph.removeReadPartition("b"); 
+graph.removeReadPartition("b");
 graph.getVertices(); // no vertices are in the iterator
 
 graph.setWritePartition("c");

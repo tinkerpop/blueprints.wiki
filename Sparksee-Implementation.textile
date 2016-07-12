@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 [[http://sparsity-technologies.com/stationery/Sparksee-xs.png]]
 
 ```xml
@@ -24,7 +32,7 @@ Vertex v = graph.addVertex(null)
 assertTrue(v.getProperty(StringFactory.LABEL).equals("people"));
 ```
 
-The @SparkseeGraph#label@ property is also relevant for the following methods: 
+The @SparkseeGraph#label@ property is also relevant for the following methods:
 * @SparkseeGraph#addVertex@
 * @SparkseeGraph#createKeyIndex(String, Class<T>)@
 * @SparkseeGraph#getEdges(String, Object)@
@@ -76,7 +84,7 @@ for (final Vertex vertex : graph.getVertices()) {
 }
 ```
 
-all retrieved collections won't be closed until the graph database is stopped. Of course, keeping active this amount of resources will have a negative impact in the performance. 
+all retrieved collections won't be closed until the graph database is stopped. Of course, keeping active this amount of resources will have a negative impact in the performance.
 
 To avoid this, all retrieved collections from methods in the Sparksee implementation implement @CloseableIterable@. Thus, we could implement the previous traversal as follows:
 

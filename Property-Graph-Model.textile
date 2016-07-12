@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 [[https://github.com/tinkerpop/blueprints/raw/master/doc/images/graph-example-1.jpg|height=486px]]
 
 Blueprints provides a set of interfaces for the property graph data model. An example instance is diagrammed above. In order to make a data management system "Blueprints-enabled," the Blueprints interfaces must be implemented. However, note that there are various @Graph@ interfaces, each with different types of functionality. For example, if an application only needs a @Graph@, then a @TransactionalGraph@ implementation is not required of the underlying graph.

@@ -1,3 +1,11 @@
+<img src="https://raw.githubusercontent.com/apache/incubator-tinkerpop/master/docs/static/images/gremlin-apache.png" width="180" align="left">
+
+h4.  Attention: this Wiki hosts an outdated version of the TinkerPop framework and Gremlin language documentation.
+
+h4. Please visit the "Apache TinkerPop website":http://tinkerpop.apache.org/ and "latest documentation":http://tinkerpop.apache.org/docs/current/reference/.
+
+***
+
 !https://github.com/tinkerpop/blueprints/raw/master/doc/images/tinkerpop-logo-small.jpg!
 
 ```xml
@@ -15,7 +23,7 @@ TinkerGraph is a lightweight, "POJO":http://en.wikipedia.org/wiki/Plain_Old_Java
 Graph graph = new TinkerGraph();
 
 // on graph.shutdown() the graph is serialized to disk with Java serialization
-Graph graph = new TinkerGraph("/tmp/tinkergraph"); 
+Graph graph = new TinkerGraph("/tmp/tinkergraph");
 ```
 
 There is a hardcoded representation of the graph diagrammed in [[Property Graph Model]]. This is useful as a small, play dataset to get acquainted with the Blueprints API.
@@ -29,17 +37,17 @@ h2. Configurable Storage
 By default, TinkerGraph uses standard Java serialization for persisting its contents to disk, but there are other more portable options as well using the Blueprints IO functions: [[GML|GML-Reader-and-Writer-Library]], [[GraphML|GraphML-Reader-and-Writer-Library]] and [[GraphSON|GraphSON-Reader-and-Writer-Library]].
 
 ```java
-Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GML); 
-Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GRAPHML); 
-Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GRAPHSON); 
+Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GML);
+Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GRAPHML);
+Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.GRAPHSON);
 
 // the following is the same as the constructor that simply specifies the directory
-Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.JAVA); 
+Graph graph = new TinkerGraph("/tmp/tinkergraph", TinkerGraph.FileType.JAVA);
 ```
 
 In the case of GML, GraphML and GraphSON, TinkerGraph will write two files to the specified directory.  One will contain the data for the graph which will be obviously prefixed with an appropriate @.gml@, @.xml@ or @.json@ extension depending on the option selected.  The other file will be a binary metadata file.
 
-Note that TinkerGraph can store any Java object within its properties, however the storage type chosen will limit the property types that can be persisted on @shutdown()@.  
+Note that TinkerGraph can store any Java object within its properties, however the storage type chosen will limit the property types that can be persisted on @shutdown()@.
 
 h2. GraphFactory Settings
 
